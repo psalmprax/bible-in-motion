@@ -1,0 +1,170 @@
+{
+  "baseline": [
+    {
+      "id": "gen-1-26",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "gen-2-17",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "gen-4-1",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "noah",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "redsea",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "den",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "birth",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "walk",
+      "size": [
+        430,
+        800
+      ]
+    }
+  ],
+  "corrected_alpha_pixels": [
+    255,
+    0,
+    0,
+    128,
+    0,
+    0,
+    255,
+    128
+  ],
+  "reduced_motion_viseme": 0,
+  "timeline": {
+    "P": {
+      "first": 0,
+      "last": 11,
+      "max": 11,
+      "min": 0,
+      "maxStep": 0.13320888888888938,
+      "monotone": false
+    },
+    "O": {
+      "first": 0,
+      "last": 11,
+      "max": 11,
+      "min": 0,
+      "maxStep": 0.14998347107438104,
+      "monotone": true
+    },
+    "L": {
+      "first": 0,
+      "last": 6,
+      "max": 11.9,
+      "min": 0,
+      "maxStep": 11.9,
+      "monotone": false
+    }
+  },
+  "camera_profiles": [
+    {
+      "e": 0.19825072886297376,
+      "zoom": 0.9915510204081632,
+      "drift": 0.0025
+    },
+    {
+      "e": 0.5,
+      "zoom": 1,
+      "drift": 0.005
+    }
+  ],
+  "actor_cache_cleanup": {
+    "disposed": true
+  },
+  "patched": [
+    {
+      "id": "gen-1-26",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "gen-2-17",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "gen-4-1",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "noah",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "redsea",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "den",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "birth",
+      "size": [
+        430,
+        800
+      ]
+    },
+    {
+      "id": "walk",
+      "size": [
+        430,
+        800
+      ]
+    }
+  ]
+}

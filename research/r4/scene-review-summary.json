@@ -1,0 +1,85 @@
+{
+  "entries": 557,
+  "categories": {
+    "full-body/group": 113,
+    "close-dialogue": 253,
+    "ocean": 2,
+    "narrative-action": 32,
+    "fire-acting": 2,
+    "fluid-crowd": 1,
+    "generic-speech": 146,
+    "destruction-crowd": 1,
+    "character-action": 1,
+    "animal-acting": 1,
+    "underwater": 1,
+    "ocean-character": 1,
+    "character-intimate": 3
+  },
+  "priorities": {
+    "P0": 216,
+    "P1": 341
+  },
+  "top_ten_actor_clip_usage": [
+    [
+      "sayold",
+      25
+    ],
+    [
+      "sayyoung",
+      25
+    ],
+    [
+      "elijahpray",
+      16
+    ],
+    [
+      "falldown",
+      16
+    ],
+    [
+      "saykush",
+      16
+    ],
+    [
+      "sayisaiah",
+      16
+    ],
+    [
+      "saywarn",
+      16
+    ],
+    [
+      "sayezekiel",
+      15
+    ],
+    [
+      "peterspeaks",
+      14
+    ],
+    [
+      "homefeast",
+      13
+    ]
+  ],
+  "generic_say_clips": 146,
+  "distinct_cinematic_books": 51,
+  "no_bespoke_or_composite_shot_books": [
+    "1pe",
+    "1th",
+    "2co",
+    "2jn",
+    "2pe",
+    "2th",
+    "2ti",
+    "3jn",
+    "col",
+    "lam",
+    "oba",
+    "phm",
+    "php",
+    "sng",
+    "tit"
+  ],
+  "close_composite": 365,
+  "actor_plate_pairs": 273
+}

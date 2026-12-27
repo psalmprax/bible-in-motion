@@ -1,0 +1,41 @@
+{
+  "bones": 163,
+  "mesh_count": 5,
+  "pose_change": {
+    "upperarm01.L_Y_radians": 0.21,
+    "head_Z_radians": 0.12
+  },
+  "results": [
+    {
+      "mesh": "belt",
+      "vertices": 384,
+      "moved_over_0_1mm": 0,
+      "max_local_displacement_m": 0.0
+    },
+    {
+      "mesh": "body",
+      "vertices": 13380,
+      "moved_over_0_1mm": 6734,
+      "max_local_displacement_m": 0.08446402102708817
+    },
+    {
+      "mesh": "eyeL",
+      "vertices": 72,
+      "moved_over_0_1mm": 72,
+      "max_local_displacement_m": 0.007595717906951904
+    },
+    {
+      "mesh": "eyeR",
+      "vertices": 72,
+      "moved_over_0_1mm": 72,
+      "max_local_displacement_m": 0.007595548871904612
+    },
+    {
+      "mesh": "robe",
+      "vertices": 25375,
+      "moved_over_0_1mm": 3189,
+      "max_local_displacement_m": 0.028427621349692345
+    }
+  ],
+  "status": "PASS_ARTICULATED_MESH_RESPONSE"
+}

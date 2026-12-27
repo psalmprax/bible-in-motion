@@ -1,0 +1,11 @@
+__pycache__/
+node_modules/
+*.log
+*.lock
+*.jks
+*.keystore
+.env
+*.blend
+*.blend1
+# raw film frames: rebuilt by source/rv/hq
+source/rv/fr*/

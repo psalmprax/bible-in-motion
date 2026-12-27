@@ -1,0 +1,32 @@
+[
+  {
+    "path": "src/mpfb/data/targets/eyes/l-eye-height2-incr.target.gz",
+    "bytes": 1511,
+    "sha256": "2ad24113bdd67f07870cb0298d0b0732ab5185b11f890946212c4cbb19845e34"
+  },
+  {
+    "path": "src/mpfb/data/targets/eyes/r-eye-height2-incr.target.gz",
+    "bytes": 1278,
+    "sha256": "22fce2f25e349ab9f2beff8e3a4b54bda757535169afcfa0b4d022548f14494e"
+  },
+  {
+    "path": "src/mpfb/data/targets/nose/nose-hump-incr.target.gz",
+    "bytes": 1368,
+    "sha256": "ca6649d78752cca02fdb37f10804e021713b4fbfe2f85136e12b5787cc654aa6"
+  },
+  {
+    "path": "src/mpfb/data/targets/cheek/l-cheek-inner-decr.target.gz",
+    "bytes": 290,
+    "sha256": "2ae02220b2f5d94bdc0a8295211b3b3872bbc636d7e9f7ec5d121fd80a470196"
+  },
+  {
+    "path": "src/mpfb/data/targets/cheek/r-cheek-inner-decr.target.gz",
+    "bytes": 241,
+    "sha256": "4878a5ba766a4de2347bb7506e46a53936ede0a2d52cbbb6fee8cb58dac92dec"
+  },
+  {
+    "path": "src/mpfb/data/targets/head/head-oval.target.gz",
+    "bytes": 9625,
+    "sha256": "057eea7c5535c325493b9107228052b03c78fac1bcb24905313fae6351179cb8"
+  }
+]

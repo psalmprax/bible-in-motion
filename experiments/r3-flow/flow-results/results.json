@@ -1,0 +1,963 @@
+{
+  "records": [
+    {
+      "actor": "adam",
+      "heldout_frame": 1,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.05393502861261368,
+        "alpha_mae": 0.04931143298745155
+      },
+      "flow": {
+        "mae": 0.011547851376235485,
+        "alpha_mae": 0.009380407631397247
+      },
+      "seconds": 0.08302638999998635
+    },
+    {
+      "actor": "adam",
+      "heldout_frame": 3,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.11160466820001602,
+        "alpha_mae": 0.11655757576227188
+      },
+      "flow": {
+        "mae": 0.029775196686387062,
+        "alpha_mae": 0.028846655040979385
+      },
+      "seconds": 0.08069895400001315
+    },
+    {
+      "actor": "adam",
+      "heldout_frame": 6,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.14179924130439758,
+        "alpha_mae": 0.1595127135515213
+      },
+      "flow": {
+        "mae": 0.05879732221364975,
+        "alpha_mae": 0.057902660220861435
+      },
+      "seconds": 0.09631497899999886
+    },
+    {
+      "actor": "adam",
+      "heldout_frame": 9,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.12954862415790558,
+        "alpha_mae": 0.1400686353445053
+      },
+      "flow": {
+        "mae": 0.03875121846795082,
+        "alpha_mae": 0.035362087190151215
+      },
+      "seconds": 0.0790463540000701
+    },
+    {
+      "actor": "adam",
+      "heldout_frame": 11,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.09159649163484573,
+        "alpha_mae": 0.09486887603998184
+      },
+      "flow": {
+        "mae": 0.02211584709584713,
+        "alpha_mae": 0.020086120814085007
+      },
+      "seconds": 0.08977971799993156
+    },
+    {
+      "actor": "adam",
+      "heldout_frame": 14,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.04339513182640076,
+        "alpha_mae": 0.04005712643265724
+      },
+      "flow": {
+        "mae": 0.03111463412642479,
+        "alpha_mae": 0.025995181873440742
+      },
+      "seconds": 0.08673780899994199
+    },
+    {
+      "actor": "adam",
+      "heldout_frame": 17,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.0211021788418293,
+        "alpha_mae": 0.01652413047850132
+      },
+      "flow": {
+        "mae": 0.01389631163328886,
+        "alpha_mae": 0.009078482165932655
+      },
+      "seconds": 0.07542944099998294
+    },
+    {
+      "actor": "manger",
+      "heldout_frame": 1,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.00834264699369669,
+        "alpha_mae": 0.0037798690609633923
+      },
+      "flow": {
+        "mae": 0.0069223917089402676,
+        "alpha_mae": 0.002831966383382678
+      },
+      "seconds": 0.14637389300003179
+    },
+    {
+      "actor": "manger",
+      "heldout_frame": 4,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.008904808200895786,
+        "alpha_mae": 0.004130800720304251
+      },
+      "flow": {
+        "mae": 0.008463100530207157,
+        "alpha_mae": 0.003676728345453739
+      },
+      "seconds": 0.17311291200007872
+    },
+    {
+      "actor": "manger",
+      "heldout_frame": 7,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.006904124282300472,
+        "alpha_mae": 0.002700238022953272
+      },
+      "flow": {
+        "mae": 0.006083672400563955,
+        "alpha_mae": 0.0018623037030920386
+      },
+      "seconds": 0.17852408700002798
+    },
+    {
+      "actor": "manger",
+      "heldout_frame": 11,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.006732233799993992,
+        "alpha_mae": 0.0025353175587952137
+      },
+      "flow": {
+        "mae": 0.006092389114201069,
+        "alpha_mae": 0.002030262490734458
+      },
+      "seconds": 0.17113513599997532
+    },
+    {
+      "actor": "manger",
+      "heldout_frame": 14,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.008627796545624733,
+        "alpha_mae": 0.003995906095951796
+      },
+      "flow": {
+        "mae": 0.008277892135083675,
+        "alpha_mae": 0.003450105432420969
+      },
+      "seconds": 0.14324557400004778
+    },
+    {
+      "actor": "manger",
+      "heldout_frame": 17,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.00802596565335989,
+        "alpha_mae": 0.004346017725765705
+      },
+      "flow": {
+        "mae": 0.006182827055454254,
+        "alpha_mae": 0.002117205411195755
+      },
+      "seconds": 0.1860348459999841
+    },
+    {
+      "actor": "manger",
+      "heldout_frame": 21,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.0080184917896986,
+        "alpha_mae": 0.004289781674742699
+      },
+      "flow": {
+        "mae": 0.005942799616605043,
+        "alpha_mae": 0.0018374030478298664
+      },
+      "seconds": 0.15900687199996355
+    },
+    {
+      "actor": "sayisaiah",
+      "heldout_frame": 1,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.010170502588152885,
+        "alpha_mae": 0.007036065217107534
+      },
+      "flow": {
+        "mae": 0.006677834317088127,
+        "alpha_mae": 0.003295965725556016
+      },
+      "seconds": 0.27790143499998976
+    },
+    {
+      "actor": "sayisaiah",
+      "heldout_frame": 4,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.014658968895673752,
+        "alpha_mae": 0.01068019401282072
+      },
+      "flow": {
+        "mae": 0.010251942090690136,
+        "alpha_mae": 0.005492132157087326
+      },
+      "seconds": 0.177151968999965
+    },
+    {
+      "actor": "sayisaiah",
+      "heldout_frame": 7,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.013683776371181011,
+        "alpha_mae": 0.010673700831830502
+      },
+      "flow": {
+        "mae": 0.008997220546007156,
+        "alpha_mae": 0.0054756030440330505
+      },
+      "seconds": 0.1783172090000562
+    },
+    {
+      "actor": "sayisaiah",
+      "heldout_frame": 11,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.009458156302571297,
+        "alpha_mae": 0.0071752723306417465
+      },
+      "flow": {
+        "mae": 0.006177353672683239,
+        "alpha_mae": 0.0033242166973650455
+      },
+      "seconds": 0.1680698709999433
+    },
+    {
+      "actor": "sayisaiah",
+      "heldout_frame": 14,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.012791365385055542,
+        "alpha_mae": 0.00992758572101593
+      },
+      "flow": {
+        "mae": 0.009412208572030067,
+        "alpha_mae": 0.004789331462234259
+      },
+      "seconds": 0.18484727300005943
+    },
+    {
+      "actor": "sayisaiah",
+      "heldout_frame": 17,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.015306814573705196,
+        "alpha_mae": 0.013487565331161022
+      },
+      "flow": {
+        "mae": 0.009710065089166164,
+        "alpha_mae": 0.0066236150451004505
+      },
+      "seconds": 0.15645920099996147
+    },
+    {
+      "actor": "sayisaiah",
+      "heldout_frame": 21,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.01400687824934721,
+        "alpha_mae": 0.011620929464697838
+      },
+      "flow": {
+        "mae": 0.006502112839370966,
+        "alpha_mae": 0.003126200521364808
+      },
+      "seconds": 0.15860139400001572
+    },
+    {
+      "actor": "elijahpray",
+      "heldout_frame": 1,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.008279598318040371,
+        "alpha_mae": 0.006396642420440912
+      },
+      "flow": {
+        "mae": 0.0055757868103682995,
+        "alpha_mae": 0.002343652071431279
+      },
+      "seconds": 0.14754566700003124
+    },
+    {
+      "actor": "elijahpray",
+      "heldout_frame": 4,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.009821499697864056,
+        "alpha_mae": 0.006998498924076557
+      },
+      "flow": {
+        "mae": 0.007482488173991442,
+        "alpha_mae": 0.003186127869412303
+      },
+      "seconds": 0.13615063899999313
+    },
+    {
+      "actor": "elijahpray",
+      "heldout_frame": 7,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.00844941008836031,
+        "alpha_mae": 0.006269704084843397
+      },
+      "flow": {
+        "mae": 0.005633804015815258,
+        "alpha_mae": 0.002175544388592243
+      },
+      "seconds": 0.15696730899992417
+    },
+    {
+      "actor": "elijahpray",
+      "heldout_frame": 11,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.008132576942443848,
+        "alpha_mae": 0.006111957598477602
+      },
+      "flow": {
+        "mae": 0.0053142826072871685,
+        "alpha_mae": 0.001825694227591157
+      },
+      "seconds": 0.12668551700005537
+    },
+    {
+      "actor": "elijahpray",
+      "heldout_frame": 14,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.010080230422317982,
+        "alpha_mae": 0.0074652801267802715
+      },
+      "flow": {
+        "mae": 0.007362599950283766,
+        "alpha_mae": 0.003053580177947879
+      },
+      "seconds": 0.12120032300003913
+    },
+    {
+      "actor": "elijahpray",
+      "heldout_frame": 17,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.009046866558492184,
+        "alpha_mae": 0.006625196430832148
+      },
+      "flow": {
+        "mae": 0.005834233481436968,
+        "alpha_mae": 0.0021970653906464577
+      },
+      "seconds": 0.17387108400009765
+    },
+    {
+      "actor": "elijahpray",
+      "heldout_frame": 21,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.009443248622119427,
+        "alpha_mae": 0.0070711844600737095
+      },
+      "flow": {
+        "mae": 0.006199621595442295,
+        "alpha_mae": 0.0026500578969717026
+      },
+      "seconds": 0.118718973
+    },
+    {
+      "actor": "abembrace",
+      "heldout_frame": 1,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.006581481080502272,
+        "alpha_mae": 0.002577094826847315
+      },
+      "flow": {
+        "mae": 0.005348268896341324,
+        "alpha_mae": 0.0014181940350681543
+      },
+      "seconds": 0.10978272900001684
+    },
+    {
+      "actor": "abembrace",
+      "heldout_frame": 4,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.00682047288864851,
+        "alpha_mae": 0.0016341967275366187
+      },
+      "flow": {
+        "mae": 0.00747305154800415,
+        "alpha_mae": 0.0025722149293869734
+      },
+      "seconds": 0.10249452899995504
+    },
+    {
+      "actor": "abembrace",
+      "heldout_frame": 7,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.004647944122552872,
+        "alpha_mae": 0.0004698887059930712
+      },
+      "flow": {
+        "mae": 0.004881063010543585,
+        "alpha_mae": 0.0011673412518575788
+      },
+      "seconds": 0.10505609599999843
+    },
+    {
+      "actor": "abembrace",
+      "heldout_frame": 11,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.004841818008571863,
+        "alpha_mae": 0.0006240857765078545
+      },
+      "flow": {
+        "mae": 0.004851801786571741,
+        "alpha_mae": 0.000937323784455657
+      },
+      "seconds": 0.12771561299996392
+    },
+    {
+      "actor": "abembrace",
+      "heldout_frame": 14,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.006437324453145266,
+        "alpha_mae": 0.0013173779007047415
+      },
+      "flow": {
+        "mae": 0.006621848326176405,
+        "alpha_mae": 0.0016339269932359457
+      },
+      "seconds": 0.12772639999991497
+    },
+    {
+      "actor": "abembrace",
+      "heldout_frame": 17,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.005421291571110487,
+        "alpha_mae": 0.000949121720623225
+      },
+      "flow": {
+        "mae": 0.00547201419249177,
+        "alpha_mae": 0.0016000327887013555
+      },
+      "seconds": 0.11498565700003383
+    },
+    {
+      "actor": "abembrace",
+      "heldout_frame": 21,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.006076971534639597,
+        "alpha_mae": 0.002117990516126156
+      },
+      "flow": {
+        "mae": 0.005593488924205303,
+        "alpha_mae": 0.002009124029427767
+      },
+      "seconds": 0.12214011599996866
+    },
+    {
+      "actor": "noahpray",
+      "heldout_frame": 1,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.008724606595933437,
+        "alpha_mae": 0.005323215387761593
+      },
+      "flow": {
+        "mae": 0.005441969260573387,
+        "alpha_mae": 0.0016650789184495807
+      },
+      "seconds": 0.2637130040000102
+    },
+    {
+      "actor": "noahpray",
+      "heldout_frame": 4,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.013264063745737076,
+        "alpha_mae": 0.007895697839558125
+      },
+      "flow": {
+        "mae": 0.008512252941727638,
+        "alpha_mae": 0.003245616564527154
+      },
+      "seconds": 0.2646718859999737
+    },
+    {
+      "actor": "noahpray",
+      "heldout_frame": 7,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.00981677696108818,
+        "alpha_mae": 0.005396996159106493
+      },
+      "flow": {
+        "mae": 0.006050261668860912,
+        "alpha_mae": 0.0017788837430998683
+      },
+      "seconds": 0.17295931599994674
+    },
+    {
+      "actor": "noahpray",
+      "heldout_frame": 11,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.008321448229253292,
+        "alpha_mae": 0.0043870797380805016
+      },
+      "flow": {
+        "mae": 0.005546079948544502,
+        "alpha_mae": 0.001645446289330721
+      },
+      "seconds": 0.179931732
+    },
+    {
+      "actor": "noahpray",
+      "heldout_frame": 14,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.009346256032586098,
+        "alpha_mae": 0.005375634413212538
+      },
+      "flow": {
+        "mae": 0.0073984102346003056,
+        "alpha_mae": 0.0026313678827136755
+      },
+      "seconds": 0.2030270660000042
+    },
+    {
+      "actor": "noahpray",
+      "heldout_frame": 17,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.00917544960975647,
+        "alpha_mae": 0.005325518548488617
+      },
+      "flow": {
+        "mae": 0.0058960216119885445,
+        "alpha_mae": 0.0018034384120255709
+      },
+      "seconds": 0.19966727100006665
+    },
+    {
+      "actor": "noahpray",
+      "heldout_frame": 21,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.00950530730187893,
+        "alpha_mae": 0.005764756351709366
+      },
+      "flow": {
+        "mae": 0.005887486506253481,
+        "alpha_mae": 0.001838088734075427
+      },
+      "seconds": 0.23267501600003015
+    },
+    {
+      "actor": "ruthvow",
+      "heldout_frame": 1,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.006861358415335417,
+        "alpha_mae": 0.0013847992522642016
+      },
+      "flow": {
+        "mae": 0.005721331108361483,
+        "alpha_mae": 0.0013568148715421557
+      },
+      "seconds": 0.182762992999983
+    },
+    {
+      "actor": "ruthvow",
+      "heldout_frame": 4,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.007722774520516396,
+        "alpha_mae": 0.0018421959830448031
+      },
+      "flow": {
+        "mae": 0.007759503088891506,
+        "alpha_mae": 0.0021026884205639362
+      },
+      "seconds": 0.3022949990000825
+    },
+    {
+      "actor": "ruthvow",
+      "heldout_frame": 7,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.006311735603958368,
+        "alpha_mae": 0.0009100429597310722
+      },
+      "flow": {
+        "mae": 0.0053704953752458096,
+        "alpha_mae": 0.0011949638137593865
+      },
+      "seconds": 0.18690026299998408
+    },
+    {
+      "actor": "ruthvow",
+      "heldout_frame": 11,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.006303736008703709,
+        "alpha_mae": 0.0013334649847820401
+      },
+      "flow": {
+        "mae": 0.005534611642360687,
+        "alpha_mae": 0.001372998463921249
+      },
+      "seconds": 0.18596036299993557
+    },
+    {
+      "actor": "ruthvow",
+      "heldout_frame": 14,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.0075951688922941685,
+        "alpha_mae": 0.001809754059650004
+      },
+      "flow": {
+        "mae": 0.007754722610116005,
+        "alpha_mae": 0.002179520670324564
+      },
+      "seconds": 0.34299628899998424
+    },
+    {
+      "actor": "ruthvow",
+      "heldout_frame": 17,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.006758472882211208,
+        "alpha_mae": 0.0020019891671836376
+      },
+      "flow": {
+        "mae": 0.005522139370441437,
+        "alpha_mae": 0.0014127258909866214
+      },
+      "seconds": 0.3652436319999879
+    },
+    {
+      "actor": "ruthvow",
+      "heldout_frame": 21,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.00590314669534564,
+        "alpha_mae": 0.0014245219063013792
+      },
+      "flow": {
+        "mae": 0.005363257601857185,
+        "alpha_mae": 0.0013247460592538118
+      },
+      "seconds": 0.23353126599999996
+    },
+    {
+      "actor": "upperroom",
+      "heldout_frame": 1,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.007497700396925211,
+        "alpha_mae": 0.004137989599257708
+      },
+      "flow": {
+        "mae": 0.006700658705085516,
+        "alpha_mae": 0.0033371474128216505
+      },
+      "seconds": 0.17538568700001633
+    },
+    {
+      "actor": "upperroom",
+      "heldout_frame": 4,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.01081538200378418,
+        "alpha_mae": 0.0067995525896549225
+      },
+      "flow": {
+        "mae": 0.009896391071379185,
+        "alpha_mae": 0.005112884100526571
+      },
+      "seconds": 0.24926925299996583
+    },
+    {
+      "actor": "upperroom",
+      "heldout_frame": 7,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.008017521351575851,
+        "alpha_mae": 0.004600318614393473
+      },
+      "flow": {
+        "mae": 0.0065981498919427395,
+        "alpha_mae": 0.0029150000773370266
+      },
+      "seconds": 0.20261584599995786
+    },
+    {
+      "actor": "upperroom",
+      "heldout_frame": 11,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.007405710872262716,
+        "alpha_mae": 0.004083315841853619
+      },
+      "flow": {
+        "mae": 0.006172372028231621,
+        "alpha_mae": 0.002642876235768199
+      },
+      "seconds": 0.22701018600002953
+    },
+    {
+      "actor": "upperroom",
+      "heldout_frame": 14,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.009263817220926285,
+        "alpha_mae": 0.005215135868638754
+      },
+      "flow": {
+        "mae": 0.008511989377439022,
+        "alpha_mae": 0.004049984738230705
+      },
+      "seconds": 0.1756742300000269
+    },
+    {
+      "actor": "upperroom",
+      "heldout_frame": 17,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.006981259677559137,
+        "alpha_mae": 0.003636246547102928
+      },
+      "flow": {
+        "mae": 0.005974764935672283,
+        "alpha_mae": 0.00254827830940485
+      },
+      "seconds": 0.1804269760000352
+    },
+    {
+      "actor": "upperroom",
+      "heldout_frame": 21,
+      "hard_cut": false,
+      "base": {
+        "mae": 0.00704738637432456,
+        "alpha_mae": 0.002848720410838723
+      },
+      "flow": {
+        "mae": 0.0062135448679327965,
+        "alpha_mae": 0.00257623428478837
+      },
+      "seconds": 0.25243065500001194
+    },
+    {
+      "actor": "davidrun",
+      "heldout_frame": 1,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.03205259144306183,
+        "alpha_mae": 0.02206519991159439
+      },
+      "flow": {
+        "mae": 0.02599177695810795,
+        "alpha_mae": 0.011778711341321468
+      },
+      "seconds": 0.09320615900003304
+    },
+    {
+      "actor": "davidrun",
+      "heldout_frame": 2,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.029872380197048187,
+        "alpha_mae": 0.019865283742547035
+      },
+      "flow": {
+        "mae": 0.02324250154197216,
+        "alpha_mae": 0.009337331168353558
+      },
+      "seconds": 0.10628411999994114
+    },
+    {
+      "actor": "davidrun",
+      "heldout_frame": 3,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.028058819472789764,
+        "alpha_mae": 0.018422426655888557
+      },
+      "flow": {
+        "mae": 0.021602068096399307,
+        "alpha_mae": 0.008504834957420826
+      },
+      "seconds": 0.09819484699994518
+    },
+    {
+      "actor": "davidrun",
+      "heldout_frame": 4,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.025828063488006592,
+        "alpha_mae": 0.017156386747956276
+      },
+      "flow": {
+        "mae": 0.019712474197149277,
+        "alpha_mae": 0.007810654584318399
+      },
+      "seconds": 0.11720897700001842
+    },
+    {
+      "actor": "davidrun",
+      "heldout_frame": 5,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.026601163670420647,
+        "alpha_mae": 0.017680039629340172
+      },
+      "flow": {
+        "mae": 0.02066643163561821,
+        "alpha_mae": 0.009131142869591713
+      },
+      "seconds": 0.12526051500003632
+    },
+    {
+      "actor": "davidrun",
+      "heldout_frame": 6,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.029723351821303368,
+        "alpha_mae": 0.021211212500929832
+      },
+      "flow": {
+        "mae": 0.021373407915234566,
+        "alpha_mae": 0.010083344765007496
+      },
+      "seconds": 0.10834284700001717
+    },
+    {
+      "actor": "cainstrike",
+      "heldout_frame": 1,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.050729721784591675,
+        "alpha_mae": 0.06622666120529175
+      },
+      "flow": {
+        "mae": 0.04805400222539902,
+        "alpha_mae": 0.06226101890206337
+      },
+      "seconds": 0.168609002999915
+    },
+    {
+      "actor": "cainstrike",
+      "heldout_frame": 2,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.06681884080171585,
+        "alpha_mae": 0.09375833719968796
+      },
+      "flow": {
+        "mae": 0.05143807455897331,
+        "alpha_mae": 0.06713113188743591
+      },
+      "seconds": 0.19161769999993794
+    },
+    {
+      "actor": "cainstrike",
+      "heldout_frame": 3,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.07114735245704651,
+        "alpha_mae": 0.09757442772388458
+      },
+      "flow": {
+        "mae": 0.05545959249138832,
+        "alpha_mae": 0.07013333588838577
+      },
+      "seconds": 0.3424169229999734
+    },
+    {
+      "actor": "cainstrike",
+      "heldout_frame": 4,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.0726175606250763,
+        "alpha_mae": 0.09491900354623795
+      },
+      "flow": {
+        "mae": 0.05229141190648079,
+        "alpha_mae": 0.06202147528529167
+      },
+      "seconds": 0.151208376999989
+    },
+    {
+      "actor": "cainstrike",
+      "heldout_frame": 5,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.075534887611866,
+        "alpha_mae": 0.09980320930480957
+      },
+      "flow": {
+        "mae": 0.05572011321783066,
+        "alpha_mae": 0.06855784356594086
+      },
+      "seconds": 0.13751637199993638
+    },
+    {
+      "actor": "cainstrike",
+      "heldout_frame": 6,
+      "hard_cut": true,
+      "base": {
+        "mae": 0.0639510229229927,
+        "alpha_mae": 0.08255574852228165
+      },
+      "flow": {
+        "mae": 0.04910563677549362,
+        "alpha_mae": 0.05898526310920715
+      },
+      "seconds": 0.1297897730000841
+    }
+  ],
+  "eligible_cases": 56,
+  "flow_wins": 49,
+  "baseline_mean_mae": 0.018130959069821984,
+  "flow_mean_mae": 0.009520767115256084,
+  "baseline_mean_alpha_mae": 0.015203658943002145,
+  "flow_mean_alpha_mae": 0.0056087374666406375,
+  "hard_cut_controls": 12
+}

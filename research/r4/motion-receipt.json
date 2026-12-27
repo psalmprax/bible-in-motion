@@ -1,0 +1,10 @@
+{
+  "actual_rendered_frames": 36,
+  "distinct_png_sha256": 36,
+  "fps": 24,
+  "duration": 1.5,
+  "mean_adjacent_pixel_delta": 3.835067319869995,
+  "min_adjacent_pixel_delta": 3.586653709411621,
+  "audio": "none",
+  "scope": "low-resolution 3D motion engineering preview, not production quality"
+}

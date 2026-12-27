@@ -1,0 +1,35 @@
+[
+  {
+    "actor": "adam",
+    "original_frames": 19,
+    "candidate_frames": 37,
+    "original_fps": 8,
+    "candidate_fps": 16,
+    "original_bytes": 370522,
+    "candidate_bytes": 4797592,
+    "original_visible_pixels_and_dye_masks": "exact",
+    "sha256": "7666820e073d3150562c61721ccc202698e90dfb51c996b97ab272fae255c7dd"
+  },
+  {
+    "actor": "noahpray",
+    "original_frames": 23,
+    "candidate_frames": 45,
+    "original_fps": 16,
+    "candidate_fps": 32,
+    "original_bytes": 505662,
+    "candidate_bytes": 8416940,
+    "original_visible_pixels_and_dye_masks": "exact",
+    "sha256": "97f93114b86d903b180d65cc77a187b9f752f0f23c89f29541b798a192d588d6"
+  },
+  {
+    "actor": "manger",
+    "original_frames": 23,
+    "candidate_frames": 45,
+    "original_fps": 16,
+    "candidate_fps": 32,
+    "original_bytes": 703388,
+    "candidate_bytes": 10098026,
+    "original_visible_pixels_and_dye_masks": "exact",
+    "sha256": "40b76594d049371a53e8202993eb59edfac3b21961f46f34f3186ff950823168"
+  }
+]

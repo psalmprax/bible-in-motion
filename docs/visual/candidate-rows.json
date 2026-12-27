@@ -1,0 +1,8357 @@
+[
+  {
+    "i": 0,
+    "id": "gen-1-26",
+    "ref": "Genesis 1:26",
+    "shot": true,
+    "mean_luma": 82.68,
+    "dark_fraction": 0.0,
+    "motion_mae": 20.038,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.826,
+    "errors": []
+  },
+  {
+    "i": 1,
+    "id": "gen-1-27",
+    "ref": "Genesis 1:27",
+    "shot": true,
+    "mean_luma": 152.57,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.977,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.844,
+    "errors": []
+  },
+  {
+    "i": 2,
+    "id": "gen-2-7",
+    "ref": "Genesis 2:7",
+    "shot": true,
+    "mean_luma": 85.62,
+    "dark_fraction": 0.0,
+    "motion_mae": 20.567,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.737,
+    "errors": []
+  },
+  {
+    "i": 3,
+    "id": "gen-2-17",
+    "ref": "Genesis 2:17",
+    "shot": true,
+    "mean_luma": 82.52,
+    "dark_fraction": 0.0,
+    "motion_mae": 22.454,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.687,
+    "errors": []
+  },
+  {
+    "i": 4,
+    "id": "gen-2-22",
+    "ref": "Genesis 2:22",
+    "shot": true,
+    "mean_luma": 153.94,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.432,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.7,
+    "errors": []
+  },
+  {
+    "i": 5,
+    "id": "gen-3-8",
+    "ref": "Genesis 3:8",
+    "shot": true,
+    "mean_luma": 160.39,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.976,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.631,
+    "errors": []
+  },
+  {
+    "i": 6,
+    "id": "gen-3-11",
+    "ref": "Genesis 3:11",
+    "shot": true,
+    "mean_luma": 162.8,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.829,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.514,
+    "errors": []
+  },
+  {
+    "i": 7,
+    "id": "gen-4-1",
+    "ref": "Genesis 4:1",
+    "shot": true,
+    "mean_luma": 152.41,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.624,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.576,
+    "errors": []
+  },
+  {
+    "i": 8,
+    "id": "gen-4-3",
+    "ref": "Genesis 4:3",
+    "shot": true,
+    "mean_luma": 92.87,
+    "dark_fraction": 0.0,
+    "motion_mae": 4.199,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.852,
+    "errors": []
+  },
+  {
+    "i": 9,
+    "id": "gen-4-4",
+    "ref": "Genesis 4:4",
+    "shot": true,
+    "mean_luma": 101.69,
+    "dark_fraction": 0.0,
+    "motion_mae": 5.755,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.931,
+    "errors": []
+  },
+  {
+    "i": 10,
+    "id": "gen-4-5",
+    "ref": "Genesis 4:5",
+    "shot": true,
+    "mean_luma": 149.68,
+    "dark_fraction": 0.0,
+    "motion_mae": 6.188,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.447,
+    "errors": []
+  },
+  {
+    "i": 11,
+    "id": "gen-4-8",
+    "ref": "Genesis 4:8",
+    "shot": true,
+    "mean_luma": 131.11,
+    "dark_fraction": 0.0024,
+    "motion_mae": 1.983,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.02,
+    "errors": []
+  },
+  {
+    "i": 12,
+    "id": "gen-4-10",
+    "ref": "Genesis 4:10",
+    "shot": true,
+    "mean_luma": 106.38,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.418,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.16,
+    "errors": []
+  },
+  {
+    "i": 13,
+    "id": "gen-4-12",
+    "ref": "Genesis 4:12",
+    "shot": true,
+    "mean_luma": 103.6,
+    "dark_fraction": 0.0021,
+    "motion_mae": 2.549,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.378,
+    "errors": []
+  },
+  {
+    "i": 14,
+    "id": "gen-5-1",
+    "ref": "Genesis 5:1",
+    "shot": true,
+    "mean_luma": 129.73,
+    "dark_fraction": 0.0169,
+    "motion_mae": 4.05,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.631,
+    "errors": []
+  },
+  {
+    "i": 15,
+    "id": "noah",
+    "ref": "Genesis 7:18",
+    "shot": false,
+    "mean_luma": 59.58,
+    "dark_fraction": 0.0291,
+    "motion_mae": 11.259,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.6,
+    "errors": []
+  },
+  {
+    "i": 16,
+    "id": "gen-8-20",
+    "ref": "Genesis 8:20",
+    "shot": true,
+    "mean_luma": 126.09,
+    "dark_fraction": 0.0007,
+    "motion_mae": 4.275,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.495,
+    "errors": []
+  },
+  {
+    "i": 17,
+    "id": "gen-9-8",
+    "ref": "Genesis 9:8",
+    "shot": true,
+    "mean_luma": 121.74,
+    "dark_fraction": 0.0015,
+    "motion_mae": 6.248,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.797,
+    "errors": []
+  },
+  {
+    "i": 18,
+    "id": "gen-9-13",
+    "ref": "Genesis 9:13",
+    "shot": true,
+    "mean_luma": 124.83,
+    "dark_fraction": 0.0011,
+    "motion_mae": 10.666,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.662,
+    "errors": []
+  },
+  {
+    "i": 19,
+    "id": "gen-12-7",
+    "ref": "Genesis 12:7",
+    "shot": true,
+    "mean_luma": 111.23,
+    "dark_fraction": 0.0,
+    "motion_mae": 4.822,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.958,
+    "errors": []
+  },
+  {
+    "i": 20,
+    "id": "gen-12-18",
+    "ref": "Genesis 12:18",
+    "shot": true,
+    "mean_luma": 109.92,
+    "dark_fraction": 0.0491,
+    "motion_mae": 3.465,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.581,
+    "errors": []
+  },
+  {
+    "i": 21,
+    "id": "gen-13-18",
+    "ref": "Genesis 13:18",
+    "shot": true,
+    "mean_luma": 122.06,
+    "dark_fraction": 0.0,
+    "motion_mae": 6.518,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.185,
+    "errors": []
+  },
+  {
+    "i": 22,
+    "id": "gen-22-2",
+    "ref": "Genesis 22:2",
+    "shot": true,
+    "mean_luma": 93.44,
+    "dark_fraction": 0.0013,
+    "motion_mae": 4.016,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.232,
+    "errors": []
+  },
+  {
+    "i": 23,
+    "id": "gen-22-3",
+    "ref": "Genesis 22:3",
+    "shot": true,
+    "mean_luma": 130.17,
+    "dark_fraction": 0.0,
+    "motion_mae": 8.917,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.152,
+    "errors": []
+  },
+  {
+    "i": 24,
+    "id": "gen-22-6",
+    "ref": "Genesis 22:6",
+    "shot": true,
+    "mean_luma": 139.16,
+    "dark_fraction": 0.0003,
+    "motion_mae": 9.178,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.205,
+    "errors": []
+  },
+  {
+    "i": 25,
+    "id": "gen-22-9",
+    "ref": "Genesis 22:9",
+    "shot": true,
+    "mean_luma": 133.96,
+    "dark_fraction": 0.0031,
+    "motion_mae": 5.595,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.115,
+    "errors": []
+  },
+  {
+    "i": 26,
+    "id": "gen-22-14",
+    "ref": "Genesis 22:14",
+    "shot": true,
+    "mean_luma": 162.22,
+    "dark_fraction": 0.0005,
+    "motion_mae": 6.018,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.971,
+    "errors": []
+  },
+  {
+    "i": 27,
+    "id": "gen-26-25",
+    "ref": "Genesis 26:25",
+    "shot": true,
+    "mean_luma": 108.78,
+    "dark_fraction": 0.0,
+    "motion_mae": 4.609,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.012,
+    "errors": []
+  },
+  {
+    "i": 28,
+    "id": "gen-27-18",
+    "ref": "Genesis 27:18",
+    "shot": true,
+    "mean_luma": 59.46,
+    "dark_fraction": 0.2541,
+    "motion_mae": 2.846,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.249,
+    "errors": []
+  },
+  {
+    "i": 29,
+    "id": "gen-27-23",
+    "ref": "Genesis 27:23",
+    "shot": true,
+    "mean_luma": 54.82,
+    "dark_fraction": 0.3176,
+    "motion_mae": 3.144,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.173,
+    "errors": []
+  },
+  {
+    "i": 30,
+    "id": "gen-29-13",
+    "ref": "Genesis 29:13",
+    "shot": true,
+    "mean_luma": 96.4,
+    "dark_fraction": 0.0,
+    "motion_mae": 14.887,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.923,
+    "errors": []
+  },
+  {
+    "i": 31,
+    "id": "gen-29-14",
+    "ref": "Genesis 29:14",
+    "shot": true,
+    "mean_luma": 129.08,
+    "dark_fraction": 0.002,
+    "motion_mae": 3.854,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.975,
+    "errors": []
+  },
+  {
+    "i": 32,
+    "id": "gen-29-21",
+    "ref": "Genesis 29:21",
+    "shot": true,
+    "mean_luma": 122.53,
+    "dark_fraction": 0.0014,
+    "motion_mae": 2.627,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.121,
+    "errors": []
+  },
+  {
+    "i": 33,
+    "id": "gen-30-25",
+    "ref": "Genesis 30:25",
+    "shot": true,
+    "mean_luma": 130.37,
+    "dark_fraction": 0.0038,
+    "motion_mae": 3.016,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.229,
+    "errors": []
+  },
+  {
+    "i": 34,
+    "id": "gen-30-30",
+    "ref": "Genesis 30:30",
+    "shot": true,
+    "mean_luma": 127.93,
+    "dark_fraction": 0.0052,
+    "motion_mae": 3.035,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.23,
+    "errors": []
+  },
+  {
+    "i": 35,
+    "id": "gen-31-26",
+    "ref": "Genesis 31:26",
+    "shot": true,
+    "mean_luma": 139.69,
+    "dark_fraction": 0.0022,
+    "motion_mae": 2.77,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.13,
+    "errors": []
+  },
+  {
+    "i": 36,
+    "id": "gen-31-37",
+    "ref": "Genesis 31:37",
+    "shot": true,
+    "mean_luma": 136.22,
+    "dark_fraction": 0.0073,
+    "motion_mae": 2.883,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.986,
+    "errors": []
+  },
+  {
+    "i": 37,
+    "id": "gen-33-4",
+    "ref": "Genesis 33:4",
+    "shot": true,
+    "mean_luma": 118.66,
+    "dark_fraction": 0.0037,
+    "motion_mae": 13.387,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.93,
+    "errors": []
+  },
+  {
+    "i": 38,
+    "id": "gen-35-7",
+    "ref": "Genesis 35:7",
+    "shot": true,
+    "mean_luma": 113.66,
+    "dark_fraction": 0.0,
+    "motion_mae": 4.879,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.016,
+    "errors": []
+  },
+  {
+    "i": 39,
+    "id": "gen-37-2",
+    "ref": "Genesis 37:2",
+    "shot": true,
+    "mean_luma": 133.81,
+    "dark_fraction": 0.0059,
+    "motion_mae": 3.997,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.019,
+    "errors": []
+  },
+  {
+    "i": 40,
+    "id": "gen-37-3",
+    "ref": "Genesis 37:3",
+    "shot": true,
+    "mean_luma": 136.73,
+    "dark_fraction": 0.0115,
+    "motion_mae": 7.829,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.025,
+    "errors": []
+  },
+  {
+    "i": 41,
+    "id": "gen-37-4",
+    "ref": "Genesis 37:4",
+    "shot": true,
+    "mean_luma": 132.8,
+    "dark_fraction": 0.0005,
+    "motion_mae": 13.663,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.068,
+    "errors": []
+  },
+  {
+    "i": 42,
+    "id": "gen-37-20",
+    "ref": "Genesis 37:20",
+    "shot": true,
+    "mean_luma": 118.69,
+    "dark_fraction": 0.0002,
+    "motion_mae": 13.543,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.115,
+    "errors": []
+  },
+  {
+    "i": 43,
+    "id": "gen-37-23",
+    "ref": "Genesis 37:23",
+    "shot": true,
+    "mean_luma": 109.32,
+    "dark_fraction": 0.0,
+    "motion_mae": 18.563,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.007,
+    "errors": []
+  },
+  {
+    "i": 44,
+    "id": "gen-37-24",
+    "ref": "Genesis 37:24",
+    "shot": true,
+    "mean_luma": 47.38,
+    "dark_fraction": 0.3137,
+    "motion_mae": 3.458,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.947,
+    "errors": []
+  },
+  {
+    "i": 45,
+    "id": "gen-37-32",
+    "ref": "Genesis 37:32",
+    "shot": true,
+    "mean_luma": 126.23,
+    "dark_fraction": 0.0,
+    "motion_mae": 10.887,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.035,
+    "errors": []
+  },
+  {
+    "i": 46,
+    "id": "gen-41-1",
+    "ref": "Genesis 41:1",
+    "shot": true,
+    "mean_luma": 98.81,
+    "dark_fraction": 0.0456,
+    "motion_mae": 4.427,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.271,
+    "errors": []
+  },
+  {
+    "i": 47,
+    "id": "gen-41-8",
+    "ref": "Genesis 41:8",
+    "shot": true,
+    "mean_luma": 83.32,
+    "dark_fraction": 0.1142,
+    "motion_mae": 4.052,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.132,
+    "errors": []
+  },
+  {
+    "i": 48,
+    "id": "gen-41-16",
+    "ref": "Genesis 41:16",
+    "shot": true,
+    "mean_luma": 94.17,
+    "dark_fraction": 0.0682,
+    "motion_mae": 4.012,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.928,
+    "errors": []
+  },
+  {
+    "i": 49,
+    "id": "gen-41-36",
+    "ref": "Genesis 41:36",
+    "shot": true,
+    "mean_luma": 104.14,
+    "dark_fraction": 0.0549,
+    "motion_mae": 5.47,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.037,
+    "errors": []
+  },
+  {
+    "i": 50,
+    "id": "gen-42-1",
+    "ref": "Genesis 42:1",
+    "shot": true,
+    "mean_luma": 134.34,
+    "dark_fraction": 0.0012,
+    "motion_mae": 15.444,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.342,
+    "errors": []
+  },
+  {
+    "i": 51,
+    "id": "gen-42-6",
+    "ref": "Genesis 42:6",
+    "shot": true,
+    "mean_luma": 112.13,
+    "dark_fraction": 0.0985,
+    "motion_mae": 5.224,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.122,
+    "errors": []
+  },
+  {
+    "i": 52,
+    "id": "gen-42-11",
+    "ref": "Genesis 42:11",
+    "shot": true,
+    "mean_luma": 138.88,
+    "dark_fraction": 0.0013,
+    "motion_mae": 14.146,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.132,
+    "errors": []
+  },
+  {
+    "i": 53,
+    "id": "gen-42-16",
+    "ref": "Genesis 42:16",
+    "shot": true,
+    "mean_luma": 109.21,
+    "dark_fraction": 0.0697,
+    "motion_mae": 5.59,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.687,
+    "errors": []
+  },
+  {
+    "i": 54,
+    "id": "gen-43-3",
+    "ref": "Genesis 43:3",
+    "shot": true,
+    "mean_luma": 122.07,
+    "dark_fraction": 0.0015,
+    "motion_mae": 3.169,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.577,
+    "errors": []
+  },
+  {
+    "i": 55,
+    "id": "gen-43-9",
+    "ref": "Genesis 43:9",
+    "shot": true,
+    "mean_luma": 126.06,
+    "dark_fraction": 0.0016,
+    "motion_mae": 3.497,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.783,
+    "errors": []
+  },
+  {
+    "i": 56,
+    "id": "gen-43-15",
+    "ref": "Genesis 43:15",
+    "shot": true,
+    "mean_luma": 82.25,
+    "dark_fraction": 0.1367,
+    "motion_mae": 20.947,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.853,
+    "errors": []
+  },
+  {
+    "i": 57,
+    "id": "gen-43-16",
+    "ref": "Genesis 43:16",
+    "shot": true,
+    "mean_luma": 109.21,
+    "dark_fraction": 0.0697,
+    "motion_mae": 5.59,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.633,
+    "errors": []
+  },
+  {
+    "i": 58,
+    "id": "gen-43-21",
+    "ref": "Genesis 43:21",
+    "shot": true,
+    "mean_luma": 81.15,
+    "dark_fraction": 0.1391,
+    "motion_mae": 18.884,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.581,
+    "errors": []
+  },
+  {
+    "i": 59,
+    "id": "gen-44-4",
+    "ref": "Genesis 44:4",
+    "shot": true,
+    "mean_luma": 108.73,
+    "dark_fraction": 0.0945,
+    "motion_mae": 5.079,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.451,
+    "errors": []
+  },
+  {
+    "i": 60,
+    "id": "gen-44-7",
+    "ref": "Genesis 44:7",
+    "shot": true,
+    "mean_luma": 129.22,
+    "dark_fraction": 0.0014,
+    "motion_mae": 18.053,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.451,
+    "errors": []
+  },
+  {
+    "i": 61,
+    "id": "gen-44-13",
+    "ref": "Genesis 44:13",
+    "shot": true,
+    "mean_luma": 129.01,
+    "dark_fraction": 0.0016,
+    "motion_mae": 19.991,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.113,
+    "errors": []
+  },
+  {
+    "i": 62,
+    "id": "gen-45-1",
+    "ref": "Genesis 45:1",
+    "shot": true,
+    "mean_luma": 108.71,
+    "dark_fraction": 0.0991,
+    "motion_mae": 3.951,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.404,
+    "errors": []
+  },
+  {
+    "i": 63,
+    "id": "gen-45-3",
+    "ref": "Genesis 45:3",
+    "shot": true,
+    "mean_luma": 85.57,
+    "dark_fraction": 0.1301,
+    "motion_mae": 19.957,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.227,
+    "errors": []
+  },
+  {
+    "i": 64,
+    "id": "gen-45-7",
+    "ref": "Genesis 45:7",
+    "shot": true,
+    "mean_luma": 94.37,
+    "dark_fraction": 0.0689,
+    "motion_mae": 4.048,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.304,
+    "errors": []
+  },
+  {
+    "i": 65,
+    "id": "gen-45-12",
+    "ref": "Genesis 45:12",
+    "shot": true,
+    "mean_luma": 82.33,
+    "dark_fraction": 0.0689,
+    "motion_mae": 7.364,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.568,
+    "errors": []
+  },
+  {
+    "i": 66,
+    "id": "gen-48-10",
+    "ref": "Genesis 48:10",
+    "shot": true,
+    "mean_luma": 73.19,
+    "dark_fraction": 0.2283,
+    "motion_mae": 4.097,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.242,
+    "errors": []
+  },
+  {
+    "i": 67,
+    "id": "gen-50-15",
+    "ref": "Genesis 50:15",
+    "shot": true,
+    "mean_luma": 50.83,
+    "dark_fraction": 0.2876,
+    "motion_mae": 12.921,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.356,
+    "errors": []
+  },
+  {
+    "i": 68,
+    "id": "gen-50-17",
+    "ref": "Genesis 50:17",
+    "shot": true,
+    "mean_luma": 87.23,
+    "dark_fraction": 0.0883,
+    "motion_mae": 5.972,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.345,
+    "errors": []
+  },
+  {
+    "i": 69,
+    "id": "exo-1-8",
+    "ref": "Exodus 1:8",
+    "shot": true,
+    "mean_luma": 83.02,
+    "dark_fraction": 0.1177,
+    "motion_mae": 3.168,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.938,
+    "errors": []
+  },
+  {
+    "i": 70,
+    "id": "exo-1-15",
+    "ref": "Exodus 1:15",
+    "shot": true,
+    "mean_luma": 85.9,
+    "dark_fraction": 0.0797,
+    "motion_mae": 3.953,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.701,
+    "errors": []
+  },
+  {
+    "i": 71,
+    "id": "bush",
+    "ref": "Exodus 3:2",
+    "shot": false,
+    "mean_luma": 52.79,
+    "dark_fraction": 0.001,
+    "motion_mae": 4.055,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.634,
+    "errors": []
+  },
+  {
+    "i": 72,
+    "id": "exo-4-31",
+    "ref": "Exodus 4:31",
+    "shot": true,
+    "mean_luma": 123.84,
+    "dark_fraction": 0.0052,
+    "motion_mae": 18.937,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.738,
+    "errors": []
+  },
+  {
+    "i": 73,
+    "id": "exo-5-1",
+    "ref": "Exodus 5:1",
+    "shot": true,
+    "mean_luma": 78.01,
+    "dark_fraction": 0.1281,
+    "motion_mae": 2.408,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.572,
+    "errors": []
+  },
+  {
+    "i": 74,
+    "id": "exo-5-2",
+    "ref": "Exodus 5:2",
+    "shot": true,
+    "mean_luma": 103.59,
+    "dark_fraction": 0.0005,
+    "motion_mae": 3.303,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.099,
+    "errors": []
+  },
+  {
+    "i": 75,
+    "id": "exo-7-10",
+    "ref": "Exodus 7:10",
+    "shot": true,
+    "mean_luma": 77.2,
+    "dark_fraction": 0.1288,
+    "motion_mae": 2.477,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.905,
+    "errors": []
+  },
+  {
+    "i": 76,
+    "id": "exo-7-11",
+    "ref": "Exodus 7:11",
+    "shot": true,
+    "mean_luma": 105.13,
+    "dark_fraction": 0.0511,
+    "motion_mae": 4.284,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.245,
+    "errors": []
+  },
+  {
+    "i": 77,
+    "id": "exo-8-8",
+    "ref": "Exodus 8:8",
+    "shot": true,
+    "mean_luma": 93.88,
+    "dark_fraction": 0.1123,
+    "motion_mae": 3.365,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.032,
+    "errors": []
+  },
+  {
+    "i": 78,
+    "id": "exo-8-15",
+    "ref": "Exodus 8:15",
+    "shot": true,
+    "mean_luma": 83.73,
+    "dark_fraction": 0.1142,
+    "motion_mae": 4.054,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.319,
+    "errors": []
+  },
+  {
+    "i": 79,
+    "id": "exo-8-26",
+    "ref": "Exodus 8:26",
+    "shot": true,
+    "mean_luma": 72.99,
+    "dark_fraction": 0.1501,
+    "motion_mae": 3.377,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.123,
+    "errors": []
+  },
+  {
+    "i": 80,
+    "id": "exo-9-7",
+    "ref": "Exodus 9:7",
+    "shot": true,
+    "mean_luma": 87.12,
+    "dark_fraction": 0.0844,
+    "motion_mae": 4.191,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.135,
+    "errors": []
+  },
+  {
+    "i": 81,
+    "id": "exo-9-27",
+    "ref": "Exodus 9:27",
+    "shot": true,
+    "mean_luma": 78.35,
+    "dark_fraction": 0.1479,
+    "motion_mae": 2.467,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.189,
+    "errors": []
+  },
+  {
+    "i": 82,
+    "id": "exo-10-3",
+    "ref": "Exodus 10:3",
+    "shot": true,
+    "mean_luma": 79.2,
+    "dark_fraction": 0.1277,
+    "motion_mae": 2.486,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.802,
+    "errors": []
+  },
+  {
+    "i": 83,
+    "id": "exo-10-20",
+    "ref": "Exodus 10:20",
+    "shot": true,
+    "mean_luma": 87.93,
+    "dark_fraction": 0.0884,
+    "motion_mae": 4.152,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.813,
+    "errors": []
+  },
+  {
+    "i": 84,
+    "id": "exo-10-25",
+    "ref": "Exodus 10:25",
+    "shot": true,
+    "mean_luma": 55.36,
+    "dark_fraction": 0.1963,
+    "motion_mae": 2.437,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.889,
+    "errors": []
+  },
+  {
+    "i": 85,
+    "id": "exo-11-4",
+    "ref": "Exodus 11:4",
+    "shot": true,
+    "mean_luma": 68.82,
+    "dark_fraction": 0.1462,
+    "motion_mae": 2.67,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.857,
+    "errors": []
+  },
+  {
+    "i": 86,
+    "id": "exo-12-8",
+    "ref": "Exodus 12:8",
+    "shot": true,
+    "mean_luma": 90.62,
+    "dark_fraction": 0.0187,
+    "motion_mae": 23.188,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.895,
+    "errors": []
+  },
+  {
+    "i": 87,
+    "id": "exo-12-31",
+    "ref": "Exodus 12:31",
+    "shot": true,
+    "mean_luma": 53.43,
+    "dark_fraction": 0.1807,
+    "motion_mae": 2.812,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.125,
+    "errors": []
+  },
+  {
+    "i": 88,
+    "id": "exo-13-8",
+    "ref": "Exodus 13:8",
+    "shot": true,
+    "mean_luma": 48.69,
+    "dark_fraction": 0.2864,
+    "motion_mae": 1.917,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.994,
+    "errors": []
+  },
+  {
+    "i": 89,
+    "id": "redsea",
+    "ref": "Exodus 14:22",
+    "shot": false,
+    "mean_luma": 112.98,
+    "dark_fraction": 0.0105,
+    "motion_mae": 9.098,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.843,
+    "errors": []
+  },
+  {
+    "i": 90,
+    "id": "exo-17-15",
+    "ref": "Exodus 17:15",
+    "shot": true,
+    "mean_luma": 119.12,
+    "dark_fraction": 0.0,
+    "motion_mae": 6.32,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.115,
+    "errors": []
+  },
+  {
+    "i": 91,
+    "id": "exo-24-4",
+    "ref": "Exodus 24:4",
+    "shot": true,
+    "mean_luma": 130.46,
+    "dark_fraction": 0.0003,
+    "motion_mae": 4.969,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.344,
+    "errors": []
+  },
+  {
+    "i": 92,
+    "id": "exo-32-6",
+    "ref": "Exodus 32:6",
+    "shot": true,
+    "mean_luma": 101.86,
+    "dark_fraction": 0.0,
+    "motion_mae": 9.903,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.345,
+    "errors": []
+  },
+  {
+    "i": 93,
+    "id": "lev-9-24",
+    "ref": "Leviticus 9:24",
+    "shot": true,
+    "mean_luma": 136.02,
+    "dark_fraction": 0.0044,
+    "motion_mae": 21.319,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.37,
+    "errors": []
+  },
+  {
+    "i": 94,
+    "id": "num-16-22",
+    "ref": "Numbers 16:22",
+    "shot": true,
+    "mean_luma": 109.37,
+    "dark_fraction": 0.0,
+    "motion_mae": 17.393,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.251,
+    "errors": []
+  },
+  {
+    "i": 95,
+    "id": "num-20-6",
+    "ref": "Numbers 20:6",
+    "shot": true,
+    "mean_luma": 135.36,
+    "dark_fraction": 0.0036,
+    "motion_mae": 15.076,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.495,
+    "errors": []
+  },
+  {
+    "i": 96,
+    "id": "deu-4-1",
+    "ref": "Deuteronomy 4:1",
+    "shot": true,
+    "mean_luma": 127.17,
+    "dark_fraction": 0.01,
+    "motion_mae": 2.861,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.303,
+    "errors": []
+  },
+  {
+    "i": 97,
+    "id": "deu-5-1",
+    "ref": "Deuteronomy 5:1",
+    "shot": true,
+    "mean_luma": 179.51,
+    "dark_fraction": 0.0006,
+    "motion_mae": 4.037,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.441,
+    "errors": []
+  },
+  {
+    "i": 98,
+    "id": "deu-6-4",
+    "ref": "Deuteronomy 6:4",
+    "shot": true,
+    "mean_luma": 144.69,
+    "dark_fraction": 0.0008,
+    "motion_mae": 3.915,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.423,
+    "errors": []
+  },
+  {
+    "i": 99,
+    "id": "deu-6-7",
+    "ref": "Deuteronomy 6:7",
+    "shot": true,
+    "mean_luma": 56.46,
+    "dark_fraction": 0.2515,
+    "motion_mae": 2.397,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.664,
+    "errors": []
+  },
+  {
+    "i": 100,
+    "id": "deu-9-1",
+    "ref": "Deuteronomy 9:1",
+    "shot": true,
+    "mean_luma": 145.36,
+    "dark_fraction": 0.0,
+    "motion_mae": 4.772,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.432,
+    "errors": []
+  },
+  {
+    "i": 101,
+    "id": "deu-11-19",
+    "ref": "Deuteronomy 11:19",
+    "shot": true,
+    "mean_luma": 49.3,
+    "dark_fraction": 0.2181,
+    "motion_mae": 1.815,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.516,
+    "errors": []
+  },
+  {
+    "i": 102,
+    "id": "deu-11-26",
+    "ref": "Deuteronomy 11:26",
+    "shot": true,
+    "mean_luma": 154.99,
+    "dark_fraction": 0.0007,
+    "motion_mae": 4.012,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.55,
+    "errors": []
+  },
+  {
+    "i": 103,
+    "id": "deu-27-5",
+    "ref": "Deuteronomy 27:5",
+    "shot": true,
+    "mean_luma": 123.57,
+    "dark_fraction": 0.0014,
+    "motion_mae": 4.779,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.09,
+    "errors": []
+  },
+  {
+    "i": 104,
+    "id": "deu-27-9",
+    "ref": "Deuteronomy 27:9",
+    "shot": true,
+    "mean_luma": 105.16,
+    "dark_fraction": 0.0062,
+    "motion_mae": 4.161,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.152,
+    "errors": []
+  },
+  {
+    "i": 105,
+    "id": "deu-30-11",
+    "ref": "Deuteronomy 30:11",
+    "shot": true,
+    "mean_luma": 122.71,
+    "dark_fraction": 0.0138,
+    "motion_mae": 3.656,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.175,
+    "errors": []
+  },
+  {
+    "i": 106,
+    "id": "deu-31-1",
+    "ref": "Deuteronomy 31:1",
+    "shot": true,
+    "mean_luma": 160.22,
+    "dark_fraction": 0.0004,
+    "motion_mae": 3.813,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.235,
+    "errors": []
+  },
+  {
+    "i": 107,
+    "id": "deu-32-1",
+    "ref": "Deuteronomy 32:1",
+    "shot": true,
+    "mean_luma": 148.41,
+    "dark_fraction": 0.0007,
+    "motion_mae": 3.852,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.071,
+    "errors": []
+  },
+  {
+    "i": 108,
+    "id": "deu-32-4",
+    "ref": "Deuteronomy 32:4",
+    "shot": true,
+    "mean_luma": 144.12,
+    "dark_fraction": 0.0,
+    "motion_mae": 5.08,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.066,
+    "errors": []
+  },
+  {
+    "i": 109,
+    "id": "deu-32-7",
+    "ref": "Deuteronomy 32:7",
+    "shot": true,
+    "mean_luma": 121.13,
+    "dark_fraction": 0.0002,
+    "motion_mae": 2.258,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.984,
+    "errors": []
+  },
+  {
+    "i": 110,
+    "id": "jos-4-6",
+    "ref": "Joshua 4:6",
+    "shot": true,
+    "mean_luma": 124.13,
+    "dark_fraction": 0.0112,
+    "motion_mae": 4.184,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.097,
+    "errors": []
+  },
+  {
+    "i": 111,
+    "id": "jos-4-22",
+    "ref": "Joshua 4:22",
+    "shot": true,
+    "mean_luma": 135.75,
+    "dark_fraction": 0.0108,
+    "motion_mae": 2.903,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.108,
+    "errors": []
+  },
+  {
+    "i": 112,
+    "id": "jericho",
+    "ref": "Joshua 6:20",
+    "shot": false,
+    "mean_luma": 89.75,
+    "dark_fraction": 0.0039,
+    "motion_mae": 10.003,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.258,
+    "errors": []
+  },
+  {
+    "i": 113,
+    "id": "jos-8-30",
+    "ref": "Joshua 8:30",
+    "shot": true,
+    "mean_luma": 126.65,
+    "dark_fraction": 0.0013,
+    "motion_mae": 5.071,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.15,
+    "errors": []
+  },
+  {
+    "i": 114,
+    "id": "jos-23-2",
+    "ref": "Joshua 23:2",
+    "shot": true,
+    "mean_luma": 131.45,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.764,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.107,
+    "errors": []
+  },
+  {
+    "i": 115,
+    "id": "jos-23-5",
+    "ref": "Joshua 23:5",
+    "shot": true,
+    "mean_luma": 113.53,
+    "dark_fraction": 0.0025,
+    "motion_mae": 3.743,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.092,
+    "errors": []
+  },
+  {
+    "i": 116,
+    "id": "jos-24-2",
+    "ref": "Joshua 24:2",
+    "shot": true,
+    "mean_luma": 118.77,
+    "dark_fraction": 0.0014,
+    "motion_mae": 2.962,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.187,
+    "errors": []
+  },
+  {
+    "i": 117,
+    "id": "jos-24-19",
+    "ref": "Joshua 24:19",
+    "shot": true,
+    "mean_luma": 131.16,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.105,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.053,
+    "errors": []
+  },
+  {
+    "i": 118,
+    "id": "jdg-6-24",
+    "ref": "Judges 6:24",
+    "shot": true,
+    "mean_luma": 92.98,
+    "dark_fraction": 0.0001,
+    "motion_mae": 4.866,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.035,
+    "errors": []
+  },
+  {
+    "i": 119,
+    "id": "jdg-21-4",
+    "ref": "Judges 21:4",
+    "shot": true,
+    "mean_luma": 103.62,
+    "dark_fraction": 0.0,
+    "motion_mae": 4.407,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.083,
+    "errors": []
+  },
+  {
+    "i": 120,
+    "id": "rut-1-8",
+    "ref": "Ruth 1:8",
+    "shot": true,
+    "mean_luma": 129.32,
+    "dark_fraction": 0.0059,
+    "motion_mae": 28.736,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.656,
+    "errors": []
+  },
+  {
+    "i": 121,
+    "id": "rut-1-10",
+    "ref": "Ruth 1:10",
+    "shot": true,
+    "mean_luma": 131.67,
+    "dark_fraction": 0.0098,
+    "motion_mae": 2.503,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.682,
+    "errors": []
+  },
+  {
+    "i": 122,
+    "id": "rut-1-15",
+    "ref": "Ruth 1:15",
+    "shot": true,
+    "mean_luma": 128.96,
+    "dark_fraction": 0.0041,
+    "motion_mae": 2.988,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.685,
+    "errors": []
+  },
+  {
+    "i": 123,
+    "id": "rut-1-19",
+    "ref": "Ruth 1:19",
+    "shot": true,
+    "mean_luma": 117.5,
+    "dark_fraction": 0.0048,
+    "motion_mae": 14.229,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.641,
+    "errors": []
+  },
+  {
+    "i": 124,
+    "id": "rut-2-2",
+    "ref": "Ruth 2:2",
+    "shot": true,
+    "mean_luma": 131.76,
+    "dark_fraction": 0.0035,
+    "motion_mae": 2.921,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.925,
+    "errors": []
+  },
+  {
+    "i": 125,
+    "id": "rut-2-3",
+    "ref": "Ruth 2:3",
+    "shot": true,
+    "mean_luma": 125.14,
+    "dark_fraction": 0.0011,
+    "motion_mae": 5.69,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.03,
+    "errors": []
+  },
+  {
+    "i": 126,
+    "id": "rut-2-8",
+    "ref": "Ruth 2:8",
+    "shot": true,
+    "mean_luma": 117.51,
+    "dark_fraction": 0.0024,
+    "motion_mae": 8.323,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.15,
+    "errors": []
+  },
+  {
+    "i": 127,
+    "id": "rut-2-11",
+    "ref": "Ruth 2:11",
+    "shot": true,
+    "mean_luma": 103.47,
+    "dark_fraction": 0.0,
+    "motion_mae": 5.807,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.054,
+    "errors": []
+  },
+  {
+    "i": 128,
+    "id": "rut-2-15",
+    "ref": "Ruth 2:15",
+    "shot": true,
+    "mean_luma": 122.82,
+    "dark_fraction": 0.0011,
+    "motion_mae": 8.383,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.963,
+    "errors": []
+  },
+  {
+    "i": 129,
+    "id": "rut-2-20",
+    "ref": "Ruth 2:20",
+    "shot": true,
+    "mean_luma": 56.04,
+    "dark_fraction": 0.2671,
+    "motion_mae": 2.35,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.034,
+    "errors": []
+  },
+  {
+    "i": 130,
+    "id": "rut-3-1",
+    "ref": "Ruth 3:1",
+    "shot": true,
+    "mean_luma": 78.57,
+    "dark_fraction": 0.0839,
+    "motion_mae": 2.656,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.005,
+    "errors": []
+  },
+  {
+    "i": 131,
+    "id": "rut-3-5",
+    "ref": "Ruth 3:5",
+    "shot": true,
+    "mean_luma": 72.98,
+    "dark_fraction": 0.119,
+    "motion_mae": 3.391,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.116,
+    "errors": []
+  },
+  {
+    "i": 132,
+    "id": "rut-3-9",
+    "ref": "Ruth 3:9",
+    "shot": true,
+    "mean_luma": 68.28,
+    "dark_fraction": 0.0537,
+    "motion_mae": 5.409,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.824,
+    "errors": []
+  },
+  {
+    "i": 133,
+    "id": "rut-4-13",
+    "ref": "Ruth 4:13",
+    "shot": true,
+    "mean_luma": 120.77,
+    "dark_fraction": 0.0062,
+    "motion_mae": 6.1,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.079,
+    "errors": []
+  },
+  {
+    "i": 134,
+    "id": "1sa-3-4",
+    "ref": "1 Samuel 3:4",
+    "shot": true,
+    "mean_luma": 81.91,
+    "dark_fraction": 0.0045,
+    "motion_mae": 2.202,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.871,
+    "errors": []
+  },
+  {
+    "i": 135,
+    "id": "1sa-3-9",
+    "ref": "1 Samuel 3:9",
+    "shot": true,
+    "mean_luma": 91.84,
+    "dark_fraction": 0.0042,
+    "motion_mae": 3.078,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.976,
+    "errors": []
+  },
+  {
+    "i": 136,
+    "id": "1sa-7-3",
+    "ref": "1 Samuel 7:3",
+    "shot": true,
+    "mean_luma": 125.51,
+    "dark_fraction": 0.0108,
+    "motion_mae": 3.017,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.781,
+    "errors": []
+  },
+  {
+    "i": 137,
+    "id": "1sa-8-10",
+    "ref": "1 Samuel 8:10",
+    "shot": true,
+    "mean_luma": 124.8,
+    "dark_fraction": 0.0069,
+    "motion_mae": 4.924,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.628,
+    "errors": []
+  },
+  {
+    "i": 138,
+    "id": "1sa-8-14",
+    "ref": "1 Samuel 8:14",
+    "shot": true,
+    "mean_luma": 129.14,
+    "dark_fraction": 0.0061,
+    "motion_mae": 3.282,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.758,
+    "errors": []
+  },
+  {
+    "i": 139,
+    "id": "1sa-10-24",
+    "ref": "1 Samuel 10:24",
+    "shot": true,
+    "mean_luma": 133.34,
+    "dark_fraction": 0.0005,
+    "motion_mae": 2.922,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.777,
+    "errors": []
+  },
+  {
+    "i": 140,
+    "id": "1sa-12-1",
+    "ref": "1 Samuel 12:1",
+    "shot": true,
+    "mean_luma": 145.04,
+    "dark_fraction": 0.0015,
+    "motion_mae": 4.457,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.954,
+    "errors": []
+  },
+  {
+    "i": 141,
+    "id": "1sa-12-14",
+    "ref": "1 Samuel 12:14",
+    "shot": true,
+    "mean_luma": 150.28,
+    "dark_fraction": 0.003,
+    "motion_mae": 1.808,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.974,
+    "errors": []
+  },
+  {
+    "i": 142,
+    "id": "1sa-13-11",
+    "ref": "1 Samuel 13:11",
+    "shot": true,
+    "mean_luma": 136.5,
+    "dark_fraction": 0.0076,
+    "motion_mae": 3.362,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.834,
+    "errors": []
+  },
+  {
+    "i": 143,
+    "id": "1sa-14-35",
+    "ref": "1 Samuel 14:35",
+    "shot": true,
+    "mean_luma": 108.53,
+    "dark_fraction": 0.0,
+    "motion_mae": 4.355,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.845,
+    "errors": []
+  },
+  {
+    "i": 144,
+    "id": "1sa-15-14",
+    "ref": "1 Samuel 15:14",
+    "shot": true,
+    "mean_luma": 121.19,
+    "dark_fraction": 0.004,
+    "motion_mae": 5.943,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.384,
+    "errors": []
+  },
+  {
+    "i": 145,
+    "id": "1sa-15-22",
+    "ref": "1 Samuel 15:22",
+    "shot": true,
+    "mean_luma": 135.16,
+    "dark_fraction": 0.0037,
+    "motion_mae": 3.693,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.43,
+    "errors": []
+  },
+  {
+    "i": 146,
+    "id": "1sa-17-4",
+    "ref": "1 Samuel 17:4",
+    "shot": true,
+    "mean_luma": 98.26,
+    "dark_fraction": 0.0,
+    "motion_mae": 6.18,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.356,
+    "errors": []
+  },
+  {
+    "i": 147,
+    "id": "1sa-17-9",
+    "ref": "1 Samuel 17:9",
+    "shot": true,
+    "mean_luma": 95.65,
+    "dark_fraction": 0.0,
+    "motion_mae": 6.38,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.293,
+    "errors": []
+  },
+  {
+    "i": 148,
+    "id": "1sa-17-40",
+    "ref": "1 Samuel 17:40",
+    "shot": true,
+    "mean_luma": 100.98,
+    "dark_fraction": 0.0,
+    "motion_mae": 12.128,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.061,
+    "errors": []
+  },
+  {
+    "i": 149,
+    "id": "1sa-17-44",
+    "ref": "1 Samuel 17:44",
+    "shot": true,
+    "mean_luma": 100.32,
+    "dark_fraction": 0.0,
+    "motion_mae": 12.063,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.194,
+    "errors": []
+  },
+  {
+    "i": 150,
+    "id": "david",
+    "ref": "1 Samuel 17:45",
+    "shot": false,
+    "mean_luma": 96.22,
+    "dark_fraction": 0.0006,
+    "motion_mae": 4.011,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.118,
+    "errors": []
+  },
+  {
+    "i": 151,
+    "id": "1sa-18-8",
+    "ref": "1 Samuel 18:8",
+    "shot": true,
+    "mean_luma": 62.7,
+    "dark_fraction": 0.1282,
+    "motion_mae": 5.449,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.035,
+    "errors": []
+  },
+  {
+    "i": 152,
+    "id": "1sa-20-30",
+    "ref": "1 Samuel 20:30",
+    "shot": true,
+    "mean_luma": 62.29,
+    "dark_fraction": 0.1224,
+    "motion_mae": 4.865,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.253,
+    "errors": []
+  },
+  {
+    "i": 153,
+    "id": "1sa-22-7",
+    "ref": "1 Samuel 22:7",
+    "shot": true,
+    "mean_luma": 63.34,
+    "dark_fraction": 0.1563,
+    "motion_mae": 5.745,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.822,
+    "errors": []
+  },
+  {
+    "i": 154,
+    "id": "2sa-24-25",
+    "ref": "2 Samuel 24:25",
+    "shot": true,
+    "mean_luma": 121.4,
+    "dark_fraction": 0.0002,
+    "motion_mae": 4.304,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.585,
+    "errors": []
+  },
+  {
+    "i": 155,
+    "id": "1ki-13-4",
+    "ref": "1 Kings 13:4",
+    "shot": true,
+    "mean_luma": 121.24,
+    "dark_fraction": 0.0063,
+    "motion_mae": 2.549,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.832,
+    "errors": []
+  },
+  {
+    "i": 156,
+    "id": "1ki-17-1",
+    "ref": "1 Kings 17:1",
+    "shot": true,
+    "mean_luma": 83.4,
+    "dark_fraction": 0.098,
+    "motion_mae": 2.371,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.608,
+    "errors": []
+  },
+  {
+    "i": 157,
+    "id": "1ki-18-15",
+    "ref": "1 Kings 18:15",
+    "shot": true,
+    "mean_luma": 122.5,
+    "dark_fraction": 0.0055,
+    "motion_mae": 2.418,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.347,
+    "errors": []
+  },
+  {
+    "i": 158,
+    "id": "1ki-18-24",
+    "ref": "1 Kings 18:24",
+    "shot": true,
+    "mean_luma": 133.66,
+    "dark_fraction": 0.0068,
+    "motion_mae": 2.735,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.272,
+    "errors": []
+  },
+  {
+    "i": 159,
+    "id": "1ki-18-26",
+    "ref": "1 Kings 18:26",
+    "shot": true,
+    "mean_luma": 128.21,
+    "dark_fraction": 0.0013,
+    "motion_mae": 13.791,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.168,
+    "errors": []
+  },
+  {
+    "i": 160,
+    "id": "1ki-18-32",
+    "ref": "1 Kings 18:32",
+    "shot": true,
+    "mean_luma": 115.38,
+    "dark_fraction": 0.0085,
+    "motion_mae": 4.583,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.146,
+    "errors": []
+  },
+  {
+    "i": 161,
+    "id": "1ki-18-33",
+    "ref": "1 Kings 18:33",
+    "shot": true,
+    "mean_luma": 128.82,
+    "dark_fraction": 0.001,
+    "motion_mae": 3.992,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.022,
+    "errors": []
+  },
+  {
+    "i": 162,
+    "id": "1ki-18-39",
+    "ref": "1 Kings 18:39",
+    "shot": true,
+    "mean_luma": 131.68,
+    "dark_fraction": 0.0003,
+    "motion_mae": 16.007,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.898,
+    "errors": []
+  },
+  {
+    "i": 163,
+    "id": "1ki-19-10",
+    "ref": "1 Kings 19:10",
+    "shot": true,
+    "mean_luma": 151.29,
+    "dark_fraction": 0.0034,
+    "motion_mae": 2.612,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.889,
+    "errors": []
+  },
+  {
+    "i": 164,
+    "id": "1ki-21-20",
+    "ref": "1 Kings 21:20",
+    "shot": true,
+    "mean_luma": 147.65,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.776,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.92,
+    "errors": []
+  },
+  {
+    "i": 165,
+    "id": "2ki-1-10",
+    "ref": "2 Kings 1:10",
+    "shot": true,
+    "mean_luma": 136.55,
+    "dark_fraction": 0.0063,
+    "motion_mae": 2.155,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.922,
+    "errors": []
+  },
+  {
+    "i": 166,
+    "id": "1ch-21-16",
+    "ref": "1 Chronicles 21:16",
+    "shot": true,
+    "mean_luma": 115.94,
+    "dark_fraction": 0.0004,
+    "motion_mae": 14.848,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.957,
+    "errors": []
+  },
+  {
+    "i": 167,
+    "id": "1ch-21-26",
+    "ref": "1 Chronicles 21:26",
+    "shot": true,
+    "mean_luma": 120.86,
+    "dark_fraction": 0.0045,
+    "motion_mae": 4.594,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.988,
+    "errors": []
+  },
+  {
+    "i": 168,
+    "id": "1ch-29-20",
+    "ref": "1 Chronicles 29:20",
+    "shot": true,
+    "mean_luma": 121.76,
+    "dark_fraction": 0.0004,
+    "motion_mae": 19.559,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.111,
+    "errors": []
+  },
+  {
+    "i": 169,
+    "id": "2ch-7-3",
+    "ref": "2 Chronicles 7:3",
+    "shot": true,
+    "mean_luma": 124.32,
+    "dark_fraction": 0.0004,
+    "motion_mae": 17.857,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.123,
+    "errors": []
+  },
+  {
+    "i": 170,
+    "id": "2ch-16-10",
+    "ref": "2 Chronicles 16:10",
+    "shot": true,
+    "mean_luma": 62.11,
+    "dark_fraction": 0.1566,
+    "motion_mae": 3.059,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.95,
+    "errors": []
+  },
+  {
+    "i": 171,
+    "id": "2ch-20-18",
+    "ref": "2 Chronicles 20:18",
+    "shot": true,
+    "mean_luma": 124.89,
+    "dark_fraction": 0.0072,
+    "motion_mae": 19.671,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.064,
+    "errors": []
+  },
+  {
+    "i": 172,
+    "id": "2ch-26-19",
+    "ref": "2 Chronicles 26:19",
+    "shot": true,
+    "mean_luma": 121.34,
+    "dark_fraction": 0.0081,
+    "motion_mae": 3.557,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.112,
+    "errors": []
+  },
+  {
+    "i": 173,
+    "id": "2ch-29-30",
+    "ref": "2 Chronicles 29:30",
+    "shot": true,
+    "mean_luma": 122.03,
+    "dark_fraction": 0.0002,
+    "motion_mae": 16.113,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.133,
+    "errors": []
+  },
+  {
+    "i": 174,
+    "id": "ezr-3-2",
+    "ref": "Ezra 3:2",
+    "shot": true,
+    "mean_luma": 81.42,
+    "dark_fraction": 0.0,
+    "motion_mae": 4.647,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.116,
+    "errors": []
+  },
+  {
+    "i": 175,
+    "id": "neh-8-6",
+    "ref": "Nehemiah 8:6",
+    "shot": true,
+    "mean_luma": 96.26,
+    "dark_fraction": 0.0,
+    "motion_mae": 19.356,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.102,
+    "errors": []
+  },
+  {
+    "i": 176,
+    "id": "neh-8-10",
+    "ref": "Nehemiah 8:10",
+    "shot": true,
+    "mean_luma": 137.27,
+    "dark_fraction": 0.0245,
+    "motion_mae": 30.838,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.211,
+    "errors": []
+  },
+  {
+    "i": 177,
+    "id": "est-1-5",
+    "ref": "Esther 1:5",
+    "shot": true,
+    "mean_luma": 63.71,
+    "dark_fraction": 0.1827,
+    "motion_mae": 25.517,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.923,
+    "errors": []
+  },
+  {
+    "i": 178,
+    "id": "est-1-12",
+    "ref": "Esther 1:12",
+    "shot": true,
+    "mean_luma": 53.43,
+    "dark_fraction": 0.1583,
+    "motion_mae": 5.312,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.904,
+    "errors": []
+  },
+  {
+    "i": 179,
+    "id": "est-2-17",
+    "ref": "Esther 2:17",
+    "shot": true,
+    "mean_luma": 101.68,
+    "dark_fraction": 0.0231,
+    "motion_mae": 7.716,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.853,
+    "errors": []
+  },
+  {
+    "i": 180,
+    "id": "est-2-18",
+    "ref": "Esther 2:18",
+    "shot": true,
+    "mean_luma": 66.56,
+    "dark_fraction": 0.1071,
+    "motion_mae": 26.41,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.866,
+    "errors": []
+  },
+  {
+    "i": 181,
+    "id": "est-4-4",
+    "ref": "Esther 4:4",
+    "shot": true,
+    "mean_luma": 73.52,
+    "dark_fraction": 0.0735,
+    "motion_mae": 4.041,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.014,
+    "errors": []
+  },
+  {
+    "i": 182,
+    "id": "est-4-10",
+    "ref": "Esther 4:10",
+    "shot": true,
+    "mean_luma": 79.07,
+    "dark_fraction": 0.0628,
+    "motion_mae": 5.225,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.972,
+    "errors": []
+  },
+  {
+    "i": 183,
+    "id": "est-5-1",
+    "ref": "Esther 5:1",
+    "shot": true,
+    "mean_luma": 72.5,
+    "dark_fraction": 0.0741,
+    "motion_mae": 4.02,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.092,
+    "errors": []
+  },
+  {
+    "i": 184,
+    "id": "est-5-2",
+    "ref": "Esther 5:2",
+    "shot": true,
+    "mean_luma": 93.1,
+    "dark_fraction": 0.002,
+    "motion_mae": 6.964,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.896,
+    "errors": []
+  },
+  {
+    "i": 185,
+    "id": "est-5-5",
+    "ref": "Esther 5:5",
+    "shot": true,
+    "mean_luma": 63.71,
+    "dark_fraction": 0.1827,
+    "motion_mae": 25.517,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.943,
+    "errors": []
+  },
+  {
+    "i": 186,
+    "id": "est-6-1",
+    "ref": "Esther 6:1",
+    "shot": true,
+    "mean_luma": 72.21,
+    "dark_fraction": 0.0985,
+    "motion_mae": 6.035,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.901,
+    "errors": []
+  },
+  {
+    "i": 187,
+    "id": "est-7-1",
+    "ref": "Esther 7:1",
+    "shot": true,
+    "mean_luma": 63.92,
+    "dark_fraction": 0.1379,
+    "motion_mae": 28.431,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.993,
+    "errors": []
+  },
+  {
+    "i": 188,
+    "id": "est-7-3",
+    "ref": "Esther 7:3",
+    "shot": true,
+    "mean_luma": 67.01,
+    "dark_fraction": 0.1012,
+    "motion_mae": 3.853,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.916,
+    "errors": []
+  },
+  {
+    "i": 189,
+    "id": "est-7-5",
+    "ref": "Esther 7:5",
+    "shot": true,
+    "mean_luma": 68.15,
+    "dark_fraction": 0.1181,
+    "motion_mae": 6.02,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.953,
+    "errors": []
+  },
+  {
+    "i": 190,
+    "id": "est-7-6",
+    "ref": "Esther 7:6",
+    "shot": true,
+    "mean_luma": 73.21,
+    "dark_fraction": 0.0777,
+    "motion_mae": 4.857,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.887,
+    "errors": []
+  },
+  {
+    "i": 191,
+    "id": "est-8-3",
+    "ref": "Esther 8:3",
+    "shot": true,
+    "mean_luma": 85.97,
+    "dark_fraction": 0.0492,
+    "motion_mae": 4.589,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.013,
+    "errors": []
+  },
+  {
+    "i": 192,
+    "id": "est-8-4",
+    "ref": "Esther 8:4",
+    "shot": true,
+    "mean_luma": 92.6,
+    "dark_fraction": 0.0016,
+    "motion_mae": 7.642,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.015,
+    "errors": []
+  },
+  {
+    "i": 193,
+    "id": "est-8-7",
+    "ref": "Esther 8:7",
+    "shot": true,
+    "mean_luma": 89.56,
+    "dark_fraction": 0.1054,
+    "motion_mae": 5.033,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.814,
+    "errors": []
+  },
+  {
+    "i": 194,
+    "id": "est-9-12",
+    "ref": "Esther 9:12",
+    "shot": true,
+    "mean_luma": 88.14,
+    "dark_fraction": 0.0803,
+    "motion_mae": 3.725,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.027,
+    "errors": []
+  },
+  {
+    "i": 195,
+    "id": "job-1-4",
+    "ref": "Job 1:4",
+    "shot": true,
+    "mean_luma": 103.85,
+    "dark_fraction": 0.0135,
+    "motion_mae": 16.188,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.906,
+    "errors": []
+  },
+  {
+    "i": 196,
+    "id": "job-2-8",
+    "ref": "Job 2:8",
+    "shot": true,
+    "mean_luma": 95.75,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.798,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.789,
+    "errors": []
+  },
+  {
+    "i": 197,
+    "id": "job-3-1",
+    "ref": "Job 3:1",
+    "shot": true,
+    "mean_luma": 88.84,
+    "dark_fraction": 0.0099,
+    "motion_mae": 2.923,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.77,
+    "errors": []
+  },
+  {
+    "i": 198,
+    "id": "job-3-11",
+    "ref": "Job 3:11",
+    "shot": true,
+    "mean_luma": 86.48,
+    "dark_fraction": 0.0222,
+    "motion_mae": 4.222,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.91,
+    "errors": []
+  },
+  {
+    "i": 199,
+    "id": "job-7-3",
+    "ref": "Job 7:3",
+    "shot": true,
+    "mean_luma": 79.67,
+    "dark_fraction": 0.0304,
+    "motion_mae": 2.159,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.83,
+    "errors": []
+  },
+  {
+    "i": 200,
+    "id": "job-7-7",
+    "ref": "Job 7:7",
+    "shot": true,
+    "mean_luma": 79.78,
+    "dark_fraction": 0.0089,
+    "motion_mae": 2.268,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.86,
+    "errors": []
+  },
+  {
+    "i": 201,
+    "id": "job-10-1",
+    "ref": "Job 10:1",
+    "shot": true,
+    "mean_luma": 110.39,
+    "dark_fraction": 0.0011,
+    "motion_mae": 3.467,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.0,
+    "errors": []
+  },
+  {
+    "i": 202,
+    "id": "job-19-6",
+    "ref": "Job 19:6",
+    "shot": true,
+    "mean_luma": 111.36,
+    "dark_fraction": 0.0022,
+    "motion_mae": 2.331,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.098,
+    "errors": []
+  },
+  {
+    "i": 203,
+    "id": "job-30-16",
+    "ref": "Job 30:16",
+    "shot": true,
+    "mean_luma": 91.22,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.676,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.997,
+    "errors": []
+  },
+  {
+    "i": 204,
+    "id": "job-30-19",
+    "ref": "Job 30:19",
+    "shot": true,
+    "mean_luma": 91.65,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.662,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.055,
+    "errors": []
+  },
+  {
+    "i": 205,
+    "id": "job-42-3",
+    "ref": "Job 42:3",
+    "shot": true,
+    "mean_luma": 103.28,
+    "dark_fraction": 0.0064,
+    "motion_mae": 3.031,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.84,
+    "errors": []
+  },
+  {
+    "i": 206,
+    "id": "psa-13-1",
+    "ref": "Psalms 13:1",
+    "shot": true,
+    "mean_luma": 86.72,
+    "dark_fraction": 0.0249,
+    "motion_mae": 2.371,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.856,
+    "errors": []
+  },
+  {
+    "i": 207,
+    "id": "psa-22-1",
+    "ref": "Psalms 22:1",
+    "shot": true,
+    "mean_luma": 123.04,
+    "dark_fraction": 0.0018,
+    "motion_mae": 2.4,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.827,
+    "errors": []
+  },
+  {
+    "i": 208,
+    "id": "psa-31-9",
+    "ref": "Psalms 31:9",
+    "shot": true,
+    "mean_luma": 94.63,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.537,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.823,
+    "errors": []
+  },
+  {
+    "i": 209,
+    "id": "psa-32-3",
+    "ref": "Psalms 32:3",
+    "shot": true,
+    "mean_luma": 63.7,
+    "dark_fraction": 0.2095,
+    "motion_mae": 4.113,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.946,
+    "errors": []
+  },
+  {
+    "i": 210,
+    "id": "psa-34-11",
+    "ref": "Psalms 34:11",
+    "shot": true,
+    "mean_luma": 41.67,
+    "dark_fraction": 0.2362,
+    "motion_mae": 2.526,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.938,
+    "errors": []
+  },
+  {
+    "i": 211,
+    "id": "psa-38-3",
+    "ref": "Psalms 38:3",
+    "shot": true,
+    "mean_luma": 93.57,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.885,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.958,
+    "errors": []
+  },
+  {
+    "i": 212,
+    "id": "psa-38-17",
+    "ref": "Psalms 38:17",
+    "shot": true,
+    "mean_luma": 97.58,
+    "dark_fraction": 0.0069,
+    "motion_mae": 3.584,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.943,
+    "errors": []
+  },
+  {
+    "i": 213,
+    "id": "psa-42-3",
+    "ref": "Psalms 42:3",
+    "shot": true,
+    "mean_luma": 96.23,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.469,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.853,
+    "errors": []
+  },
+  {
+    "i": 214,
+    "id": "psa-51-1",
+    "ref": "Psalms 51:1",
+    "shot": true,
+    "mean_luma": 50.74,
+    "dark_fraction": 0.2065,
+    "motion_mae": 2.686,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.853,
+    "errors": []
+  },
+  {
+    "i": 215,
+    "id": "psa-51-7",
+    "ref": "Psalms 51:7",
+    "shot": true,
+    "mean_luma": 48.6,
+    "dark_fraction": 0.1902,
+    "motion_mae": 3.156,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.823,
+    "errors": []
+  },
+  {
+    "i": 216,
+    "id": "psa-69-1",
+    "ref": "Psalms 69:1",
+    "shot": true,
+    "mean_luma": 80.06,
+    "dark_fraction": 0.0276,
+    "motion_mae": 2.144,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.847,
+    "errors": []
+  },
+  {
+    "i": 217,
+    "id": "psa-77-1",
+    "ref": "Psalms 77:1",
+    "shot": true,
+    "mean_luma": 90.05,
+    "dark_fraction": 0.0096,
+    "motion_mae": 2.262,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.018,
+    "errors": []
+  },
+  {
+    "i": 218,
+    "id": "psa-78-3",
+    "ref": "Psalms 78:3",
+    "shot": true,
+    "mean_luma": 50.19,
+    "dark_fraction": 0.3043,
+    "motion_mae": 1.885,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.911,
+    "errors": []
+  },
+  {
+    "i": 219,
+    "id": "psa-88-1",
+    "ref": "Psalms 88:1",
+    "shot": true,
+    "mean_luma": 85.2,
+    "dark_fraction": 0.0233,
+    "motion_mae": 1.685,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.959,
+    "errors": []
+  },
+  {
+    "i": 220,
+    "id": "psa-102-1",
+    "ref": "Psalms 102:1",
+    "shot": true,
+    "mean_luma": 86.01,
+    "dark_fraction": 0.0102,
+    "motion_mae": 1.982,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.926,
+    "errors": []
+  },
+  {
+    "i": 221,
+    "id": "psa-102-3",
+    "ref": "Psalms 102:3",
+    "shot": true,
+    "mean_luma": 86.5,
+    "dark_fraction": 0.0112,
+    "motion_mae": 3.627,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.275,
+    "errors": []
+  },
+  {
+    "i": 222,
+    "id": "psa-105-17",
+    "ref": "Psalms 105:17",
+    "shot": true,
+    "mean_luma": 107.61,
+    "dark_fraction": 0.0,
+    "motion_mae": 7.017,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.408,
+    "errors": []
+  },
+  {
+    "i": 223,
+    "id": "psa-105-21",
+    "ref": "Psalms 105:21",
+    "shot": true,
+    "mean_luma": 104.89,
+    "dark_fraction": 0.0511,
+    "motion_mae": 5.077,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.543,
+    "errors": []
+  },
+  {
+    "i": 224,
+    "id": "psa-105-23",
+    "ref": "Psalms 105:23",
+    "shot": true,
+    "mean_luma": 106.46,
+    "dark_fraction": 0.0214,
+    "motion_mae": 5.83,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.397,
+    "errors": []
+  },
+  {
+    "i": 225,
+    "id": "psa-128-2",
+    "ref": "Psalms 128:2",
+    "shot": true,
+    "mean_luma": 110.22,
+    "dark_fraction": 0.0153,
+    "motion_mae": 18.869,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.091,
+    "errors": []
+  },
+  {
+    "i": 226,
+    "id": "psa-130-1",
+    "ref": "Psalms 130:1",
+    "shot": true,
+    "mean_luma": 81.34,
+    "dark_fraction": 0.0248,
+    "motion_mae": 1.668,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.066,
+    "errors": []
+  },
+  {
+    "i": 227,
+    "id": "psa-142-1",
+    "ref": "Psalms 142:1",
+    "shot": true,
+    "mean_luma": 88.29,
+    "dark_fraction": 0.01,
+    "motion_mae": 2.681,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.047,
+    "errors": []
+  },
+  {
+    "i": 228,
+    "id": "psa-143-4",
+    "ref": "Psalms 143:4",
+    "shot": true,
+    "mean_luma": 84.58,
+    "dark_fraction": 0.0206,
+    "motion_mae": 4.007,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.07,
+    "errors": []
+  },
+  {
+    "i": 229,
+    "id": "pro-1-8",
+    "ref": "Proverbs 1:8",
+    "shot": true,
+    "mean_luma": 52.3,
+    "dark_fraction": 0.3107,
+    "motion_mae": 2.535,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.068,
+    "errors": []
+  },
+  {
+    "i": 230,
+    "id": "pro-2-1",
+    "ref": "Proverbs 2:1",
+    "shot": true,
+    "mean_luma": 48.59,
+    "dark_fraction": 0.2594,
+    "motion_mae": 2.168,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.098,
+    "errors": []
+  },
+  {
+    "i": 231,
+    "id": "pro-3-1",
+    "ref": "Proverbs 3:1",
+    "shot": true,
+    "mean_luma": 74.03,
+    "dark_fraction": 0.0593,
+    "motion_mae": 3.529,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.099,
+    "errors": []
+  },
+  {
+    "i": 232,
+    "id": "pro-4-1",
+    "ref": "Proverbs 4:1",
+    "shot": true,
+    "mean_luma": 61.33,
+    "dark_fraction": 0.2572,
+    "motion_mae": 2.585,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.344,
+    "errors": []
+  },
+  {
+    "i": 233,
+    "id": "pro-4-5",
+    "ref": "Proverbs 4:5",
+    "shot": true,
+    "mean_luma": 45.09,
+    "dark_fraction": 0.2341,
+    "motion_mae": 2.584,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.869,
+    "errors": []
+  },
+  {
+    "i": 234,
+    "id": "pro-5-1",
+    "ref": "Proverbs 5:1",
+    "shot": true,
+    "mean_luma": 58.51,
+    "dark_fraction": 0.2916,
+    "motion_mae": 2.744,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.882,
+    "errors": []
+  },
+  {
+    "i": 235,
+    "id": "pro-6-1",
+    "ref": "Proverbs 6:1",
+    "shot": true,
+    "mean_luma": 70.72,
+    "dark_fraction": 0.0888,
+    "motion_mae": 2.91,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.968,
+    "errors": []
+  },
+  {
+    "i": 236,
+    "id": "pro-7-1",
+    "ref": "Proverbs 7:1",
+    "shot": true,
+    "mean_luma": 40.44,
+    "dark_fraction": 0.2656,
+    "motion_mae": 1.931,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.056,
+    "errors": []
+  },
+  {
+    "i": 237,
+    "id": "pro-10-1",
+    "ref": "Proverbs 10:1",
+    "shot": true,
+    "mean_luma": 80.38,
+    "dark_fraction": 0.0765,
+    "motion_mae": 2.863,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.173,
+    "errors": []
+  },
+  {
+    "i": 238,
+    "id": "pro-13-1",
+    "ref": "Proverbs 13:1",
+    "shot": true,
+    "mean_luma": 76.12,
+    "dark_fraction": 0.1113,
+    "motion_mae": 2.768,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.067,
+    "errors": []
+  },
+  {
+    "i": 239,
+    "id": "pro-15-15",
+    "ref": "Proverbs 15:15",
+    "shot": true,
+    "mean_luma": 85.47,
+    "dark_fraction": 0.0269,
+    "motion_mae": 17.975,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.015,
+    "errors": []
+  },
+  {
+    "i": 240,
+    "id": "pro-19-20",
+    "ref": "Proverbs 19:20",
+    "shot": true,
+    "mean_luma": 76.02,
+    "dark_fraction": 0.0544,
+    "motion_mae": 3.414,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.883,
+    "errors": []
+  },
+  {
+    "i": 241,
+    "id": "pro-22-6",
+    "ref": "Proverbs 22:6",
+    "shot": true,
+    "mean_luma": 82.76,
+    "dark_fraction": 0.0756,
+    "motion_mae": 3.375,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.146,
+    "errors": []
+  },
+  {
+    "i": 242,
+    "id": "pro-23-15",
+    "ref": "Proverbs 23:15",
+    "shot": true,
+    "mean_luma": 42.86,
+    "dark_fraction": 0.2559,
+    "motion_mae": 1.851,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.114,
+    "errors": []
+  },
+  {
+    "i": 243,
+    "id": "pro-24-13",
+    "ref": "Proverbs 24:13",
+    "shot": true,
+    "mean_luma": 75.25,
+    "dark_fraction": 0.1149,
+    "motion_mae": 2.985,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.217,
+    "errors": []
+  },
+  {
+    "i": 244,
+    "id": "pro-27-11",
+    "ref": "Proverbs 27:11",
+    "shot": true,
+    "mean_luma": 77.82,
+    "dark_fraction": 0.0585,
+    "motion_mae": 2.472,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.026,
+    "errors": []
+  },
+  {
+    "i": 245,
+    "id": "ecc-3-13",
+    "ref": "Ecclesiastes 3:13",
+    "shot": true,
+    "mean_luma": 106.6,
+    "dark_fraction": 0.0144,
+    "motion_mae": 18.302,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.241,
+    "errors": []
+  },
+  {
+    "i": 246,
+    "id": "ecc-9-7",
+    "ref": "Ecclesiastes 9:7",
+    "shot": true,
+    "mean_luma": 70.26,
+    "dark_fraction": 0.1613,
+    "motion_mae": 20.978,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.445,
+    "errors": []
+  },
+  {
+    "i": 247,
+    "id": "isa-1-2",
+    "ref": "Isaiah 1:2",
+    "shot": true,
+    "mean_luma": 120.3,
+    "dark_fraction": 0.001,
+    "motion_mae": 3.631,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.202,
+    "errors": []
+  },
+  {
+    "i": 248,
+    "id": "isa-2-1",
+    "ref": "Isaiah 2:1",
+    "shot": true,
+    "mean_luma": 155.33,
+    "dark_fraction": 0.0001,
+    "motion_mae": 1.788,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.176,
+    "errors": []
+  },
+  {
+    "i": 249,
+    "id": "isa-7-7",
+    "ref": "Isaiah 7:7",
+    "shot": true,
+    "mean_luma": 105.63,
+    "dark_fraction": 0.001,
+    "motion_mae": 4.192,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.271,
+    "errors": []
+  },
+  {
+    "i": 250,
+    "id": "isa-7-14",
+    "ref": "Isaiah 7:14",
+    "shot": true,
+    "mean_luma": 87.96,
+    "dark_fraction": 0.0198,
+    "motion_mae": 9.142,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.282,
+    "errors": []
+  },
+  {
+    "i": 251,
+    "id": "isa-9-6",
+    "ref": "Isaiah 9:6",
+    "shot": true,
+    "mean_luma": 87.9,
+    "dark_fraction": 0.0299,
+    "motion_mae": 7.585,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.281,
+    "errors": []
+  },
+  {
+    "i": 252,
+    "id": "isa-10-24",
+    "ref": "Isaiah 10:24",
+    "shot": true,
+    "mean_luma": 133.07,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.174,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.249,
+    "errors": []
+  },
+  {
+    "i": 253,
+    "id": "isa-22-15",
+    "ref": "Isaiah 22:15",
+    "shot": true,
+    "mean_luma": 88.02,
+    "dark_fraction": 0.0633,
+    "motion_mae": 3.409,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.18,
+    "errors": []
+  },
+  {
+    "i": 254,
+    "id": "isa-25-6",
+    "ref": "Isaiah 25:6",
+    "shot": true,
+    "mean_luma": 133.75,
+    "dark_fraction": 0.0014,
+    "motion_mae": 19.634,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.35,
+    "errors": []
+  },
+  {
+    "i": 255,
+    "id": "isa-28-14",
+    "ref": "Isaiah 28:14",
+    "shot": true,
+    "mean_luma": 159.17,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.504,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.298,
+    "errors": []
+  },
+  {
+    "i": 256,
+    "id": "isa-29-22",
+    "ref": "Isaiah 29:22",
+    "shot": true,
+    "mean_luma": 112.25,
+    "dark_fraction": 0.006,
+    "motion_mae": 3.018,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.256,
+    "errors": []
+  },
+  {
+    "i": 257,
+    "id": "isa-30-15",
+    "ref": "Isaiah 30:15",
+    "shot": true,
+    "mean_luma": 140.66,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.32,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.793,
+    "errors": []
+  },
+  {
+    "i": 258,
+    "id": "isa-33-13",
+    "ref": "Isaiah 33:13",
+    "shot": true,
+    "mean_luma": 93.8,
+    "dark_fraction": 0.0022,
+    "motion_mae": 2.334,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.54,
+    "errors": []
+  },
+  {
+    "i": 259,
+    "id": "isa-34-16",
+    "ref": "Isaiah 34:16",
+    "shot": true,
+    "mean_luma": 135.39,
+    "dark_fraction": 0.0067,
+    "motion_mae": 4.278,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.595,
+    "errors": []
+  },
+  {
+    "i": 260,
+    "id": "isa-42-18",
+    "ref": "Isaiah 42:18",
+    "shot": true,
+    "mean_luma": 117.58,
+    "dark_fraction": 0.0201,
+    "motion_mae": 3.563,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.812,
+    "errors": []
+  },
+  {
+    "i": 261,
+    "id": "isa-43-14",
+    "ref": "Isaiah 43:14",
+    "shot": true,
+    "mean_luma": 154.28,
+    "dark_fraction": 0.0004,
+    "motion_mae": 2.896,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.848,
+    "errors": []
+  },
+  {
+    "i": 262,
+    "id": "isa-44-1",
+    "ref": "Isaiah 44:1",
+    "shot": true,
+    "mean_luma": 118.03,
+    "dark_fraction": 0.0009,
+    "motion_mae": 3.557,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.122,
+    "errors": []
+  },
+  {
+    "i": 263,
+    "id": "isa-45-1",
+    "ref": "Isaiah 45:1",
+    "shot": true,
+    "mean_luma": 163.85,
+    "dark_fraction": 0.001,
+    "motion_mae": 2.171,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.017,
+    "errors": []
+  },
+  {
+    "i": 264,
+    "id": "isa-47-8",
+    "ref": "Isaiah 47:8",
+    "shot": true,
+    "mean_luma": 142.71,
+    "dark_fraction": 0.0009,
+    "motion_mae": 2.845,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.972,
+    "errors": []
+  },
+  {
+    "i": 265,
+    "id": "isa-48-1",
+    "ref": "Isaiah 48:1",
+    "shot": true,
+    "mean_luma": 126.02,
+    "dark_fraction": 0.0007,
+    "motion_mae": 2.049,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.576,
+    "errors": []
+  },
+  {
+    "i": 266,
+    "id": "isa-49-7",
+    "ref": "Isaiah 49:7",
+    "shot": true,
+    "mean_luma": 86.89,
+    "dark_fraction": 0.0044,
+    "motion_mae": 2.96,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.388,
+    "errors": []
+  },
+  {
+    "i": 267,
+    "id": "isa-50-1",
+    "ref": "Isaiah 50:1",
+    "shot": true,
+    "mean_luma": 165.58,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.505,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.481,
+    "errors": []
+  },
+  {
+    "i": 268,
+    "id": "isa-51-1",
+    "ref": "Isaiah 51:1",
+    "shot": true,
+    "mean_luma": 135.66,
+    "dark_fraction": 0.0007,
+    "motion_mae": 3.555,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.539,
+    "errors": []
+  },
+  {
+    "i": 269,
+    "id": "isa-52-3",
+    "ref": "Isaiah 52:3",
+    "shot": true,
+    "mean_luma": 146.72,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.304,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.438,
+    "errors": []
+  },
+  {
+    "i": 270,
+    "id": "isa-54-9",
+    "ref": "Isaiah 54:9",
+    "shot": true,
+    "mean_luma": 118.17,
+    "dark_fraction": 0.0041,
+    "motion_mae": 4.961,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.259,
+    "errors": []
+  },
+  {
+    "i": 271,
+    "id": "isa-55-6",
+    "ref": "Isaiah 55:6",
+    "shot": true,
+    "mean_luma": 97.02,
+    "dark_fraction": 0.0014,
+    "motion_mae": 2.333,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.404,
+    "errors": []
+  },
+  {
+    "i": 272,
+    "id": "isa-56-1",
+    "ref": "Isaiah 56:1",
+    "shot": true,
+    "mean_luma": 130.54,
+    "dark_fraction": 0.0012,
+    "motion_mae": 3.378,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.266,
+    "errors": []
+  },
+  {
+    "i": 273,
+    "id": "isa-58-1",
+    "ref": "Isaiah 58:1",
+    "shot": true,
+    "mean_luma": 77.39,
+    "dark_fraction": 0.0164,
+    "motion_mae": 6.263,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.185,
+    "errors": []
+  },
+  {
+    "i": 274,
+    "id": "isa-59-1",
+    "ref": "Isaiah 59:1",
+    "shot": true,
+    "mean_luma": 136.15,
+    "dark_fraction": 0.0015,
+    "motion_mae": 3.478,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.406,
+    "errors": []
+  },
+  {
+    "i": 275,
+    "id": "isa-65-8",
+    "ref": "Isaiah 65:8",
+    "shot": true,
+    "mean_luma": 113.18,
+    "dark_fraction": 0.0024,
+    "motion_mae": 2.257,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.169,
+    "errors": []
+  },
+  {
+    "i": 276,
+    "id": "isa-66-5",
+    "ref": "Isaiah 66:5",
+    "shot": true,
+    "mean_luma": 112.65,
+    "dark_fraction": 0.0014,
+    "motion_mae": 2.807,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.301,
+    "errors": []
+  },
+  {
+    "i": 277,
+    "id": "jer-2-4",
+    "ref": "Jeremiah 2:4",
+    "shot": true,
+    "mean_luma": 112.88,
+    "dark_fraction": 0.0171,
+    "motion_mae": 5.396,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.843,
+    "errors": []
+  },
+  {
+    "i": 278,
+    "id": "jer-3-14",
+    "ref": "Jeremiah 3:14",
+    "shot": true,
+    "mean_luma": 141.87,
+    "dark_fraction": 0.0001,
+    "motion_mae": 3.633,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.88,
+    "errors": []
+  },
+  {
+    "i": 279,
+    "id": "jer-4-3",
+    "ref": "Jeremiah 4:3",
+    "shot": true,
+    "mean_luma": 80.27,
+    "dark_fraction": 0.0172,
+    "motion_mae": 3.189,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.897,
+    "errors": []
+  },
+  {
+    "i": 280,
+    "id": "jer-5-14",
+    "ref": "Jeremiah 5:14",
+    "shot": true,
+    "mean_luma": 62.38,
+    "dark_fraction": 0.1098,
+    "motion_mae": 3.196,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.557,
+    "errors": []
+  },
+  {
+    "i": 281,
+    "id": "jer-6-6",
+    "ref": "Jeremiah 6:6",
+    "shot": true,
+    "mean_luma": 67.71,
+    "dark_fraction": 0.0983,
+    "motion_mae": 2.857,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.724,
+    "errors": []
+  },
+  {
+    "i": 282,
+    "id": "jer-7-1",
+    "ref": "Jeremiah 7:1",
+    "shot": true,
+    "mean_luma": 119.23,
+    "dark_fraction": 0.0165,
+    "motion_mae": 5.265,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.63,
+    "errors": []
+  },
+  {
+    "i": 283,
+    "id": "jer-9-7",
+    "ref": "Jeremiah 9:7",
+    "shot": true,
+    "mean_luma": 143.32,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.357,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.688,
+    "errors": []
+  },
+  {
+    "i": 284,
+    "id": "jer-10-1",
+    "ref": "Jeremiah 10:1",
+    "shot": true,
+    "mean_luma": 99.56,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.315,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.832,
+    "errors": []
+  },
+  {
+    "i": 285,
+    "id": "jer-11-1",
+    "ref": "Jeremiah 11:1",
+    "shot": true,
+    "mean_luma": 143.63,
+    "dark_fraction": 0.008,
+    "motion_mae": 2.401,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.44,
+    "errors": []
+  },
+  {
+    "i": 286,
+    "id": "jer-12-14",
+    "ref": "Jeremiah 12:14",
+    "shot": true,
+    "mean_luma": 95.93,
+    "dark_fraction": 0.0045,
+    "motion_mae": 3.433,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.348,
+    "errors": []
+  },
+  {
+    "i": 287,
+    "id": "jer-13-9",
+    "ref": "Jeremiah 13:9",
+    "shot": true,
+    "mean_luma": 144.59,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.759,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.347,
+    "errors": []
+  },
+  {
+    "i": 288,
+    "id": "jer-14-1",
+    "ref": "Jeremiah 14:1",
+    "shot": true,
+    "mean_luma": 61.1,
+    "dark_fraction": 0.0701,
+    "motion_mae": 3.175,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.419,
+    "errors": []
+  },
+  {
+    "i": 289,
+    "id": "jer-15-19",
+    "ref": "Jeremiah 15:19",
+    "shot": true,
+    "mean_luma": 119.36,
+    "dark_fraction": 0.0003,
+    "motion_mae": 1.945,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.098,
+    "errors": []
+  },
+  {
+    "i": 290,
+    "id": "jer-16-3",
+    "ref": "Jeremiah 16:3",
+    "shot": true,
+    "mean_luma": 106.33,
+    "dark_fraction": 0.0094,
+    "motion_mae": 4.127,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.116,
+    "errors": []
+  },
+  {
+    "i": 291,
+    "id": "jer-17-5",
+    "ref": "Jeremiah 17:5",
+    "shot": true,
+    "mean_luma": 129.95,
+    "dark_fraction": 0.0019,
+    "motion_mae": 5.712,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.063,
+    "errors": []
+  },
+  {
+    "i": 292,
+    "id": "jer-18-13",
+    "ref": "Jeremiah 18:13",
+    "shot": true,
+    "mean_luma": 82.55,
+    "dark_fraction": 0.0416,
+    "motion_mae": 2.875,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.127,
+    "errors": []
+  },
+  {
+    "i": 293,
+    "id": "jer-19-1",
+    "ref": "Jeremiah 19:1",
+    "shot": true,
+    "mean_luma": 56.29,
+    "dark_fraction": 0.1247,
+    "motion_mae": 4.349,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.764,
+    "errors": []
+  },
+  {
+    "i": 294,
+    "id": "jer-20-4",
+    "ref": "Jeremiah 20:4",
+    "shot": true,
+    "mean_luma": 68.72,
+    "dark_fraction": 0.0666,
+    "motion_mae": 3.613,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.786,
+    "errors": []
+  },
+  {
+    "i": 295,
+    "id": "jer-21-4",
+    "ref": "Jeremiah 21:4",
+    "shot": true,
+    "mean_luma": 128.74,
+    "dark_fraction": 0.0026,
+    "motion_mae": 4.113,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.514,
+    "errors": []
+  },
+  {
+    "i": 296,
+    "id": "jer-22-1",
+    "ref": "Jeremiah 22:1",
+    "shot": true,
+    "mean_luma": 95.24,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.851,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.688,
+    "errors": []
+  },
+  {
+    "i": 297,
+    "id": "jer-23-2",
+    "ref": "Jeremiah 23:2",
+    "shot": true,
+    "mean_luma": 126.7,
+    "dark_fraction": 0.0006,
+    "motion_mae": 3.567,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.261,
+    "errors": []
+  },
+  {
+    "i": 298,
+    "id": "jer-24-5",
+    "ref": "Jeremiah 24:5",
+    "shot": true,
+    "mean_luma": 126.43,
+    "dark_fraction": 0.0109,
+    "motion_mae": 3.909,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.267,
+    "errors": []
+  },
+  {
+    "i": 299,
+    "id": "jer-25-1",
+    "ref": "Jeremiah 25:1",
+    "shot": true,
+    "mean_luma": 107.75,
+    "dark_fraction": 0.0018,
+    "motion_mae": 4.416,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.444,
+    "errors": []
+  },
+  {
+    "i": 300,
+    "id": "jer-26-2",
+    "ref": "Jeremiah 26:2",
+    "shot": true,
+    "mean_luma": 134.21,
+    "dark_fraction": 0.0006,
+    "motion_mae": 2.072,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.336,
+    "errors": []
+  },
+  {
+    "i": 301,
+    "id": "jer-27-2",
+    "ref": "Jeremiah 27:2",
+    "shot": true,
+    "mean_luma": 42.13,
+    "dark_fraction": 0.279,
+    "motion_mae": 3.473,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.216,
+    "errors": []
+  },
+  {
+    "i": 302,
+    "id": "jer-28-14",
+    "ref": "Jeremiah 28:14",
+    "shot": true,
+    "mean_luma": 114.79,
+    "dark_fraction": 0.0009,
+    "motion_mae": 2.357,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.181,
+    "errors": []
+  },
+  {
+    "i": 303,
+    "id": "jer-29-4",
+    "ref": "Jeremiah 29:4",
+    "shot": true,
+    "mean_luma": 117.57,
+    "dark_fraction": 0.0068,
+    "motion_mae": 5.855,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.237,
+    "errors": []
+  },
+  {
+    "i": 304,
+    "id": "jer-30-1",
+    "ref": "Jeremiah 30:1",
+    "shot": true,
+    "mean_luma": 90.86,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.909,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.199,
+    "errors": []
+  },
+  {
+    "i": 305,
+    "id": "jer-31-2",
+    "ref": "Jeremiah 31:2",
+    "shot": true,
+    "mean_luma": 81.45,
+    "dark_fraction": 0.0184,
+    "motion_mae": 4.146,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.333,
+    "errors": []
+  },
+  {
+    "i": 306,
+    "id": "jer-32-14",
+    "ref": "Jeremiah 32:14",
+    "shot": true,
+    "mean_luma": 67.39,
+    "dark_fraction": 0.0899,
+    "motion_mae": 4.15,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.262,
+    "errors": []
+  },
+  {
+    "i": 307,
+    "id": "jer-33-2",
+    "ref": "Jeremiah 33:2",
+    "shot": true,
+    "mean_luma": 70.79,
+    "dark_fraction": 0.0576,
+    "motion_mae": 4.934,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.378,
+    "errors": []
+  },
+  {
+    "i": 308,
+    "id": "jer-34-13",
+    "ref": "Jeremiah 34:13",
+    "shot": true,
+    "mean_luma": 130.47,
+    "dark_fraction": 0.0001,
+    "motion_mae": 3.608,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.269,
+    "errors": []
+  },
+  {
+    "i": 309,
+    "id": "jer-35-13",
+    "ref": "Jeremiah 35:13",
+    "shot": true,
+    "mean_luma": 117.26,
+    "dark_fraction": 0.0039,
+    "motion_mae": 4.475,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.261,
+    "errors": []
+  },
+  {
+    "i": 310,
+    "id": "jer-36-30",
+    "ref": "Jeremiah 36:30",
+    "shot": true,
+    "mean_luma": 126.42,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.083,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.22,
+    "errors": []
+  },
+  {
+    "i": 311,
+    "id": "jer-37-9",
+    "ref": "Jeremiah 37:9",
+    "shot": true,
+    "mean_luma": 127.6,
+    "dark_fraction": 0.0255,
+    "motion_mae": 5.026,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.592,
+    "errors": []
+  },
+  {
+    "i": 312,
+    "id": "jer-38-2",
+    "ref": "Jeremiah 38:2",
+    "shot": true,
+    "mean_luma": 115.31,
+    "dark_fraction": 0.0002,
+    "motion_mae": 1.834,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.268,
+    "errors": []
+  },
+  {
+    "i": 313,
+    "id": "jer-40-1",
+    "ref": "Jeremiah 40:1",
+    "shot": true,
+    "mean_luma": 148.56,
+    "dark_fraction": 0.001,
+    "motion_mae": 2.988,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.747,
+    "errors": []
+  },
+  {
+    "i": 314,
+    "id": "jer-42-15",
+    "ref": "Jeremiah 42:15",
+    "shot": true,
+    "mean_luma": 58.45,
+    "dark_fraction": 0.2504,
+    "motion_mae": 3.91,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.704,
+    "errors": []
+  },
+  {
+    "i": 315,
+    "id": "jer-44-1",
+    "ref": "Jeremiah 44:1",
+    "shot": true,
+    "mean_luma": 132.44,
+    "dark_fraction": 0.0014,
+    "motion_mae": 4.665,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.403,
+    "errors": []
+  },
+  {
+    "i": 316,
+    "id": "jer-45-1",
+    "ref": "Jeremiah 45:1",
+    "shot": true,
+    "mean_luma": 120.66,
+    "dark_fraction": 0.0012,
+    "motion_mae": 3.324,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.676,
+    "errors": []
+  },
+  {
+    "i": 317,
+    "id": "jer-46-13",
+    "ref": "Jeremiah 46:13",
+    "shot": true,
+    "mean_luma": 92.82,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.785,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.218,
+    "errors": []
+  },
+  {
+    "i": 318,
+    "id": "jer-47-1",
+    "ref": "Jeremiah 47:1",
+    "shot": true,
+    "mean_luma": 73.24,
+    "dark_fraction": 0.0322,
+    "motion_mae": 4.399,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.308,
+    "errors": []
+  },
+  {
+    "i": 319,
+    "id": "jer-48-40",
+    "ref": "Jeremiah 48:40",
+    "shot": true,
+    "mean_luma": 58.16,
+    "dark_fraction": 0.1502,
+    "motion_mae": 2.466,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.237,
+    "errors": []
+  },
+  {
+    "i": 320,
+    "id": "jer-49-12",
+    "ref": "Jeremiah 49:12",
+    "shot": true,
+    "mean_luma": 36.39,
+    "dark_fraction": 0.4129,
+    "motion_mae": 3.503,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.288,
+    "errors": []
+  },
+  {
+    "i": 321,
+    "id": "jer-50-1",
+    "ref": "Jeremiah 50:1",
+    "shot": true,
+    "mean_luma": 120.85,
+    "dark_fraction": 0.0001,
+    "motion_mae": 3.648,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.071,
+    "errors": []
+  },
+  {
+    "i": 322,
+    "id": "jer-51-1",
+    "ref": "Jeremiah 51:1",
+    "shot": true,
+    "mean_luma": 135.23,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.083,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.07,
+    "errors": []
+  },
+  {
+    "i": 323,
+    "id": "ezk-5-5",
+    "ref": "Ezekiel 5:5",
+    "shot": true,
+    "mean_luma": 117.37,
+    "dark_fraction": 0.0114,
+    "motion_mae": 4.198,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.982,
+    "errors": []
+  },
+  {
+    "i": 324,
+    "id": "ezk-6-11",
+    "ref": "Ezekiel 6:11",
+    "shot": true,
+    "mean_luma": 125.37,
+    "dark_fraction": 0.0052,
+    "motion_mae": 4.017,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.099,
+    "errors": []
+  },
+  {
+    "i": 325,
+    "id": "ezk-7-5",
+    "ref": "Ezekiel 7:5",
+    "shot": true,
+    "mean_luma": 124.28,
+    "dark_fraction": 0.003,
+    "motion_mae": 4.145,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.424,
+    "errors": []
+  },
+  {
+    "i": 326,
+    "id": "ezk-11-7",
+    "ref": "Ezekiel 11:7",
+    "shot": true,
+    "mean_luma": 120.64,
+    "dark_fraction": 0.0002,
+    "motion_mae": 3.198,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.35,
+    "errors": []
+  },
+  {
+    "i": 327,
+    "id": "ezk-13-2",
+    "ref": "Ezekiel 13:2",
+    "shot": true,
+    "mean_luma": 134.68,
+    "dark_fraction": 0.0096,
+    "motion_mae": 3.691,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.525,
+    "errors": []
+  },
+  {
+    "i": 328,
+    "id": "ezk-14-21",
+    "ref": "Ezekiel 14:21",
+    "shot": true,
+    "mean_luma": 123.56,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.805,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.337,
+    "errors": []
+  },
+  {
+    "i": 329,
+    "id": "ezk-15-6",
+    "ref": "Ezekiel 15:6",
+    "shot": true,
+    "mean_luma": 103.17,
+    "dark_fraction": 0.009,
+    "motion_mae": 4.556,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.667,
+    "errors": []
+  },
+  {
+    "i": 330,
+    "id": "ezk-16-36",
+    "ref": "Ezekiel 16:36",
+    "shot": true,
+    "mean_luma": 135.83,
+    "dark_fraction": 0.0085,
+    "motion_mae": 6.239,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.498,
+    "errors": []
+  },
+  {
+    "i": 331,
+    "id": "ezk-17-19",
+    "ref": "Ezekiel 17:19",
+    "shot": true,
+    "mean_luma": 77.06,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.031,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.511,
+    "errors": []
+  },
+  {
+    "i": 332,
+    "id": "ezk-21-24",
+    "ref": "Ezekiel 21:24",
+    "shot": true,
+    "mean_luma": 144.14,
+    "dark_fraction": 0.0032,
+    "motion_mae": 3.388,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.285,
+    "errors": []
+  },
+  {
+    "i": 333,
+    "id": "ezk-22-19",
+    "ref": "Ezekiel 22:19",
+    "shot": true,
+    "mean_luma": 96.16,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.235,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.822,
+    "errors": []
+  },
+  {
+    "i": 334,
+    "id": "ezk-23-28",
+    "ref": "Ezekiel 23:28",
+    "shot": true,
+    "mean_luma": 80.13,
+    "dark_fraction": 0.0153,
+    "motion_mae": 3.437,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.769,
+    "errors": []
+  },
+  {
+    "i": 335,
+    "id": "ezk-24-6",
+    "ref": "Ezekiel 24:6",
+    "shot": true,
+    "mean_luma": 124.78,
+    "dark_fraction": 0.009,
+    "motion_mae": 4.6,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.812,
+    "errors": []
+  },
+  {
+    "i": 336,
+    "id": "ezk-25-6",
+    "ref": "Ezekiel 25:6",
+    "shot": true,
+    "mean_luma": 117.23,
+    "dark_fraction": 0.0011,
+    "motion_mae": 2.975,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.986,
+    "errors": []
+  },
+  {
+    "i": 337,
+    "id": "ezk-26-3",
+    "ref": "Ezekiel 26:3",
+    "shot": true,
+    "mean_luma": 85.77,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.738,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.698,
+    "errors": []
+  },
+  {
+    "i": 338,
+    "id": "ezk-28-6",
+    "ref": "Ezekiel 28:6",
+    "shot": true,
+    "mean_luma": 162.52,
+    "dark_fraction": 0.0019,
+    "motion_mae": 3.318,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.507,
+    "errors": []
+  },
+  {
+    "i": 339,
+    "id": "ezk-29-8",
+    "ref": "Ezekiel 29:8",
+    "shot": true,
+    "mean_luma": 103.84,
+    "dark_fraction": 0.0067,
+    "motion_mae": 3.822,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.645,
+    "errors": []
+  },
+  {
+    "i": 340,
+    "id": "ezk-30-6",
+    "ref": "Ezekiel 30:6",
+    "shot": true,
+    "mean_luma": 117.79,
+    "dark_fraction": 0.0097,
+    "motion_mae": 4.075,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.471,
+    "errors": []
+  },
+  {
+    "i": 341,
+    "id": "ezk-31-10",
+    "ref": "Ezekiel 31:10",
+    "shot": true,
+    "mean_luma": 86.76,
+    "dark_fraction": 0.0091,
+    "motion_mae": 4.609,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.318,
+    "errors": []
+  },
+  {
+    "i": 342,
+    "id": "ezk-32-3",
+    "ref": "Ezekiel 32:3",
+    "shot": true,
+    "mean_luma": 93.36,
+    "dark_fraction": 0.0002,
+    "motion_mae": 4.323,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.751,
+    "errors": []
+  },
+  {
+    "i": 343,
+    "id": "ezk-34-10",
+    "ref": "Ezekiel 34:10",
+    "shot": true,
+    "mean_luma": 92.17,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.255,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.537,
+    "errors": []
+  },
+  {
+    "i": 344,
+    "id": "ezk-35-14",
+    "ref": "Ezekiel 35:14",
+    "shot": true,
+    "mean_luma": 103.88,
+    "dark_fraction": 0.0001,
+    "motion_mae": 2.745,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.744,
+    "errors": []
+  },
+  {
+    "i": 345,
+    "id": "ezk-36-2",
+    "ref": "Ezekiel 36:2",
+    "shot": true,
+    "mean_luma": 91.54,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.93,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.55,
+    "errors": []
+  },
+  {
+    "i": 346,
+    "id": "ezk-37-5",
+    "ref": "Ezekiel 37:5",
+    "shot": true,
+    "mean_luma": 86.78,
+    "dark_fraction": 0.0115,
+    "motion_mae": 3.753,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.676,
+    "errors": []
+  },
+  {
+    "i": 347,
+    "id": "ezk-38-10",
+    "ref": "Ezekiel 38:10",
+    "shot": true,
+    "mean_luma": 82.6,
+    "dark_fraction": 0.0031,
+    "motion_mae": 4.339,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.534,
+    "errors": []
+  },
+  {
+    "i": 348,
+    "id": "ezk-39-25",
+    "ref": "Ezekiel 39:25",
+    "shot": true,
+    "mean_luma": 133.75,
+    "dark_fraction": 0.0092,
+    "motion_mae": 3.937,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.572,
+    "errors": []
+  },
+  {
+    "i": 349,
+    "id": "ezk-44-9",
+    "ref": "Ezekiel 44:9",
+    "shot": true,
+    "mean_luma": 125.86,
+    "dark_fraction": 0.0022,
+    "motion_mae": 3.07,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.085,
+    "errors": []
+  },
+  {
+    "i": 350,
+    "id": "ezk-45-9",
+    "ref": "Ezekiel 45:9",
+    "shot": true,
+    "mean_luma": 122.96,
+    "dark_fraction": 0.0001,
+    "motion_mae": 3.566,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.147,
+    "errors": []
+  },
+  {
+    "i": 351,
+    "id": "ezk-46-1",
+    "ref": "Ezekiel 46:1",
+    "shot": true,
+    "mean_luma": 128.58,
+    "dark_fraction": 0.0034,
+    "motion_mae": 4.378,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.118,
+    "errors": []
+  },
+  {
+    "i": 352,
+    "id": "ezk-47-13",
+    "ref": "Ezekiel 47:13",
+    "shot": true,
+    "mean_luma": 119.33,
+    "dark_fraction": 0.0095,
+    "motion_mae": 3.801,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.165,
+    "errors": []
+  },
+  {
+    "i": 353,
+    "id": "dan-2-1",
+    "ref": "Daniel 2:1",
+    "shot": true,
+    "mean_luma": 52.47,
+    "dark_fraction": 0.206,
+    "motion_mae": 5.52,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.181,
+    "errors": []
+  },
+  {
+    "i": 354,
+    "id": "dan-2-5",
+    "ref": "Daniel 2:5",
+    "shot": true,
+    "mean_luma": 92.53,
+    "dark_fraction": 0.1221,
+    "motion_mae": 4.7,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.027,
+    "errors": []
+  },
+  {
+    "i": 355,
+    "id": "dan-2-26",
+    "ref": "Daniel 2:26",
+    "shot": true,
+    "mean_luma": 93.3,
+    "dark_fraction": 0.1001,
+    "motion_mae": 9.014,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.104,
+    "errors": []
+  },
+  {
+    "i": 356,
+    "id": "dan-2-37",
+    "ref": "Daniel 2:37",
+    "shot": true,
+    "mean_luma": 80.07,
+    "dark_fraction": 0.1308,
+    "motion_mae": 7.947,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.095,
+    "errors": []
+  },
+  {
+    "i": 357,
+    "id": "dan-3-13",
+    "ref": "Daniel 3:13",
+    "shot": true,
+    "mean_luma": 83.6,
+    "dark_fraction": 0.0786,
+    "motion_mae": 6.079,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.949,
+    "errors": []
+  },
+  {
+    "i": 358,
+    "id": "furnace",
+    "ref": "Daniel 3:25",
+    "shot": false,
+    "mean_luma": 43.46,
+    "dark_fraction": 0.3052,
+    "motion_mae": 6.215,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.029,
+    "errors": []
+  },
+  {
+    "i": 359,
+    "id": "dan-4-5",
+    "ref": "Daniel 4:5",
+    "shot": true,
+    "mean_luma": 55.14,
+    "dark_fraction": 0.1768,
+    "motion_mae": 4.263,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.068,
+    "errors": []
+  },
+  {
+    "i": 360,
+    "id": "dan-4-8",
+    "ref": "Daniel 4:8",
+    "shot": true,
+    "mean_luma": 81.52,
+    "dark_fraction": 0.1303,
+    "motion_mae": 2.643,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.024,
+    "errors": []
+  },
+  {
+    "i": 361,
+    "id": "dan-4-22",
+    "ref": "Daniel 4:22",
+    "shot": true,
+    "mean_luma": 79.56,
+    "dark_fraction": 0.1267,
+    "motion_mae": 4.867,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.047,
+    "errors": []
+  },
+  {
+    "i": 362,
+    "id": "dan-5-1",
+    "ref": "Daniel 5:1",
+    "shot": true,
+    "mean_luma": 60.6,
+    "dark_fraction": 0.1082,
+    "motion_mae": 11.09,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.188,
+    "errors": []
+  },
+  {
+    "i": 363,
+    "id": "dan-5-6",
+    "ref": "Daniel 5:6",
+    "shot": true,
+    "mean_luma": 61.93,
+    "dark_fraction": 0.154,
+    "motion_mae": 4.35,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.07,
+    "errors": []
+  },
+  {
+    "i": 364,
+    "id": "dan-5-13",
+    "ref": "Daniel 5:13",
+    "shot": true,
+    "mean_luma": 72.37,
+    "dark_fraction": 0.1379,
+    "motion_mae": 3.156,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.129,
+    "errors": []
+  },
+  {
+    "i": 365,
+    "id": "dan-5-22",
+    "ref": "Daniel 5:22",
+    "shot": true,
+    "mean_luma": 59.61,
+    "dark_fraction": 0.1934,
+    "motion_mae": 6.095,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.104,
+    "errors": []
+  },
+  {
+    "i": 366,
+    "id": "dan-6-16",
+    "ref": "Daniel 6:16",
+    "shot": true,
+    "mean_luma": 37.84,
+    "dark_fraction": 0.4752,
+    "motion_mae": 5.544,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.012,
+    "errors": []
+  },
+  {
+    "i": 367,
+    "id": "den",
+    "ref": "Daniel 6:22",
+    "shot": false,
+    "mean_luma": 38.65,
+    "dark_fraction": 0.3266,
+    "motion_mae": 3.776,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.174,
+    "errors": []
+  },
+  {
+    "i": 368,
+    "id": "hos-1-1",
+    "ref": "Hosea 1:1",
+    "shot": true,
+    "mean_luma": 139.1,
+    "dark_fraction": 0.0021,
+    "motion_mae": 3.682,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.008,
+    "errors": []
+  },
+  {
+    "i": 369,
+    "id": "hos-4-1",
+    "ref": "Hosea 4:1",
+    "shot": true,
+    "mean_luma": 126.85,
+    "dark_fraction": 0.0035,
+    "motion_mae": 3.215,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.037,
+    "errors": []
+  },
+  {
+    "i": 370,
+    "id": "hos-5-1",
+    "ref": "Hosea 5:1",
+    "shot": true,
+    "mean_luma": 121.84,
+    "dark_fraction": 0.002,
+    "motion_mae": 3.243,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.038,
+    "errors": []
+  },
+  {
+    "i": 371,
+    "id": "jol-1-1",
+    "ref": "Joel 1:1",
+    "shot": true,
+    "mean_luma": 142.31,
+    "dark_fraction": 0.0004,
+    "motion_mae": 3.336,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.004,
+    "errors": []
+  },
+  {
+    "i": 372,
+    "id": "amo-1-3",
+    "ref": "Amos 1:3",
+    "shot": true,
+    "mean_luma": 125.52,
+    "dark_fraction": 0.0033,
+    "motion_mae": 3.473,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.955,
+    "errors": []
+  },
+  {
+    "i": 373,
+    "id": "amo-2-1",
+    "ref": "Amos 2:1",
+    "shot": true,
+    "mean_luma": 121.37,
+    "dark_fraction": 0.0059,
+    "motion_mae": 4.282,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.024,
+    "errors": []
+  },
+  {
+    "i": 374,
+    "id": "amo-3-1",
+    "ref": "Amos 3:1",
+    "shot": true,
+    "mean_luma": 112.4,
+    "dark_fraction": 0.0027,
+    "motion_mae": 3.889,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.007,
+    "errors": []
+  },
+  {
+    "i": 375,
+    "id": "amo-4-1",
+    "ref": "Amos 4:1",
+    "shot": true,
+    "mean_luma": 126.64,
+    "dark_fraction": 0.0009,
+    "motion_mae": 3.339,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.89,
+    "errors": []
+  },
+  {
+    "i": 376,
+    "id": "amo-5-1",
+    "ref": "Amos 5:1",
+    "shot": true,
+    "mean_luma": 113.64,
+    "dark_fraction": 0.0077,
+    "motion_mae": 3.586,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.966,
+    "errors": []
+  },
+  {
+    "i": 377,
+    "id": "amo-7-16",
+    "ref": "Amos 7:16",
+    "shot": true,
+    "mean_luma": 127.06,
+    "dark_fraction": 0.0001,
+    "motion_mae": 3.568,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.993,
+    "errors": []
+  },
+  {
+    "i": 378,
+    "id": "amo-8-4",
+    "ref": "Amos 8:4",
+    "shot": true,
+    "mean_luma": 124.77,
+    "dark_fraction": 0.0034,
+    "motion_mae": 3.583,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.042,
+    "errors": []
+  },
+  {
+    "i": 379,
+    "id": "jonah",
+    "ref": "Jonah 1:17",
+    "shot": false,
+    "mean_luma": 73.59,
+    "dark_fraction": 0.0006,
+    "motion_mae": 4.834,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 2.241,
+    "errors": []
+  },
+  {
+    "i": 380,
+    "id": "jon-4-1",
+    "ref": "Jonah 4:1",
+    "shot": true,
+    "mean_luma": 129.87,
+    "dark_fraction": 0.0002,
+    "motion_mae": 3.87,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.784,
+    "errors": []
+  },
+  {
+    "i": 381,
+    "id": "jon-4-6",
+    "ref": "Jonah 4:6",
+    "shot": true,
+    "mean_luma": 124.79,
+    "dark_fraction": 0.001,
+    "motion_mae": 5.646,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.834,
+    "errors": []
+  },
+  {
+    "i": 382,
+    "id": "mic-1-1",
+    "ref": "Micah 1:1",
+    "shot": true,
+    "mean_luma": 142.2,
+    "dark_fraction": 0.0024,
+    "motion_mae": 2.407,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.817,
+    "errors": []
+  },
+  {
+    "i": 383,
+    "id": "mic-2-3",
+    "ref": "Micah 2:3",
+    "shot": true,
+    "mean_luma": 132.02,
+    "dark_fraction": 0.0083,
+    "motion_mae": 4.146,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.82,
+    "errors": []
+  },
+  {
+    "i": 384,
+    "id": "mic-3-5",
+    "ref": "Micah 3:5",
+    "shot": true,
+    "mean_luma": 161.82,
+    "dark_fraction": 0.0004,
+    "motion_mae": 3.238,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.985,
+    "errors": []
+  },
+  {
+    "i": 385,
+    "id": "mic-6-1",
+    "ref": "Micah 6:1",
+    "shot": true,
+    "mean_luma": 119.44,
+    "dark_fraction": 0.001,
+    "motion_mae": 3.764,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.992,
+    "errors": []
+  },
+  {
+    "i": 386,
+    "id": "nam-1-12",
+    "ref": "Nahum 1:12",
+    "shot": true,
+    "mean_luma": 135.97,
+    "dark_fraction": 0.0028,
+    "motion_mae": 4.235,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.009,
+    "errors": []
+  },
+  {
+    "i": 387,
+    "id": "hab-1-2",
+    "ref": "Habakkuk 1:2",
+    "shot": true,
+    "mean_luma": 120.08,
+    "dark_fraction": 0.0145,
+    "motion_mae": 3.293,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.996,
+    "errors": []
+  },
+  {
+    "i": 388,
+    "id": "zep-2-3",
+    "ref": "Zephaniah 2:3",
+    "shot": true,
+    "mean_luma": 135.35,
+    "dark_fraction": 0.001,
+    "motion_mae": 3.539,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.052,
+    "errors": []
+  },
+  {
+    "i": 389,
+    "id": "hag-1-7",
+    "ref": "Haggai 1:7",
+    "shot": true,
+    "mean_luma": 131.7,
+    "dark_fraction": 0.0091,
+    "motion_mae": 4.911,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.087,
+    "errors": []
+  },
+  {
+    "i": 390,
+    "id": "hag-2-6",
+    "ref": "Haggai 2:6",
+    "shot": true,
+    "mean_luma": 86.63,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.836,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.073,
+    "errors": []
+  },
+  {
+    "i": 391,
+    "id": "zec-1-16",
+    "ref": "Zechariah 1:16",
+    "shot": true,
+    "mean_luma": 71.26,
+    "dark_fraction": 0.0186,
+    "motion_mae": 3.181,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.074,
+    "errors": []
+  },
+  {
+    "i": 392,
+    "id": "zec-2-8",
+    "ref": "Zechariah 2:8",
+    "shot": true,
+    "mean_luma": 162.12,
+    "dark_fraction": 0.0008,
+    "motion_mae": 3.758,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.367,
+    "errors": []
+  },
+  {
+    "i": 393,
+    "id": "zec-3-7",
+    "ref": "Zechariah 3:7",
+    "shot": true,
+    "mean_luma": 85.62,
+    "dark_fraction": 0.0122,
+    "motion_mae": 3.545,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.497,
+    "errors": []
+  },
+  {
+    "i": 394,
+    "id": "zec-8-2",
+    "ref": "Zechariah 8:2",
+    "shot": true,
+    "mean_luma": 123.86,
+    "dark_fraction": 0.0048,
+    "motion_mae": 6.451,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.391,
+    "errors": []
+  },
+  {
+    "i": 395,
+    "id": "zec-9-12",
+    "ref": "Zechariah 9:12",
+    "shot": true,
+    "mean_luma": 138.73,
+    "dark_fraction": 0.0,
+    "motion_mae": 2.451,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.334,
+    "errors": []
+  },
+  {
+    "i": 396,
+    "id": "zec-11-4",
+    "ref": "Zechariah 11:4",
+    "shot": true,
+    "mean_luma": 132.37,
+    "dark_fraction": 0.0003,
+    "motion_mae": 2.879,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.2,
+    "errors": []
+  },
+  {
+    "i": 397,
+    "id": "mal-4-5",
+    "ref": "Malachi 4:5",
+    "shot": true,
+    "mean_luma": 116.59,
+    "dark_fraction": 0.019,
+    "motion_mae": 4.664,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.094,
+    "errors": []
+  },
+  {
+    "i": 398,
+    "id": "mat-1-5",
+    "ref": "Matthew 1:5",
+    "shot": true,
+    "mean_luma": 106.19,
+    "dark_fraction": 0.0421,
+    "motion_mae": 4.722,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.079,
+    "errors": []
+  },
+  {
+    "i": 399,
+    "id": "mat-1-23",
+    "ref": "Matthew 1:23",
+    "shot": true,
+    "mean_luma": 84.26,
+    "dark_fraction": 0.0148,
+    "motion_mae": 7.652,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.063,
+    "errors": []
+  },
+  {
+    "i": 400,
+    "id": "mat-2-3",
+    "ref": "Matthew 2:3",
+    "shot": true,
+    "mean_luma": 70.33,
+    "dark_fraction": 0.1613,
+    "motion_mae": 6.698,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.258,
+    "errors": []
+  },
+  {
+    "i": 401,
+    "id": "mat-2-16",
+    "ref": "Matthew 2:16",
+    "shot": true,
+    "mean_luma": 58.97,
+    "dark_fraction": 0.1465,
+    "motion_mae": 2.895,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.403,
+    "errors": []
+  },
+  {
+    "i": 402,
+    "id": "mat-7-28",
+    "ref": "Matthew 7:28",
+    "shot": true,
+    "mean_luma": 145.94,
+    "dark_fraction": 0.0005,
+    "motion_mae": 16.723,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.396,
+    "errors": []
+  },
+  {
+    "i": 403,
+    "id": "mat-8-5",
+    "ref": "Matthew 8:5",
+    "shot": true,
+    "mean_luma": 136.0,
+    "dark_fraction": 0.0026,
+    "motion_mae": 3.156,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.466,
+    "errors": []
+  },
+  {
+    "i": 404,
+    "id": "mat-8-8",
+    "ref": "Matthew 8:8",
+    "shot": true,
+    "mean_luma": 135.6,
+    "dark_fraction": 0.0016,
+    "motion_mae": 3.129,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.129,
+    "errors": []
+  },
+  {
+    "i": 405,
+    "id": "mat-9-8",
+    "ref": "Matthew 9:8",
+    "shot": true,
+    "mean_luma": 110.97,
+    "dark_fraction": 0.0362,
+    "motion_mae": 17.212,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.97,
+    "errors": []
+  },
+  {
+    "i": 406,
+    "id": "mat-12-23",
+    "ref": "Matthew 12:23",
+    "shot": true,
+    "mean_luma": 97.36,
+    "dark_fraction": 0.063,
+    "motion_mae": 16.205,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.983,
+    "errors": []
+  },
+  {
+    "i": 407,
+    "id": "mat-14-9",
+    "ref": "Matthew 14:9",
+    "shot": true,
+    "mean_luma": 58.77,
+    "dark_fraction": 0.1412,
+    "motion_mae": 3.483,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.921,
+    "errors": []
+  },
+  {
+    "i": 408,
+    "id": "mat-14-19",
+    "ref": "Matthew 14:19",
+    "shot": true,
+    "mean_luma": 146.02,
+    "dark_fraction": 0.0,
+    "motion_mae": 6.059,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.056,
+    "errors": []
+  },
+  {
+    "i": 409,
+    "id": "walk",
+    "ref": "Matthew 14:25",
+    "shot": false,
+    "mean_luma": 117.54,
+    "dark_fraction": 0.0228,
+    "motion_mae": 10.885,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.873,
+    "errors": []
+  },
+  {
+    "i": 410,
+    "id": "mat-15-36",
+    "ref": "Matthew 15:36",
+    "shot": true,
+    "mean_luma": 139.17,
+    "dark_fraction": 0.0019,
+    "motion_mae": 6.364,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.952,
+    "errors": []
+  },
+  {
+    "i": 411,
+    "id": "mat-16-15",
+    "ref": "Matthew 16:15",
+    "shot": true,
+    "mean_luma": 136.65,
+    "dark_fraction": 0.0004,
+    "motion_mae": 1.829,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.97,
+    "errors": []
+  },
+  {
+    "i": 412,
+    "id": "mat-17-6",
+    "ref": "Matthew 17:6",
+    "shot": true,
+    "mean_luma": 129.78,
+    "dark_fraction": 0.0009,
+    "motion_mae": 15.326,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.045,
+    "errors": []
+  },
+  {
+    "i": 413,
+    "id": "mat-19-4",
+    "ref": "Matthew 19:4",
+    "shot": true,
+    "mean_luma": 119.04,
+    "dark_fraction": 0.0092,
+    "motion_mae": 3.73,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.045,
+    "errors": []
+  },
+  {
+    "i": 414,
+    "id": "mat-19-16",
+    "ref": "Matthew 19:16",
+    "shot": true,
+    "mean_luma": 133.4,
+    "dark_fraction": 0.0017,
+    "motion_mae": 2.318,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.044,
+    "errors": []
+  },
+  {
+    "i": 415,
+    "id": "mat-19-19",
+    "ref": "Matthew 19:19",
+    "shot": true,
+    "mean_luma": 137.15,
+    "dark_fraction": 0.0015,
+    "motion_mae": 2.337,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.008,
+    "errors": []
+  },
+  {
+    "i": 416,
+    "id": "mat-21-28",
+    "ref": "Matthew 21:28",
+    "shot": true,
+    "mean_luma": 129.57,
+    "dark_fraction": 0.0102,
+    "motion_mae": 2.765,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.08,
+    "errors": []
+  },
+  {
+    "i": 417,
+    "id": "mat-22-7",
+    "ref": "Matthew 22:7",
+    "shot": true,
+    "mean_luma": 63.12,
+    "dark_fraction": 0.1397,
+    "motion_mae": 2.943,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.947,
+    "errors": []
+  },
+  {
+    "i": 418,
+    "id": "mat-22-33",
+    "ref": "Matthew 22:33",
+    "shot": true,
+    "mean_luma": 126.83,
+    "dark_fraction": 0.0134,
+    "motion_mae": 18.138,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.077,
+    "errors": []
+  },
+  {
+    "i": 419,
+    "id": "mat-22-35",
+    "ref": "Matthew 22:35",
+    "shot": true,
+    "mean_luma": 131.42,
+    "dark_fraction": 0.0003,
+    "motion_mae": 2.72,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.091,
+    "errors": []
+  },
+  {
+    "i": 420,
+    "id": "mat-26-17",
+    "ref": "Matthew 26:17",
+    "shot": true,
+    "mean_luma": 130.93,
+    "dark_fraction": 0.0153,
+    "motion_mae": 6.416,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.938,
+    "errors": []
+  },
+  {
+    "i": 421,
+    "id": "mat-26-20",
+    "ref": "Matthew 26:20",
+    "shot": true,
+    "mean_luma": 79.75,
+    "dark_fraction": 0.0833,
+    "motion_mae": 23.957,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.835,
+    "errors": []
+  },
+  {
+    "i": 422,
+    "id": "mat-26-23",
+    "ref": "Matthew 26:23",
+    "shot": true,
+    "mean_luma": 59.8,
+    "dark_fraction": 0.239,
+    "motion_mae": 2.571,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.91,
+    "errors": []
+  },
+  {
+    "i": 423,
+    "id": "mat-26-26",
+    "ref": "Matthew 26:26",
+    "shot": true,
+    "mean_luma": 69.88,
+    "dark_fraction": 0.2289,
+    "motion_mae": 5.774,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.714,
+    "errors": []
+  },
+  {
+    "i": 424,
+    "id": "mat-26-27",
+    "ref": "Matthew 26:27",
+    "shot": true,
+    "mean_luma": 62.04,
+    "dark_fraction": 0.2952,
+    "motion_mae": 4.894,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.787,
+    "errors": []
+  },
+  {
+    "i": 425,
+    "id": "mat-27-11",
+    "ref": "Matthew 27:11",
+    "shot": true,
+    "mean_luma": 88.62,
+    "dark_fraction": 0.1248,
+    "motion_mae": 5.789,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.903,
+    "errors": []
+  },
+  {
+    "i": 426,
+    "id": "tomb",
+    "ref": "Matthew 28:6",
+    "shot": false,
+    "mean_luma": 93.3,
+    "dark_fraction": 0.0003,
+    "motion_mae": 4.898,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.984,
+    "errors": []
+  },
+  {
+    "i": 427,
+    "id": "mrk-1-22",
+    "ref": "Mark 1:22",
+    "shot": true,
+    "mean_luma": 119.2,
+    "dark_fraction": 0.0023,
+    "motion_mae": 15.763,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.772,
+    "errors": []
+  },
+  {
+    "i": 428,
+    "id": "mrk-2-12",
+    "ref": "Mark 2:12",
+    "shot": true,
+    "mean_luma": 127.53,
+    "dark_fraction": 0.0124,
+    "motion_mae": 19.229,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.855,
+    "errors": []
+  },
+  {
+    "i": 429,
+    "id": "calm",
+    "ref": "Mark 4:39",
+    "shot": false,
+    "mean_luma": 118.04,
+    "dark_fraction": 0.0726,
+    "motion_mae": 27.986,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.355,
+    "errors": []
+  },
+  {
+    "i": 430,
+    "id": "mrk-5-20",
+    "ref": "Mark 5:20",
+    "shot": true,
+    "mean_luma": 107.69,
+    "dark_fraction": 0.0375,
+    "motion_mae": 17.486,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.865,
+    "errors": []
+  },
+  {
+    "i": 431,
+    "id": "mrk-6-2",
+    "ref": "Mark 6:2",
+    "shot": true,
+    "mean_luma": 127.27,
+    "dark_fraction": 0.0136,
+    "motion_mae": 15.66,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.931,
+    "errors": []
+  },
+  {
+    "i": 432,
+    "id": "mrk-6-41",
+    "ref": "Mark 6:41",
+    "shot": true,
+    "mean_luma": 144.13,
+    "dark_fraction": 0.0,
+    "motion_mae": 5.188,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.919,
+    "errors": []
+  },
+  {
+    "i": 433,
+    "id": "mrk-8-6",
+    "ref": "Mark 8:6",
+    "shot": true,
+    "mean_luma": 138.13,
+    "dark_fraction": 0.002,
+    "motion_mae": 6.21,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.962,
+    "errors": []
+  },
+  {
+    "i": 434,
+    "id": "mrk-9-15",
+    "ref": "Mark 9:15",
+    "shot": true,
+    "mean_luma": 122.53,
+    "dark_fraction": 0.0073,
+    "motion_mae": 17.815,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.04,
+    "errors": []
+  },
+  {
+    "i": 435,
+    "id": "mrk-10-6",
+    "ref": "Mark 10:6",
+    "shot": true,
+    "mean_luma": 118.12,
+    "dark_fraction": 0.0181,
+    "motion_mae": 3.797,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.043,
+    "errors": []
+  },
+  {
+    "i": 436,
+    "id": "mrk-10-17",
+    "ref": "Mark 10:17",
+    "shot": true,
+    "mean_luma": 136.9,
+    "dark_fraction": 0.0016,
+    "motion_mae": 1.903,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.98,
+    "errors": []
+  },
+  {
+    "i": 437,
+    "id": "mrk-11-18",
+    "ref": "Mark 11:18",
+    "shot": true,
+    "mean_luma": 129.9,
+    "dark_fraction": 0.0131,
+    "motion_mae": 18.268,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.081,
+    "errors": []
+  },
+  {
+    "i": 438,
+    "id": "mrk-12-17",
+    "ref": "Mark 12:17",
+    "shot": true,
+    "mean_luma": 106.79,
+    "dark_fraction": 0.0373,
+    "motion_mae": 16.544,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.008,
+    "errors": []
+  },
+  {
+    "i": 439,
+    "id": "mrk-12-28",
+    "ref": "Mark 12:28",
+    "shot": true,
+    "mean_luma": 125.84,
+    "dark_fraction": 0.0005,
+    "motion_mae": 2.709,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.836,
+    "errors": []
+  },
+  {
+    "i": 440,
+    "id": "mrk-14-17",
+    "ref": "Mark 14:17",
+    "shot": true,
+    "mean_luma": 74.63,
+    "dark_fraction": 0.1812,
+    "motion_mae": 27.478,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.902,
+    "errors": []
+  },
+  {
+    "i": 441,
+    "id": "mrk-14-19",
+    "ref": "Mark 14:19",
+    "shot": true,
+    "mean_luma": 49.2,
+    "dark_fraction": 0.2996,
+    "motion_mae": 2.538,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.858,
+    "errors": []
+  },
+  {
+    "i": 442,
+    "id": "mrk-14-22",
+    "ref": "Mark 14:22",
+    "shot": true,
+    "mean_luma": 65.81,
+    "dark_fraction": 0.2398,
+    "motion_mae": 5.071,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.858,
+    "errors": []
+  },
+  {
+    "i": 443,
+    "id": "mrk-14-23",
+    "ref": "Mark 14:23",
+    "shot": true,
+    "mean_luma": 58.2,
+    "dark_fraction": 0.2779,
+    "motion_mae": 5.122,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.858,
+    "errors": []
+  },
+  {
+    "i": 444,
+    "id": "mrk-15-2",
+    "ref": "Mark 15:2",
+    "shot": true,
+    "mean_luma": 100.07,
+    "dark_fraction": 0.0965,
+    "motion_mae": 6.057,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.942,
+    "errors": []
+  },
+  {
+    "i": 445,
+    "id": "luk-1-40",
+    "ref": "Luke 1:40",
+    "shot": true,
+    "mean_luma": 67.8,
+    "dark_fraction": 0.0992,
+    "motion_mae": 2.448,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.917,
+    "errors": []
+  },
+  {
+    "i": 446,
+    "id": "luk-1-43",
+    "ref": "Luke 1:43",
+    "shot": true,
+    "mean_luma": 69.29,
+    "dark_fraction": 0.0789,
+    "motion_mae": 2.652,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.974,
+    "errors": []
+  },
+  {
+    "i": 447,
+    "id": "luk-1-63",
+    "ref": "Luke 1:63",
+    "shot": true,
+    "mean_luma": 105.46,
+    "dark_fraction": 0.0635,
+    "motion_mae": 16.172,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.029,
+    "errors": []
+  },
+  {
+    "i": 448,
+    "id": "luk-2-6",
+    "ref": "Luke 2:6",
+    "shot": true,
+    "mean_luma": 112.58,
+    "dark_fraction": 0.036,
+    "motion_mae": 9.357,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.93,
+    "errors": []
+  },
+  {
+    "i": 449,
+    "id": "birth",
+    "ref": "Luke 2:7",
+    "shot": false,
+    "mean_luma": 34.56,
+    "dark_fraction": 0.1646,
+    "motion_mae": 5.211,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.209,
+    "errors": []
+  },
+  {
+    "i": 450,
+    "id": "luk-2-47",
+    "ref": "Luke 2:47",
+    "shot": true,
+    "mean_luma": 100.25,
+    "dark_fraction": 0.0654,
+    "motion_mae": 15.556,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.072,
+    "errors": []
+  },
+  {
+    "i": 451,
+    "id": "luk-4-32",
+    "ref": "Luke 4:32",
+    "shot": true,
+    "mean_luma": 125.14,
+    "dark_fraction": 0.0223,
+    "motion_mae": 15.91,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.945,
+    "errors": []
+  },
+  {
+    "i": 452,
+    "id": "luk-5-26",
+    "ref": "Luke 5:26",
+    "shot": true,
+    "mean_luma": 136.81,
+    "dark_fraction": 0.0019,
+    "motion_mae": 9.409,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.132,
+    "errors": []
+  },
+  {
+    "i": 453,
+    "id": "luk-5-29",
+    "ref": "Luke 5:29",
+    "shot": true,
+    "mean_luma": 85.92,
+    "dark_fraction": 0.1012,
+    "motion_mae": 20.184,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.227,
+    "errors": []
+  },
+  {
+    "i": 454,
+    "id": "luk-7-40",
+    "ref": "Luke 7:40",
+    "shot": true,
+    "mean_luma": 60.65,
+    "dark_fraction": 0.2477,
+    "motion_mae": 2.567,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.135,
+    "errors": []
+  },
+  {
+    "i": 455,
+    "id": "luk-9-16",
+    "ref": "Luke 9:16",
+    "shot": true,
+    "mean_luma": 137.2,
+    "dark_fraction": 0.0017,
+    "motion_mae": 5.44,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.081,
+    "errors": []
+  },
+  {
+    "i": 456,
+    "id": "luk-9-43",
+    "ref": "Luke 9:43",
+    "shot": true,
+    "mean_luma": 123.16,
+    "dark_fraction": 0.02,
+    "motion_mae": 16.422,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.423,
+    "errors": []
+  },
+  {
+    "i": 457,
+    "id": "luk-9-57",
+    "ref": "Luke 9:57",
+    "shot": true,
+    "mean_luma": 133.66,
+    "dark_fraction": 0.0016,
+    "motion_mae": 2.368,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.261,
+    "errors": []
+  },
+  {
+    "i": 458,
+    "id": "luk-9-60",
+    "ref": "Luke 9:60",
+    "shot": true,
+    "mean_luma": 139.44,
+    "dark_fraction": 0.0006,
+    "motion_mae": 2.194,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.38,
+    "errors": []
+  },
+  {
+    "i": 459,
+    "id": "luk-10-25",
+    "ref": "Luke 10:25",
+    "shot": true,
+    "mean_luma": 135.72,
+    "dark_fraction": 0.001,
+    "motion_mae": 2.724,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.423,
+    "errors": []
+  },
+  {
+    "i": 460,
+    "id": "luk-10-28",
+    "ref": "Luke 10:28",
+    "shot": true,
+    "mean_luma": 134.68,
+    "dark_fraction": 0.0021,
+    "motion_mae": 2.8,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.328,
+    "errors": []
+  },
+  {
+    "i": 461,
+    "id": "luk-10-30",
+    "ref": "Luke 10:30",
+    "shot": true,
+    "mean_luma": 131.56,
+    "dark_fraction": 0.0021,
+    "motion_mae": 3.678,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.333,
+    "errors": []
+  },
+  {
+    "i": 462,
+    "id": "luk-10-33",
+    "ref": "Luke 10:33",
+    "shot": true,
+    "mean_luma": 135.33,
+    "dark_fraction": 0.0009,
+    "motion_mae": 3.402,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.376,
+    "errors": []
+  },
+  {
+    "i": 463,
+    "id": "luk-12-13",
+    "ref": "Luke 12:13",
+    "shot": true,
+    "mean_luma": 117.21,
+    "dark_fraction": 0.0392,
+    "motion_mae": 2.444,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.451,
+    "errors": []
+  },
+  {
+    "i": 464,
+    "id": "luk-12-19",
+    "ref": "Luke 12:19",
+    "shot": true,
+    "mean_luma": 97.41,
+    "dark_fraction": 0.0103,
+    "motion_mae": 16.582,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.113,
+    "errors": []
+  },
+  {
+    "i": 465,
+    "id": "luk-14-16",
+    "ref": "Luke 14:16",
+    "shot": true,
+    "mean_luma": 104.17,
+    "dark_fraction": 0.0157,
+    "motion_mae": 17.632,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.096,
+    "errors": []
+  },
+  {
+    "i": 466,
+    "id": "luk-15-11",
+    "ref": "Luke 15:11",
+    "shot": true,
+    "mean_luma": 115.69,
+    "dark_fraction": 0.0314,
+    "motion_mae": 2.953,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.13,
+    "errors": []
+  },
+  {
+    "i": 467,
+    "id": "luk-15-14",
+    "ref": "Luke 15:14",
+    "shot": true,
+    "mean_luma": 123.71,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.868,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.945,
+    "errors": []
+  },
+  {
+    "i": 468,
+    "id": "luk-15-17",
+    "ref": "Luke 15:17",
+    "shot": true,
+    "mean_luma": 105.11,
+    "dark_fraction": 0.0064,
+    "motion_mae": 3.14,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.056,
+    "errors": []
+  },
+  {
+    "i": 469,
+    "id": "luk-15-20",
+    "ref": "Luke 15:20",
+    "shot": true,
+    "mean_luma": 100.16,
+    "dark_fraction": 0.0,
+    "motion_mae": 15.925,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.983,
+    "errors": []
+  },
+  {
+    "i": 470,
+    "id": "luk-15-23",
+    "ref": "Luke 15:23",
+    "shot": true,
+    "mean_luma": 82.19,
+    "dark_fraction": 0.0363,
+    "motion_mae": 21.08,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.01,
+    "errors": []
+  },
+  {
+    "i": 471,
+    "id": "luk-15-28",
+    "ref": "Luke 15:28",
+    "shot": true,
+    "mean_luma": 130.77,
+    "dark_fraction": 0.0033,
+    "motion_mae": 2.35,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.139,
+    "errors": []
+  },
+  {
+    "i": 472,
+    "id": "luk-18-13",
+    "ref": "Luke 18:13",
+    "shot": true,
+    "mean_luma": 72.75,
+    "dark_fraction": 0.0463,
+    "motion_mae": 3.623,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.909,
+    "errors": []
+  },
+  {
+    "i": 473,
+    "id": "luk-18-18",
+    "ref": "Luke 18:18",
+    "shot": true,
+    "mean_luma": 135.42,
+    "dark_fraction": 0.0007,
+    "motion_mae": 1.813,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.722,
+    "errors": []
+  },
+  {
+    "i": 474,
+    "id": "luk-19-4",
+    "ref": "Luke 19:4",
+    "shot": true,
+    "mean_luma": 120.27,
+    "dark_fraction": 0.0016,
+    "motion_mae": 6.129,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.951,
+    "errors": []
+  },
+  {
+    "i": 475,
+    "id": "luk-19-8",
+    "ref": "Luke 19:8",
+    "shot": true,
+    "mean_luma": 127.11,
+    "dark_fraction": 0.0012,
+    "motion_mae": 8.784,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.911,
+    "errors": []
+  },
+  {
+    "i": 476,
+    "id": "luk-20-26",
+    "ref": "Luke 20:26",
+    "shot": true,
+    "mean_luma": 126.58,
+    "dark_fraction": 0.009,
+    "motion_mae": 19.095,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.11,
+    "errors": []
+  },
+  {
+    "i": 477,
+    "id": "luk-22-14",
+    "ref": "Luke 22:14",
+    "shot": true,
+    "mean_luma": 89.91,
+    "dark_fraction": 0.0124,
+    "motion_mae": 19.717,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.113,
+    "errors": []
+  },
+  {
+    "i": 478,
+    "id": "luk-22-17",
+    "ref": "Luke 22:17",
+    "shot": true,
+    "mean_luma": 69.79,
+    "dark_fraction": 0.2606,
+    "motion_mae": 6.131,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.044,
+    "errors": []
+  },
+  {
+    "i": 479,
+    "id": "luk-22-19",
+    "ref": "Luke 22:19",
+    "shot": true,
+    "mean_luma": 64.39,
+    "dark_fraction": 0.2353,
+    "motion_mae": 5.768,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.072,
+    "errors": []
+  },
+  {
+    "i": 480,
+    "id": "luk-22-21",
+    "ref": "Luke 22:21",
+    "shot": true,
+    "mean_luma": 55.69,
+    "dark_fraction": 0.2517,
+    "motion_mae": 2.54,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.861,
+    "errors": []
+  },
+  {
+    "i": 481,
+    "id": "luk-23-3",
+    "ref": "Luke 23:3",
+    "shot": true,
+    "mean_luma": 101.4,
+    "dark_fraction": 0.1115,
+    "motion_mae": 3.983,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.109,
+    "errors": []
+  },
+  {
+    "i": 482,
+    "id": "cross",
+    "ref": "Luke 23:46",
+    "shot": false,
+    "mean_luma": 86.49,
+    "dark_fraction": 0.0697,
+    "motion_mae": 2.752,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.123,
+    "errors": []
+  },
+  {
+    "i": 483,
+    "id": "luk-24-4",
+    "ref": "Luke 24:4",
+    "shot": true,
+    "mean_luma": 119.91,
+    "dark_fraction": 0.0,
+    "motion_mae": 5.299,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.913,
+    "errors": []
+  },
+  {
+    "i": 484,
+    "id": "luk-24-30",
+    "ref": "Luke 24:30",
+    "shot": true,
+    "mean_luma": 62.25,
+    "dark_fraction": 0.2959,
+    "motion_mae": 5.471,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.91,
+    "errors": []
+  },
+  {
+    "i": 485,
+    "id": "jhn-1-47",
+    "ref": "John 1:47",
+    "shot": true,
+    "mean_luma": 125.73,
+    "dark_fraction": 0.0004,
+    "motion_mae": 2.455,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.841,
+    "errors": []
+  },
+  {
+    "i": 486,
+    "id": "jhn-3-2",
+    "ref": "John 3:2",
+    "shot": true,
+    "mean_luma": 57.08,
+    "dark_fraction": 0.2577,
+    "motion_mae": 2.583,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.985,
+    "errors": []
+  },
+  {
+    "i": 487,
+    "id": "jhn-3-10",
+    "ref": "John 3:10",
+    "shot": true,
+    "mean_luma": 59.17,
+    "dark_fraction": 0.2424,
+    "motion_mae": 2.555,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.026,
+    "errors": []
+  },
+  {
+    "i": 488,
+    "id": "jhn-4-47",
+    "ref": "John 4:47",
+    "shot": true,
+    "mean_luma": 135.13,
+    "dark_fraction": 0.0007,
+    "motion_mae": 2.594,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.97,
+    "errors": []
+  },
+  {
+    "i": 489,
+    "id": "jhn-6-11",
+    "ref": "John 6:11",
+    "shot": true,
+    "mean_luma": 140.95,
+    "dark_fraction": 0.0018,
+    "motion_mae": 5.669,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.697,
+    "errors": []
+  },
+  {
+    "i": 490,
+    "id": "jhn-13-21",
+    "ref": "John 13:21",
+    "shot": true,
+    "mean_luma": 100.27,
+    "dark_fraction": 0.0146,
+    "motion_mae": 16.489,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.803,
+    "errors": []
+  },
+  {
+    "i": 491,
+    "id": "jhn-13-26",
+    "ref": "John 13:26",
+    "shot": true,
+    "mean_luma": 51.3,
+    "dark_fraction": 0.2947,
+    "motion_mae": 2.584,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.844,
+    "errors": []
+  },
+  {
+    "i": 492,
+    "id": "jhn-13-31",
+    "ref": "John 13:31",
+    "shot": true,
+    "mean_luma": 87.02,
+    "dark_fraction": 0.0193,
+    "motion_mae": 19.426,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.882,
+    "errors": []
+  },
+  {
+    "i": 493,
+    "id": "jhn-14-1",
+    "ref": "John 14:1",
+    "shot": true,
+    "mean_luma": 98.98,
+    "dark_fraction": 0.0143,
+    "motion_mae": 16.461,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.831,
+    "errors": []
+  },
+  {
+    "i": 494,
+    "id": "jhn-14-5",
+    "ref": "John 14:5",
+    "shot": true,
+    "mean_luma": 55.47,
+    "dark_fraction": 0.3035,
+    "motion_mae": 1.811,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.84,
+    "errors": []
+  },
+  {
+    "i": 495,
+    "id": "jhn-14-8",
+    "ref": "John 14:8",
+    "shot": true,
+    "mean_luma": 57.21,
+    "dark_fraction": 0.2501,
+    "motion_mae": 1.836,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.841,
+    "errors": []
+  },
+  {
+    "i": 496,
+    "id": "jhn-14-15",
+    "ref": "John 14:15",
+    "shot": true,
+    "mean_luma": 75.84,
+    "dark_fraction": 0.1224,
+    "motion_mae": 27.201,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.928,
+    "errors": []
+  },
+  {
+    "i": 497,
+    "id": "jhn-15-1",
+    "ref": "John 15:1",
+    "shot": true,
+    "mean_luma": 86.52,
+    "dark_fraction": 0.0529,
+    "motion_mae": 19.085,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.834,
+    "errors": []
+  },
+  {
+    "i": 498,
+    "id": "jhn-15-11",
+    "ref": "John 15:11",
+    "shot": true,
+    "mean_luma": 73.62,
+    "dark_fraction": 0.1795,
+    "motion_mae": 26.48,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.957,
+    "errors": []
+  },
+  {
+    "i": 499,
+    "id": "jhn-16-1",
+    "ref": "John 16:1",
+    "shot": true,
+    "mean_luma": 73.62,
+    "dark_fraction": 0.1795,
+    "motion_mae": 26.48,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.833,
+    "errors": []
+  },
+  {
+    "i": 500,
+    "id": "jhn-16-18",
+    "ref": "John 16:18",
+    "shot": true,
+    "mean_luma": 88.89,
+    "dark_fraction": 0.0132,
+    "motion_mae": 18.989,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.8,
+    "errors": []
+  },
+  {
+    "i": 501,
+    "id": "jhn-18-33",
+    "ref": "John 18:33",
+    "shot": true,
+    "mean_luma": 98.53,
+    "dark_fraction": 0.0968,
+    "motion_mae": 2.64,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.85,
+    "errors": []
+  },
+  {
+    "i": 502,
+    "id": "jhn-20-11",
+    "ref": "John 20:11",
+    "shot": true,
+    "mean_luma": 141.7,
+    "dark_fraction": 0.0014,
+    "motion_mae": 5.635,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.062,
+    "errors": []
+  },
+  {
+    "i": 503,
+    "id": "jhn-20-15",
+    "ref": "John 20:15",
+    "shot": true,
+    "mean_luma": 136.85,
+    "dark_fraction": 0.0016,
+    "motion_mae": 4.537,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.012,
+    "errors": []
+  },
+  {
+    "i": 504,
+    "id": "jhn-20-27",
+    "ref": "John 20:27",
+    "shot": true,
+    "mean_luma": 54.5,
+    "dark_fraction": 0.2888,
+    "motion_mae": 1.89,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.886,
+    "errors": []
+  },
+  {
+    "i": 505,
+    "id": "jhn-21-15",
+    "ref": "John 21:15",
+    "shot": true,
+    "mean_luma": 135.59,
+    "dark_fraction": 0.0,
+    "motion_mae": 1.951,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.75,
+    "errors": []
+  },
+  {
+    "i": 506,
+    "id": "act-1-13",
+    "ref": "Acts 1:13",
+    "shot": true,
+    "mean_luma": 56.63,
+    "dark_fraction": 0.2071,
+    "motion_mae": 8.761,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.97,
+    "errors": []
+  },
+  {
+    "i": 507,
+    "id": "act-1-15",
+    "ref": "Acts 1:15",
+    "shot": true,
+    "mean_luma": 78.66,
+    "dark_fraction": 0.0932,
+    "motion_mae": 4.764,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.96,
+    "errors": []
+  },
+  {
+    "i": 508,
+    "id": "act-2-1",
+    "ref": "Acts 2:1",
+    "shot": true,
+    "mean_luma": 46.82,
+    "dark_fraction": 0.2206,
+    "motion_mae": 6.564,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.028,
+    "errors": []
+  },
+  {
+    "i": 509,
+    "id": "act-2-6",
+    "ref": "Acts 2:6",
+    "shot": true,
+    "mean_luma": 128.08,
+    "dark_fraction": 0.0187,
+    "motion_mae": 19.77,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.999,
+    "errors": []
+  },
+  {
+    "i": 510,
+    "id": "act-2-14",
+    "ref": "Acts 2:14",
+    "shot": true,
+    "mean_luma": 114.13,
+    "dark_fraction": 0.0147,
+    "motion_mae": 5.686,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.834,
+    "errors": []
+  },
+  {
+    "i": 511,
+    "id": "act-2-24",
+    "ref": "Acts 2:24",
+    "shot": true,
+    "mean_luma": 118.55,
+    "dark_fraction": 0.0194,
+    "motion_mae": 4.971,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.922,
+    "errors": []
+  },
+  {
+    "i": 512,
+    "id": "act-2-46",
+    "ref": "Acts 2:46",
+    "shot": true,
+    "mean_luma": 101.84,
+    "dark_fraction": 0.0241,
+    "motion_mae": 17.16,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.827,
+    "errors": []
+  },
+  {
+    "i": 513,
+    "id": "act-3-10",
+    "ref": "Acts 3:10",
+    "shot": true,
+    "mean_luma": 118.7,
+    "dark_fraction": 0.0019,
+    "motion_mae": 15.42,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.923,
+    "errors": []
+  },
+  {
+    "i": 514,
+    "id": "act-3-12",
+    "ref": "Acts 3:12",
+    "shot": true,
+    "mean_luma": 117.1,
+    "dark_fraction": 0.0054,
+    "motion_mae": 4.726,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.213,
+    "errors": []
+  },
+  {
+    "i": 515,
+    "id": "act-3-16",
+    "ref": "Acts 3:16",
+    "shot": true,
+    "mean_luma": 122.07,
+    "dark_fraction": 0.0062,
+    "motion_mae": 6.023,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.053,
+    "errors": []
+  },
+  {
+    "i": 516,
+    "id": "act-4-8",
+    "ref": "Acts 4:8",
+    "shot": true,
+    "mean_luma": 86.73,
+    "dark_fraction": 0.0767,
+    "motion_mae": 5.87,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.191,
+    "errors": []
+  },
+  {
+    "i": 517,
+    "id": "act-4-13",
+    "ref": "Acts 4:13",
+    "shot": true,
+    "mean_luma": 123.87,
+    "dark_fraction": 0.0223,
+    "motion_mae": 15.891,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.231,
+    "errors": []
+  },
+  {
+    "i": 518,
+    "id": "act-4-24",
+    "ref": "Acts 4:24",
+    "shot": true,
+    "mean_luma": 56.17,
+    "dark_fraction": 0.1919,
+    "motion_mae": 8.386,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.107,
+    "errors": []
+  },
+  {
+    "i": 519,
+    "id": "act-5-3",
+    "ref": "Acts 5:3",
+    "shot": true,
+    "mean_luma": 80.85,
+    "dark_fraction": 0.0797,
+    "motion_mae": 5.505,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.214,
+    "errors": []
+  },
+  {
+    "i": 520,
+    "id": "act-7-9",
+    "ref": "Acts 7:9",
+    "shot": true,
+    "mean_luma": 109.32,
+    "dark_fraction": 0.0,
+    "motion_mae": 21.996,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.104,
+    "errors": []
+  },
+  {
+    "i": 521,
+    "id": "act-7-10",
+    "ref": "Acts 7:10",
+    "shot": true,
+    "mean_luma": 94.43,
+    "dark_fraction": 0.0685,
+    "motion_mae": 5.222,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.12,
+    "errors": []
+  },
+  {
+    "i": 522,
+    "id": "act-7-12",
+    "ref": "Acts 7:12",
+    "shot": true,
+    "mean_luma": 132.79,
+    "dark_fraction": 0.0018,
+    "motion_mae": 16.226,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.279,
+    "errors": []
+  },
+  {
+    "i": 523,
+    "id": "act-7-13",
+    "ref": "Acts 7:13",
+    "shot": true,
+    "mean_luma": 84.13,
+    "dark_fraction": 0.0441,
+    "motion_mae": 5.856,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.393,
+    "errors": []
+  },
+  {
+    "i": 524,
+    "id": "act-8-20",
+    "ref": "Acts 8:20",
+    "shot": true,
+    "mean_luma": 128.51,
+    "dark_fraction": 0.0057,
+    "motion_mae": 5.681,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.312,
+    "errors": []
+  },
+  {
+    "i": 525,
+    "id": "act-9-21",
+    "ref": "Acts 9:21",
+    "shot": true,
+    "mean_luma": 126.77,
+    "dark_fraction": 0.0174,
+    "motion_mae": 18.777,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.467,
+    "errors": []
+  },
+  {
+    "i": 526,
+    "id": "act-10-34",
+    "ref": "Acts 10:34",
+    "shot": true,
+    "mean_luma": 80.18,
+    "dark_fraction": 0.0817,
+    "motion_mae": 6.131,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.244,
+    "errors": []
+  },
+  {
+    "i": 527,
+    "id": "act-10-38",
+    "ref": "Acts 10:38",
+    "shot": true,
+    "mean_luma": 74.42,
+    "dark_fraction": 0.1344,
+    "motion_mae": 5.356,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.154,
+    "errors": []
+  },
+  {
+    "i": 528,
+    "id": "act-10-45",
+    "ref": "Acts 10:45",
+    "shot": true,
+    "mean_luma": 115.34,
+    "dark_fraction": 0.0353,
+    "motion_mae": 16.666,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.085,
+    "errors": []
+  },
+  {
+    "i": 529,
+    "id": "act-11-4",
+    "ref": "Acts 11:4",
+    "shot": true,
+    "mean_luma": 78.93,
+    "dark_fraction": 0.0778,
+    "motion_mae": 5.912,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.965,
+    "errors": []
+  },
+  {
+    "i": 530,
+    "id": "act-11-15",
+    "ref": "Acts 11:15",
+    "shot": true,
+    "mean_luma": 78.93,
+    "dark_fraction": 0.0778,
+    "motion_mae": 5.912,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.103,
+    "errors": []
+  },
+  {
+    "i": 531,
+    "id": "act-12-5",
+    "ref": "Acts 12:5",
+    "shot": true,
+    "mean_luma": 64.2,
+    "dark_fraction": 0.0516,
+    "motion_mae": 8.908,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.294,
+    "errors": []
+  },
+  {
+    "i": 532,
+    "id": "act-12-19",
+    "ref": "Acts 12:19",
+    "shot": true,
+    "mean_luma": 57.88,
+    "dark_fraction": 0.2083,
+    "motion_mae": 3.417,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.031,
+    "errors": []
+  },
+  {
+    "i": 533,
+    "id": "act-15-7",
+    "ref": "Acts 15:7",
+    "shot": true,
+    "mean_luma": 77.31,
+    "dark_fraction": 0.101,
+    "motion_mae": 4.965,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.031,
+    "errors": []
+  },
+  {
+    "i": 534,
+    "id": "rom-5-12",
+    "ref": "Romans 5:12",
+    "shot": true,
+    "mean_luma": 77.75,
+    "dark_fraction": 0.0,
+    "motion_mae": 13.908,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.907,
+    "errors": []
+  },
+  {
+    "i": 535,
+    "id": "rom-11-2",
+    "ref": "Romans 11:2",
+    "shot": true,
+    "mean_luma": 158.43,
+    "dark_fraction": 0.0014,
+    "motion_mae": 3.058,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.896,
+    "errors": []
+  },
+  {
+    "i": 536,
+    "id": "1co-10-16",
+    "ref": "1 Corinthians 10:16",
+    "shot": true,
+    "mean_luma": 63.39,
+    "dark_fraction": 0.2523,
+    "motion_mae": 4.995,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.989,
+    "errors": []
+  },
+  {
+    "i": 537,
+    "id": "1co-11-23",
+    "ref": "1 Corinthians 11:23",
+    "shot": true,
+    "mean_luma": 62.25,
+    "dark_fraction": 0.2959,
+    "motion_mae": 5.471,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.934,
+    "errors": []
+  },
+  {
+    "i": 538,
+    "id": "1co-11-25",
+    "ref": "1 Corinthians 11:25",
+    "shot": true,
+    "mean_luma": 68.06,
+    "dark_fraction": 0.2363,
+    "motion_mae": 5.605,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.211,
+    "errors": []
+  },
+  {
+    "i": 539,
+    "id": "1co-15-22",
+    "ref": "1 Corinthians 15:22",
+    "shot": true,
+    "mean_luma": 80.08,
+    "dark_fraction": 0.0,
+    "motion_mae": 12.934,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.981,
+    "errors": []
+  },
+  {
+    "i": 540,
+    "id": "gal-4-4",
+    "ref": "Galatians 4:4",
+    "shot": true,
+    "mean_luma": 85.45,
+    "dark_fraction": 0.0142,
+    "motion_mae": 6.978,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.147,
+    "errors": []
+  },
+  {
+    "i": 541,
+    "id": "eph-5-31",
+    "ref": "Ephesians 5:31",
+    "shot": true,
+    "mean_luma": 114.39,
+    "dark_fraction": 0.0121,
+    "motion_mae": 3.583,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.456,
+    "errors": []
+  },
+  {
+    "i": 542,
+    "id": "eph-6-4",
+    "ref": "Ephesians 6:4",
+    "shot": true,
+    "mean_luma": 34.03,
+    "dark_fraction": 0.4421,
+    "motion_mae": 1.944,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.19,
+    "errors": []
+  },
+  {
+    "i": 543,
+    "id": "1ti-2-13",
+    "ref": "1 Timothy 2:13",
+    "shot": true,
+    "mean_luma": 146.19,
+    "dark_fraction": 0.0,
+    "motion_mae": 3.212,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.076,
+    "errors": []
+  },
+  {
+    "i": 544,
+    "id": "heb-11-4",
+    "ref": "Hebrews 11:4",
+    "shot": true,
+    "mean_luma": 101.45,
+    "dark_fraction": 0.0,
+    "motion_mae": 4.911,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.177,
+    "errors": []
+  },
+  {
+    "i": 545,
+    "id": "heb-11-17",
+    "ref": "Hebrews 11:17",
+    "shot": true,
+    "mean_luma": 135.03,
+    "dark_fraction": 0.0002,
+    "motion_mae": 5.558,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.104,
+    "errors": []
+  },
+  {
+    "i": 546,
+    "id": "heb-11-27",
+    "ref": "Hebrews 11:27",
+    "shot": true,
+    "mean_luma": 55.92,
+    "dark_fraction": 0.1907,
+    "motion_mae": 2.474,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.071,
+    "errors": []
+  },
+  {
+    "i": 547,
+    "id": "heb-11-33",
+    "ref": "Hebrews 11:33",
+    "shot": true,
+    "mean_luma": 53.73,
+    "dark_fraction": 0.1451,
+    "motion_mae": 6.398,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.044,
+    "errors": []
+  },
+  {
+    "i": 548,
+    "id": "heb-12-5",
+    "ref": "Hebrews 12:5",
+    "shot": true,
+    "mean_luma": 48.58,
+    "dark_fraction": 0.2644,
+    "motion_mae": 2.188,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.145,
+    "errors": []
+  },
+  {
+    "i": 549,
+    "id": "jas-2-21",
+    "ref": "James 2:21",
+    "shot": true,
+    "mean_luma": 137.66,
+    "dark_fraction": 0.0007,
+    "motion_mae": 5.854,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.042,
+    "errors": []
+  },
+  {
+    "i": 550,
+    "id": "jas-5-17",
+    "ref": "James 5:17",
+    "shot": true,
+    "mean_luma": 116.56,
+    "dark_fraction": 0.0001,
+    "motion_mae": 4.224,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.977,
+    "errors": []
+  },
+  {
+    "i": 551,
+    "id": "1jn-3-12",
+    "ref": "1 John 3:12",
+    "shot": true,
+    "mean_luma": 114.41,
+    "dark_fraction": 0.0,
+    "motion_mae": 11.739,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.954,
+    "errors": []
+  },
+  {
+    "i": 552,
+    "id": "jud-1-11",
+    "ref": "Jude 1:11",
+    "shot": true,
+    "mean_luma": 150.3,
+    "dark_fraction": 0.0,
+    "motion_mae": 7.398,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.779,
+    "errors": []
+  },
+  {
+    "i": 553,
+    "id": "rev-5-8",
+    "ref": "Revelation 5:8",
+    "shot": true,
+    "mean_luma": 133.71,
+    "dark_fraction": 0.0,
+    "motion_mae": 19.591,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.057,
+    "errors": []
+  },
+  {
+    "i": 554,
+    "id": "rev-7-11",
+    "ref": "Revelation 7:11",
+    "shot": true,
+    "mean_luma": 136.71,
+    "dark_fraction": 0.0125,
+    "motion_mae": 17.266,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.886,
+    "errors": []
+  },
+  {
+    "i": 555,
+    "id": "rev-11-16",
+    "ref": "Revelation 11:16",
+    "shot": true,
+    "mean_luma": 121.65,
+    "dark_fraction": 0.0004,
+    "motion_mae": 20.345,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 0.981,
+    "errors": []
+  },
+  {
+    "i": 556,
+    "id": "rev-19-4",
+    "ref": "Revelation 19:4",
+    "shot": true,
+    "mean_luma": 121.23,
+    "dark_fraction": 0.0003,
+    "motion_mae": 15.622,
+    "dimensions": [
+      270,
+      480
+    ],
+    "seconds": 1.14,
+    "errors": []
+  }
+]

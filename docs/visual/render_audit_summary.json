@@ -1,0 +1,38 @@
+{
+  "baseline": {
+    "attempted": 557,
+    "unique": 557,
+    "rendered_two_frames": 557,
+    "with_errors": 0,
+    "bespoke": 13,
+    "composite": 544,
+    "median_frame_delta_mae": 8.711,
+    "min_frame_delta_mae": 2.752,
+    "median_scene_render_probe_seconds": 1.827,
+    "dark_fraction_over_35_percent": [
+      "jer-49-12",
+      "dan-6-16",
+      "mat-26-27",
+      "eph-6-4"
+    ],
+    "errors": []
+  },
+  "method": "Two deterministic frames, manual clock t=.4/2.2s, 270x480 viewport, 135x240 thumbnails. CPU software renderer; probe time not playback FPS.",
+  "candidate": {
+    "attempted": 557,
+    "unique": 557,
+    "rendered_two_frames": 557,
+    "with_errors": 0,
+    "bespoke": 13,
+    "composite": 544,
+    "median_frame_delta_mae": 4.055,
+    "min_frame_delta_mae": 1.668,
+    "median_scene_render_probe_seconds": 1.132,
+    "dark_fraction_over_35_percent": [
+      "jer-49-12",
+      "dan-6-16",
+      "eph-6-4"
+    ],
+    "errors": []
+  }
+}
