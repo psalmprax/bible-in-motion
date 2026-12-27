@@ -1,0 +1,20 @@
+{
+  "left_hand": {
+    "static_mae": 66.54294871802509,
+    "warp_mae": 7.322857848779535,
+    "wins": 22,
+    "frames": 22
+  },
+  "right_hand": {
+    "static_mae": 44.20265703167477,
+    "warp_mae": 5.8417816649239205,
+    "wins": 22,
+    "frames": 22
+  },
+  "face": {
+    "static_mae": 14.683752736081459,
+    "warp_mae": 4.53443736258435,
+    "wins": 22,
+    "frames": 22
+  }
+}

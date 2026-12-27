@@ -1,0 +1,32 @@
+{
+  "base": "prior exact R15 overlay",
+  "files": {
+    "real-view/moments.html": {
+      "sha256": "e15196da1a68616a67f24e79f8d6e840bb59093fa5c617023db78f1c1b17a314",
+      "bytes": 57797,
+      "prior_R15_sha256": "aba497c8e2ebbc24de721ac6835d3a22d1caae8e77faf3bbbd0c979f75ce28cd"
+    },
+    "real-view/index.html": {
+      "sha256": "b5d2d732a6d54a7fec41b9a901152134aaa65de6786c75766629619717362ee7",
+      "bytes": 66875,
+      "prior_R15_sha256": "8c41bfbd5e90028ccf654c716793d7d752b089ecd8451479ab6e98ca32a49d6e"
+    },
+    "real-view/cinema-r16.js": {
+      "sha256": "0a1e21c9ce59c46438cf9bff6155a5196d1bba0e1ff9d880f844f9176cf390db",
+      "bytes": 19609,
+      "prior_R15_sha256": null
+    },
+    "real-view/cinema-r16/plate-profiles.json": {
+      "sha256": "0227adcc2ece9b162a8349e08153481eeb2017068e1e810ae8f8ec6fbadb47bc",
+      "bytes": 23707,
+      "prior_R15_sha256": null
+    },
+    "real-view/cinema-r16/scene-ledger.json": {
+      "sha256": "55635d3924f242a73302cc52e66b9371c3987a402d8e3c1714da90117f8ede75",
+      "bytes": 513922,
+      "prior_R15_sha256": null
+    }
+  },
+  "runtime_freeze": true,
+  "artwork_and_actor_flow_sidecars": "separate package"
+}

@@ -1,0 +1,25 @@
+{
+  "unaligned_iou": 0.9306161195181506,
+  "aligned_iou": 0.9623820978666835,
+  "support_within_3px": 0.9963259726717203,
+  "support_within_12px": 1.0,
+  "landmark_counts": 110,
+  "max_landmark_residual_px": 0.022911361875372904,
+  "region_alignment": {
+    "left_hand": {
+      "iou": 0.889982255202452,
+      "support_3px": 0.9951565473101539,
+      "support_12px": 1.0
+    },
+    "right_hand": {
+      "iou": 0.8818953323903819,
+      "support_3px": 0.9992205767731879,
+      "support_12px": 1.0
+    },
+    "face": {
+      "iou": 0.9761204110183801,
+      "support_3px": 0.9988749205106883,
+      "support_12px": 1.0
+    }
+  }
+}

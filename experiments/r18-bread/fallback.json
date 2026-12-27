@@ -1,0 +1,58 @@
+[
+  {
+    "mode": "default",
+    "photo": false,
+    "count": 45,
+    "rect": [
+      51,
+      145,
+      296,
+      575
+    ],
+    "height": 800,
+    "sha": "fbb5535193bff4879d6d0cd3414d2e017801f7d3fff29529d033c74930fca5f6",
+    "errors": []
+  },
+  {
+    "mode": "missing-mid",
+    "photo": false,
+    "count": 45,
+    "rect": [
+      51,
+      145,
+      296,
+      575
+    ],
+    "height": 800,
+    "sha": "fbb5535193bff4879d6d0cd3414d2e017801f7d3fff29529d033c74930fca5f6",
+    "errors": []
+  },
+  {
+    "mode": "missing-main",
+    "photo": false,
+    "count": 45,
+    "rect": [
+      51,
+      145,
+      296,
+      575
+    ],
+    "height": 800,
+    "sha": "fbb5535193bff4879d6d0cd3414d2e017801f7d3fff29529d033c74930fca5f6",
+    "errors": []
+  },
+  {
+    "mode": "wide",
+    "photo": true,
+    "count": 45,
+    "rect": [
+      201,
+      176,
+      229,
+      446
+    ],
+    "height": 620,
+    "sha": "ce7a35b54d511641ca3f8f7368f8a401ab9e74313f6bdae6ec1a8443aad2f8c9",
+    "errors": []
+  }
+]

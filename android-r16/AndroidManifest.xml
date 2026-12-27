@@ -1,0 +1,13 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.psalmprax.bibleinmotion.r16" android:versionCode="5" android:versionName="5.0-all-scenes-cinematic-preview">
+ <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34"/>
+ <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+ <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+ <queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>
+ <application android:label="Bible in Motion R16" android:icon="@drawable/bible_icon" android:theme="@style/AppTheme" android:allowBackup="false" android:usesCleartextTraffic="false" android:hardwareAccelerated="true" android:enableOnBackInvokedCallback="false">
+  <provider android:name="org.psalmprax.bibleinmotion.ExportProvider" android:authorities="org.psalmprax.bibleinmotion.r16.exports" android:exported="false" android:grantUriPermissions="true"/>
+  <activity android:name="org.psalmprax.bibleinmotion.MainActivity" android:exported="false" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|uiMode"/>
+  <activity android:name="org.psalmprax.bibleinmotion.NativeActivity" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden|screenLayout|uiMode">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+ </application>
+</manifest>

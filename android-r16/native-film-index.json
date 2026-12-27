@@ -1,0 +1,94 @@
+[
+  {
+    "id": "genesis-creation-r15",
+    "title": "In the Beginning · Genesis 1",
+    "kind": "Original eight-shot cinematic matte film · 39 seconds (not full 3D)",
+    "reference": "Genesis 1:1–31",
+    "startVerse": 1,
+    "durationMs": 39000,
+    "cues": [
+      {
+        "startMs": 0,
+        "endMs": 1750,
+        "label": "Day 1 · In the beginning",
+        "reference": "Genesis 1:1",
+        "verse": 1
+      },
+      {
+        "startMs": 1750,
+        "endMs": 4500,
+        "label": "Day 1 · The deep",
+        "reference": "Genesis 1:2",
+        "verse": 2
+      },
+      {
+        "startMs": 4500,
+        "endMs": 9500,
+        "label": "Day 1 · Let there be light",
+        "reference": "Genesis 1:3",
+        "verse": 3
+      },
+      {
+        "startMs": 9500,
+        "endMs": 14000,
+        "label": "Day 2 · The sky and the waters",
+        "reference": "Genesis 1:6",
+        "verse": 6
+      },
+      {
+        "startMs": 14000,
+        "endMs": 19000,
+        "label": "Day 3 · Let the dry land appear",
+        "reference": "Genesis 1:9",
+        "verse": 9
+      },
+      {
+        "startMs": 19000,
+        "endMs": 23500,
+        "label": "Day 3 · The earth brings forth life",
+        "reference": "Genesis 1:11",
+        "verse": 11
+      },
+      {
+        "startMs": 23500,
+        "endMs": 28500,
+        "label": "Day 4 · Lights in the firmament",
+        "reference": "Genesis 1:16",
+        "verse": 16
+      },
+      {
+        "startMs": 28500,
+        "endMs": 33500,
+        "label": "Day 5 · Life in the waters and sky",
+        "reference": "Genesis 1:20",
+        "verse": 20
+      },
+      {
+        "startMs": 33500,
+        "endMs": 36792,
+        "label": "Day 6 · Humanity and the living earth",
+        "reference": "Genesis 1:27",
+        "verse": 27
+      },
+      {
+        "startMs": 36792,
+        "endMs": 39000,
+        "label": "Day 6 · It was very good",
+        "reference": "Genesis 1:31",
+        "verse": 31
+      }
+    ]
+  },
+  {
+    "id": "genesis-land-r14-matte",
+    "title": "The waters gather · Cinematic matte",
+    "kind": "Photoreal depth-animated production matte (not full 3D)",
+    "reference": "Genesis 1:9"
+  },
+  {
+    "id": "genesis-land-r14",
+    "title": "The waters gather · 3D research film",
+    "kind": "Physically rendered Blender 3D research study · 30 unique frames / 15fps",
+    "reference": "Genesis 1:9"
+  }
+]

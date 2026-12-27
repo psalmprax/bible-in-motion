@@ -1,0 +1,210 @@
+{
+  "cases": 11,
+  "rows": [
+    {
+      "test": "default-young",
+      "id": "isa-2-1",
+      "asset": "art/h_sayyoung.webp",
+      "count": 565,
+      "actor": "sayyoung",
+      "route": "isa-2-1",
+      "photoBread": false,
+      "cropFraming": false,
+      "grounding": false,
+      "frames": 23,
+      "rect": [
+        47,
+        300,
+        376,
+        420
+      ],
+      "height": 800,
+      "page_errors": []
+    },
+    {
+      "test": "both-young",
+      "id": "isa-2-1",
+      "asset": "r18/h_sayyoung-photo.webp",
+      "count": 565,
+      "actor": "sayyoung",
+      "route": "isa-2-1",
+      "photoBread": false,
+      "cropFraming": true,
+      "grounding": false,
+      "frames": 23,
+      "rect": [
+        47,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "page_errors": []
+    },
+    {
+      "test": "both-old",
+      "id": "deu-30-11",
+      "asset": "r18/h_sayold-photo.webp",
+      "count": 565,
+      "actor": "sayold",
+      "route": "deu-30-11",
+      "photoBread": false,
+      "cropFraming": false,
+      "grounding": true,
+      "frames": 23,
+      "rect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "height": 800,
+      "page_errors": []
+    },
+    {
+      "test": "default-bread",
+      "id": "mat-14-19",
+      "asset": "art/h_breadbreak.webp",
+      "count": 565,
+      "actor": "breadbreak",
+      "route": "mat-14-19",
+      "photoBread": false,
+      "cropFraming": false,
+      "grounding": false,
+      "frames": 45,
+      "rect": [
+        79,
+        145,
+        295,
+        575
+      ],
+      "height": 800,
+      "page_errors": []
+    },
+    {
+      "test": "both-bread",
+      "id": "mat-14-19",
+      "asset": "cinema-r18/h_breadbreak-photo.webp",
+      "count": 565,
+      "actor": "breadbreak",
+      "route": "mat-14-19",
+      "photoBread": true,
+      "cropFraming": false,
+      "grounding": false,
+      "frames": 45,
+      "rect": [
+        79,
+        229,
+        295,
+        575
+      ],
+      "height": 800,
+      "page_errors": []
+    },
+    {
+      "test": "missing-bread-mid",
+      "id": "mat-14-19",
+      "asset": "art/h_breadbreak.webp",
+      "count": 565,
+      "actor": "breadbreak",
+      "route": "mat-14-19",
+      "photoBread": false,
+      "cropFraming": false,
+      "grounding": false,
+      "frames": 45,
+      "rect": [
+        79,
+        145,
+        295,
+        575
+      ],
+      "height": 800,
+      "page_errors": []
+    },
+    {
+      "test": "missing-bread-base",
+      "id": "mat-14-19",
+      "asset": "art/h_breadbreak.webp",
+      "count": 565,
+      "actor": "breadbreak",
+      "route": "mat-14-19",
+      "photoBread": false,
+      "cropFraming": false,
+      "grounding": false,
+      "frames": 45,
+      "rect": [
+        79,
+        145,
+        295,
+        575
+      ],
+      "height": 800,
+      "page_errors": []
+    },
+    {
+      "test": "missing-young",
+      "id": "isa-2-1",
+      "asset": "art/h_sayyoung.webp",
+      "count": 565,
+      "actor": "sayyoung",
+      "route": "isa-2-1",
+      "photoBread": false,
+      "cropFraming": false,
+      "grounding": false,
+      "frames": 23,
+      "rect": [
+        47,
+        300,
+        376,
+        420
+      ],
+      "height": 800,
+      "page_errors": []
+    },
+    {
+      "test": "classic-bread",
+      "id": "mat-14-19",
+      "asset": "art/h_breadbreak.webp",
+      "count": 565,
+      "actor": "breadbreak",
+      "route": null,
+      "photoBread": false,
+      "cropFraming": false,
+      "grounding": false,
+      "frames": 23,
+      "rect": null,
+      "height": 800,
+      "page_errors": []
+    },
+    {
+      "test": "classic-young",
+      "id": "isa-2-1",
+      "asset": "art/h_sayyoung.webp",
+      "count": 565,
+      "actor": "sayyoung",
+      "route": null,
+      "photoBread": false,
+      "cropFraming": false,
+      "grounding": false,
+      "frames": 23,
+      "rect": null,
+      "height": 800,
+      "page_errors": []
+    },
+    {
+      "test": "default-bespoke",
+      "id": "noah",
+      "asset": "cinema-r16/bespoke/noah.webp",
+      "count": 565,
+      "actor": null,
+      "route": "noah",
+      "photoBread": false,
+      "cropFraming": false,
+      "grounding": false,
+      "frames": 0,
+      "rect": null,
+      "height": 800,
+      "page_errors": []
+    }
+  ]
+}

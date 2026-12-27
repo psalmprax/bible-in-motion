@@ -1,0 +1,129 @@
+{
+  "unaligned_iou": 0.9306161195181506,
+  "aligned_iou": 0.9623820978666835,
+  "support_within_3px": 0.9963259726717203,
+  "support_within_12px": 1.0,
+  "landmark_counts": 110,
+  "max_landmark_residual_px": 0.022911361875372904,
+  "frames": [
+    {
+      "frame": 0,
+      "unsupported_alpha_pixels": 718,
+      "alpha_equal": true
+    },
+    {
+      "frame": 1,
+      "unsupported_alpha_pixels": 204,
+      "alpha_equal": true
+    },
+    {
+      "frame": 2,
+      "unsupported_alpha_pixels": 663,
+      "alpha_equal": true
+    },
+    {
+      "frame": 3,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 4,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 5,
+      "unsupported_alpha_pixels": 3,
+      "alpha_equal": true
+    },
+    {
+      "frame": 6,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 7,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 8,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 9,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 10,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 11,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 12,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 13,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 14,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 15,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 16,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 17,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 18,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 19,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 20,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 21,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    },
+    {
+      "frame": 22,
+      "unsupported_alpha_pixels": 0,
+      "alpha_equal": true
+    }
+  ],
+  "atlas_alpha_equal": true,
+  "dye_pages_identical": true,
+  "mouth_alpha_equal": true,
+  "all_frame_alpha_equal": true
+}

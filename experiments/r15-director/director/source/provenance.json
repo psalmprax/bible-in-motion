@@ -1,0 +1,87 @@
+[
+  {
+    "id": "deep",
+    "original": "origins.png",
+    "crop": [
+      3,
+      3,
+      538,
+      962
+    ],
+    "original_sha256": "b960db5ec00cc08203b2de8af5f22230d18c3efd62d3a599f668a53699c25e1d",
+    "asset_sha256": "01b05224eeb431f3c6553a68b1f0684511f719a88b6623d839ecac9b7df35c05"
+  },
+  {
+    "id": "light",
+    "original": "origins.png",
+    "crop": [
+      545,
+      3,
+      1081,
+      962
+    ],
+    "original_sha256": "b960db5ec00cc08203b2de8af5f22230d18c3efd62d3a599f668a53699c25e1d",
+    "asset_sha256": "61a1be850376f3d7419742f2809bb2d095c6c356381608b5b16015e783f6e951"
+  },
+  {
+    "id": "sky",
+    "original": "origins.png",
+    "crop": [
+      1088,
+      3,
+      1626,
+      962
+    ],
+    "original_sha256": "b960db5ec00cc08203b2de8af5f22230d18c3efd62d3a599f668a53699c25e1d",
+    "asset_sha256": "3f452d917fb7d0c526cc930724f50686fbc654a21944790ea2a48cf1cbc6e7b3"
+  },
+  {
+    "id": "green",
+    "original": "life.png",
+    "crop": [
+      3,
+      3,
+      553,
+      938
+    ],
+    "original_sha256": "31f0909d7c3f6652e7a4f8c05127e96e6533d76b7dfcaaebe10db6933395f82d",
+    "asset_sha256": "9b8380e3f39a3762044d73fd73dccbc96ece2240df7117ad714a9076f37c21c9"
+  },
+  {
+    "id": "firmament",
+    "original": "life.png",
+    "crop": [
+      560,
+      3,
+      1110,
+      938
+    ],
+    "original_sha256": "31f0909d7c3f6652e7a4f8c05127e96e6533d76b7dfcaaebe10db6933395f82d",
+    "asset_sha256": "d346a1056b23e1ae0a8209edc82d414d8169eeadf4af4a0100a2511eb94698cf"
+  },
+  {
+    "id": "waters-life",
+    "original": "life.png",
+    "crop": [
+      1117,
+      3,
+      1669,
+      938
+    ],
+    "original_sha256": "31f0909d7c3f6652e7a4f8c05127e96e6533d76b7dfcaaebe10db6933395f82d",
+    "asset_sha256": "f40b520c7289f12c69459955dcbea1c44fdf2b1ea1f3a048d043a3dec360eefc"
+  },
+  {
+    "id": "earth-life",
+    "original": "human.png",
+    "crop": null,
+    "original_sha256": "dbc1e9008b049fbf94e07029ada0b7c6d69a9cfd62ac241a2c2ef20346738afd",
+    "asset_sha256": "dbc1e9008b049fbf94e07029ada0b7c6d69a9cfd62ac241a2c2ef20346738afd"
+  },
+  {
+    "id": "land",
+    "original": "R14 original coast matte",
+    "crop": null,
+    "asset_sha256": "6a84b24e1fb10f098db267e0c908ccdb05451190f9e6922301fdda79d2ab130e"
+  }
+]

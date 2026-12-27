@@ -1,0 +1,74 @@
+{
+  "actual_classic_toggle_roundtrip": true,
+  "default_renderer_routes": [
+    {
+      "id": "gen-1-26",
+      "kind": "composite",
+      "plateId": "garden_eve",
+      "assetPath": "cinema-r16/plates/garden_eve.webp",
+      "actor": "adam",
+      "profileId": "dialogue",
+      "lastFrame": true,
+      "legacyShot": true,
+      "sceneCount": 565
+    },
+    {
+      "id": "gen-4-10",
+      "kind": "composite",
+      "plateId": "pasture_dawn",
+      "assetPath": "cinema-r16/plates/pasture_dawn.webp",
+      "actor": "abeldown",
+      "profileId": "dialogue",
+      "lastFrame": true,
+      "legacyShot": true,
+      "sceneCount": 565
+    },
+    {
+      "id": "noah",
+      "kind": "bespoke",
+      "plateId": null,
+      "assetPath": "cinema-r16/bespoke/noah.webp",
+      "actor": null,
+      "profileId": "storm",
+      "lastFrame": true,
+      "legacyShot": false,
+      "sceneCount": 565
+    },
+    {
+      "id": "redsea",
+      "kind": "bespoke",
+      "plateId": null,
+      "assetPath": "cinema-r16/bespoke/redsea.webp",
+      "actor": null,
+      "profileId": "water-corridor",
+      "lastFrame": true,
+      "legacyShot": false,
+      "sceneCount": 565
+    }
+  ],
+  "actual_actor_flow_sidecar_loaded": "/cinema-r16/motion/h_abeldown-mid.webp",
+  "explicit_classic_fallback": true,
+  "real_prior_r15_film_play_pause_and_seek": [
+    {
+      "reference": "Genesis 1:1",
+      "seek": 0.875
+    },
+    {
+      "reference": "Genesis 1:9",
+      "seek": 16.5
+    },
+    {
+      "reference": "Genesis 1:31",
+      "seek": 37.896
+    }
+  ],
+  "native_cinema_entry_count": 565,
+  "native_cinema_entry_default_route": "gen-1-26",
+  "existing_native_backup_bridge": true,
+  "existing_native_tts_story_transport_reader": true,
+  "page_errors": [],
+  "external_attempts": [],
+  "http_errors": [],
+  "local_response_count": 185,
+  "physical_android": "not tested"
+}

@@ -1,0 +1,973 @@
+{
+  "frames": [
+    {
+      "mode": "photo",
+      "frame": 0,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 1,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 2,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 3,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 4,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 5,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 6,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 7,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 8,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 9,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 10,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 11,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 12,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 13,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 14,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 15,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 16,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 17,
+      "grounding": null,
+      "actorRect": [
+        55,
+        156,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 18,
+      "grounding": null,
+      "actorRect": [
+        55,
+        155,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 19,
+      "grounding": null,
+      "actorRect": [
+        55,
+        155,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 20,
+      "grounding": null,
+      "actorRect": [
+        55,
+        155,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 21,
+      "grounding": null,
+      "actorRect": [
+        54,
+        155,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 22,
+      "grounding": null,
+      "actorRect": [
+        54,
+        155,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "photo",
+      "frame": 23,
+      "grounding": null,
+      "actorRect": [
+        54,
+        155,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 0,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.466448735089,
+            "y": 690.6522401982313,
+            "width": 29.014141236038462
+          },
+          {
+            "x": 208.65230790910147,
+            "y": 692,
+            "width": 27.66464629482737
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 1,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.4642700437811,
+            "y": 690.652209763241,
+            "width": 29.01479643076009
+          },
+          {
+            "x": 208.64796555150357,
+            "y": 692,
+            "width": 27.6652710153759
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 2,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.4613215421034,
+            "y": 690.6521685744688,
+            "width": 29.015683129453404
+          },
+          {
+            "x": 208.642088882048,
+            "y": 692,
+            "width": 27.666116472269522
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 3,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.4576129455906,
+            "y": 690.6521167676348,
+            "width": 29.016798410379632
+          },
+          {
+            "x": 208.63469726480204,
+            "y": 692,
+            "width": 27.667179879664303
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 4,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.45315396977685,
+            "y": 690.652054478459,
+            "width": 29.018139351800013
+          },
+          {
+            "x": 208.62581006383263,
+            "y": 692,
+            "width": 27.668458451716294
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        156,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 5,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.44795433019675,
+            "y": 690.6519818426616,
+            "width": 29.01970303197576
+          },
+          {
+            "x": 208.61544664320704,
+            "y": 692,
+            "width": 27.669949402581537
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 6,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.44202374238455,
+            "y": 690.6518989959627,
+            "width": 29.021486529168108
+          },
+          {
+            "x": 208.6036263669922,
+            "y": 692,
+            "width": 27.671649946416103
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 7,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.43537192187483,
+            "y": 690.6518060740824,
+            "width": 29.02348692163829
+          },
+          {
+            "x": 208.59036859925536,
+            "y": 692,
+            "width": 27.673557297376043
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 8,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.4280085842019,
+            "y": 690.6517032127407,
+            "width": 29.025701287647514
+          },
+          {
+            "x": 208.57569270406358,
+            "y": 692,
+            "width": 27.675668669617398
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 9,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.41994344490024,
+            "y": 690.651590547658,
+            "width": 29.028126705457023
+          },
+          {
+            "x": 208.55961804548397,
+            "y": 692,
+            "width": 27.67798127729623
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 10,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.4111862195042,
+            "y": 690.651468214554,
+            "width": 29.030760253328037
+          },
+          {
+            "x": 208.54216398758368,
+            "y": 692,
+            "width": 27.68049233456859
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 11,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.4017466235482,
+            "y": 690.6513363491489,
+            "width": 29.033599009521783
+          },
+          {
+            "x": 208.52334989442977,
+            "y": 692,
+            "width": 27.68319905559054
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 12,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.3916343725668,
+            "y": 690.6511950871629,
+            "width": 29.03664005229949
+          },
+          {
+            "x": 208.50319513008938,
+            "y": 692,
+            "width": 27.68609865451812
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 13,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.38085918209424,
+            "y": 690.6510445643162,
+            "width": 29.039880459922383
+          },
+          {
+            "x": 208.48171905862964,
+            "y": 692,
+            "width": 27.689188345507386
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 14,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.3694307676651,
+            "y": 690.6508849163288,
+            "width": 29.04331731065169
+          },
+          {
+            "x": 208.45894104411767,
+            "y": 692,
+            "width": 27.692465342714403
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 15,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.3573588448137,
+            "y": 690.6507162789205,
+            "width": 29.046947682748637
+          },
+          {
+            "x": 208.43488045062048,
+            "y": 692,
+            "width": 27.695926860295213
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 16,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.3446531290744,
+            "y": 690.6505387878119,
+            "width": 29.050768654474457
+          },
+          {
+            "x": 208.40955664220527,
+            "y": 692,
+            "width": 27.699570112405876
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        542
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 17,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.3313233359818,
+            "y": 690.6503525787227,
+            "width": 29.054777304090365
+          },
+          {
+            "x": 208.38298898293914,
+            "y": 692,
+            "width": 27.703392313202443
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 18,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.3173791810701,
+            "y": 690.6501577873734,
+            "width": 29.058970709857594
+          },
+          {
+            "x": 208.3551968368892,
+            "y": 692,
+            "width": 27.707390676840962
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 19,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.3028303798739,
+            "y": 690.6499545494836,
+            "width": 29.06334595003737
+          },
+          {
+            "x": 208.32619956812258,
+            "y": 692,
+            "width": 27.711562417477495
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 20,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.28768664792756,
+            "y": 690.6497430007736,
+            "width": 29.067900102890928
+          },
+          {
+            "x": 208.29601654070632,
+            "y": 692,
+            "width": 27.71590474926809
+          }
+        ]
+      },
+      "actorRect": [
+        55,
+        155,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 21,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.2719577007654,
+            "y": 690.6495232769636,
+            "width": 29.07263024667948
+          },
+          {
+            "x": 208.26466711870762,
+            "y": 692,
+            "width": 27.720414886368808
+          }
+        ]
+      },
+      "actorRect": [
+        54,
+        155,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 22,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.25565325392205,
+            "y": 690.6492955137737,
+            "width": 29.077533459664263
+          },
+          {
+            "x": 208.23217066619355,
+            "y": 692,
+            "width": 27.72509004293569
+          }
+        ]
+      },
+      "actorRect": [
+        54,
+        154,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "grounded",
+      "frame": 23,
+      "grounding": {
+        "mode": "exact-sole",
+        "groups": [
+          {
+            "x": 304.2387830229318,
+            "y": 690.649059846924,
+            "width": 29.082606820106502
+          },
+          {
+            "x": 208.19854654723125,
+            "y": 692,
+            "width": 27.729927433124807
+          }
+        ]
+      },
+      "actorRect": [
+        54,
+        154,
+        327,
+        543
+      ],
+      "ground": 692,
+      "foot": 692
+    },
+    {
+      "mode": "classic",
+      "frame": 0,
+      "grounding": null,
+      "actorRect": null,
+      "ground": null,
+      "foot": null
+    }
+  ],
+  "page_errors": []
+}

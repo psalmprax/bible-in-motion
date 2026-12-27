@@ -1,0 +1,42 @@
+[
+  {
+    "case": "present",
+    "asset": "r18",
+    "actor": "sayyoung",
+    "r16": true,
+    "count": 23,
+    "page_errors": []
+  },
+  {
+    "case": "missing",
+    "asset": "art",
+    "actor": "sayyoung",
+    "r16": true,
+    "count": 23,
+    "page_errors": []
+  },
+  {
+    "case": "query-classic",
+    "asset": "art",
+    "actor": "sayyoung",
+    "r16": false,
+    "count": 23,
+    "page_errors": []
+  },
+  {
+    "case": "hash-classic",
+    "asset": "art",
+    "actor": "sayyoung",
+    "r16": false,
+    "count": 23,
+    "page_errors": []
+  },
+  {
+    "case": "default",
+    "asset": "art",
+    "actor": "sayyoung",
+    "r16": true,
+    "count": 23,
+    "page_errors": []
+  }
+]

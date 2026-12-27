@@ -1,0 +1,58 @@
+[
+  {
+    "shot": "deep",
+    "scipy_s": 0.12022875000002387,
+    "opencv_s": 0.04286976499997763,
+    "MAE_codes": 1.2860082279075868e-06,
+    "max_code_difference": 1.0
+  },
+  {
+    "shot": "light",
+    "scipy_s": 0.11007499600009396,
+    "opencv_s": 0.06567872499999794,
+    "MAE_codes": 0.0,
+    "max_code_difference": 0.0
+  },
+  {
+    "shot": "sky",
+    "scipy_s": 0.17899042700003065,
+    "opencv_s": 0.037823014999958104,
+    "MAE_codes": 1.2860082279075868e-06,
+    "max_code_difference": 1.0
+  },
+  {
+    "shot": "land",
+    "scipy_s": 0.14830553199999486,
+    "opencv_s": 0.047385285000018484,
+    "MAE_codes": 1.2860082279075868e-06,
+    "max_code_difference": 1.0
+  },
+  {
+    "shot": "green",
+    "scipy_s": 0.151112706000049,
+    "opencv_s": 0.04971532000001844,
+    "MAE_codes": 0.0,
+    "max_code_difference": 0.0
+  },
+  {
+    "shot": "firmament",
+    "scipy_s": 0.20056358099998306,
+    "opencv_s": 0.051636061999943195,
+    "MAE_codes": 0.0,
+    "max_code_difference": 0.0
+  },
+  {
+    "shot": "waters-life",
+    "scipy_s": 0.15855698999996548,
+    "opencv_s": 0.04807823600003758,
+    "MAE_codes": 1.2860082279075868e-06,
+    "max_code_difference": 1.0
+  },
+  {
+    "shot": "earth-life",
+    "scipy_s": 0.1430976249999958,
+    "opencv_s": 0.019169557000054738,
+    "MAE_codes": 1.2860082279075868e-06,
+    "max_code_difference": 1.0
+  }
+]

@@ -1,0 +1,139 @@
+{
+  "rows": [
+    {
+      "mode": "r16",
+      "id": "isa-2-1",
+      "data": {
+        "scene": "isa-2-1",
+        "actor": "sayyoung",
+        "count": 23,
+        "way": "P",
+        "fps": 18.4,
+        "mouth": true,
+        "box": [
+          -0.2566,
+          0.4359,
+          0.1747,
+          0.9176
+        ]
+      },
+      "hash": "5bebe6067cce1c2c036c386f3b1bfb35d659b931895bac0652080386b8c8396a"
+    },
+    {
+      "mode": "r16",
+      "id": "isa-22-15",
+      "data": {
+        "scene": "isa-22-15",
+        "actor": "sayyoung",
+        "count": 23,
+        "way": "P",
+        "fps": 18.4,
+        "mouth": true,
+        "box": [
+          -0.2566,
+          0.4359,
+          0.1747,
+          0.9176
+        ]
+      },
+      "hash": "c6d02f9217abc45e8cd3d171dbfe13b5769f67bb629e9d39c54c6420a1680751"
+    },
+    {
+      "mode": "r16",
+      "id": "isa-33-13",
+      "data": {
+        "scene": "isa-33-13",
+        "actor": "sayyoung",
+        "count": 23,
+        "way": "P",
+        "fps": 18.4,
+        "mouth": true,
+        "box": [
+          -0.2566,
+          0.4359,
+          0.1747,
+          0.9176
+        ]
+      },
+      "hash": "2e06985ae8eedb38892038d762792541fb382e4986c5e93d6949955f61d54486"
+    },
+    {
+      "mode": "r17",
+      "id": "isa-2-1",
+      "data": {
+        "scene": "isa-2-1",
+        "actor": "sayyoung",
+        "count": 23,
+        "way": "P",
+        "fps": 18.4,
+        "mouth": true,
+        "box": [
+          -0.2566,
+          0.4359,
+          0.1747,
+          0.9176
+        ]
+      },
+      "hash": "495400553c16792fe1e4eedb42f322b7045343b80216aafe577e3411e3928982"
+    },
+    {
+      "mode": "r17",
+      "id": "isa-22-15",
+      "data": {
+        "scene": "isa-22-15",
+        "actor": "sayyoung",
+        "count": 23,
+        "way": "P",
+        "fps": 18.4,
+        "mouth": true,
+        "box": [
+          -0.2566,
+          0.4359,
+          0.1747,
+          0.9176
+        ]
+      },
+      "hash": "fb01ea85654a94785028aab47f3790b150aef73e78e1746fe9511b8102561a3e"
+    },
+    {
+      "mode": "r17",
+      "id": "isa-33-13",
+      "data": {
+        "scene": "isa-33-13",
+        "actor": "sayyoung",
+        "count": 23,
+        "way": "P",
+        "fps": 18.4,
+        "mouth": true,
+        "box": [
+          -0.2566,
+          0.4359,
+          0.1747,
+          0.9176
+        ]
+      },
+      "hash": "95da686806fae555a3fd3598c22c8d57282ce393e7a8d07ec378f191f187ddec"
+    },
+    {
+      "mode": "classic",
+      "id": "isa-2-1",
+      "data": {
+        "scene": null,
+        "actor": "sayyoung",
+        "count": 23,
+        "way": "P",
+        "fps": 18.4,
+        "mouth": true,
+        "box": [
+          -0.2566,
+          0.4359,
+          0.1747,
+          0.9176
+        ]
+      },
+      "hash": "dd7ec856b673bbce84c2b9a7a4b40c75abb3daea71483e33a262354e5e461791"
+    }
+  ],
+  "page_errors": [],
+  "animated_frames_per_arm": 24
+}

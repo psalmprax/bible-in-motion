@@ -1,0 +1,686 @@
+{
+  "id": "genesis-creation-r15",
+  "title": "In the Beginning · Genesis 1",
+  "reference": "Genesis 1:1–31",
+  "scope": "Original AI-generated cinematic matte artwork, scene-specific 2.5D masks, independently gliding original bird layers, intentional editorial transitions, not full 3D or physical creature simulation",
+  "width": 540,
+  "height": 960,
+  "fps": 24,
+  "shots": [
+    {
+      "id": "deep",
+      "asset": "deep.png",
+      "day": 1,
+      "label": "In the beginning",
+      "verse": 1,
+      "seconds": 4.5,
+      "transition": "cut",
+      "dolly": [
+        1.025,
+        1.055
+      ],
+      "pan": [
+        0,
+        -0.009
+      ],
+      "focus": [
+        0.5,
+        0.52
+      ],
+      "water": {
+        "horizon": 0.54,
+        "polygon": [
+          [
+            0,
+            0.56
+          ],
+          [
+            1,
+            0.56
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "strength": 2.7,
+        "speed": 0.62
+      },
+      "cloud": {
+        "height": 0.49,
+        "speed": 0.4
+      },
+      "light": [
+        0.75,
+        0.94
+      ],
+      "caption": "In the beginning God created the heaven and the earth.",
+      "subcues": [
+        {
+          "seconds": 1.75,
+          "verse": 2,
+          "label": "The deep",
+          "caption": "darkness was upon the face of the deep."
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "asset": "light.png",
+      "day": 1,
+      "label": "Let there be light",
+      "verse": 3,
+      "seconds": 5.0,
+      "transition": "luma-reveal",
+      "blend_seconds": 0.55,
+      "dolly": [
+        1.025,
+        1.06
+      ],
+      "pan": [
+        0,
+        -0.008
+      ],
+      "focus": [
+        0.5,
+        0.42
+      ],
+      "water": {
+        "horizon": 0.61,
+        "polygon": [
+          [
+            0,
+            0.63
+          ],
+          [
+            1,
+            0.63
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "strength": 2.3,
+        "speed": 0.68
+      },
+      "cloud": {
+        "height": 0.55,
+        "speed": 0.44
+      },
+      "light": [
+        0.66,
+        1.04
+      ],
+      "caption": "Let there be light: and there was light."
+    },
+    {
+      "id": "sky",
+      "asset": "sky.png",
+      "day": 2,
+      "label": "The sky and the waters",
+      "verse": 6,
+      "seconds": 4.5,
+      "transition": "dissolve",
+      "blend_seconds": 0.33,
+      "dolly": [
+        1.024,
+        1.052
+      ],
+      "pan": [
+        -0.007,
+        0.003
+      ],
+      "focus": [
+        0.53,
+        0.39
+      ],
+      "water": {
+        "horizon": 0.6,
+        "polygon": [
+          [
+            0,
+            0.62
+          ],
+          [
+            1,
+            0.62
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "strength": 1.65,
+        "speed": 0.43
+      },
+      "cloud": {
+        "height": 0.54,
+        "speed": 0.6
+      },
+      "caption": "let it divide the waters from the waters."
+    },
+    {
+      "id": "land",
+      "asset": "land.png",
+      "day": 3,
+      "label": "Let the dry land appear",
+      "verse": 9,
+      "seconds": 5.0,
+      "transition": "cut",
+      "dolly": [
+        1.025,
+        1.06
+      ],
+      "pan": [
+        0,
+        0.004
+      ],
+      "focus": [
+        0.53,
+        0.46
+      ],
+      "water": {
+        "horizon": 0.415,
+        "polygon": [
+          [
+            0.5,
+            0.423
+          ],
+          [
+            0.67,
+            0.415
+          ],
+          [
+            0.82,
+            0.415
+          ],
+          [
+            1,
+            0.413
+          ],
+          [
+            1,
+            0.766
+          ],
+          [
+            0.91,
+            0.738
+          ],
+          [
+            0.83,
+            0.715
+          ],
+          [
+            0.74,
+            0.698
+          ],
+          [
+            0.65,
+            0.665
+          ],
+          [
+            0.57,
+            0.633
+          ],
+          [
+            0.5,
+            0.605
+          ],
+          [
+            0.4,
+            0.574
+          ],
+          [
+            0.32,
+            0.55
+          ],
+          [
+            0.24,
+            0.527
+          ],
+          [
+            0.2,
+            0.51
+          ],
+          [
+            0.27,
+            0.494
+          ],
+          [
+            0.37,
+            0.468
+          ],
+          [
+            0.47,
+            0.443
+          ]
+        ],
+        "strength": 2.8,
+        "speed": 0.75
+      },
+      "cloud": {
+        "height": 0.285,
+        "speed": 0.4
+      },
+      "caption": "let the dry land appear: and it was so."
+    },
+    {
+      "id": "green",
+      "asset": "green.png",
+      "day": 3,
+      "label": "The earth brings forth life",
+      "verse": 11,
+      "seconds": 4.5,
+      "transition": "dissolve",
+      "blend_seconds": 0.36,
+      "dolly": [
+        1.024,
+        1.061
+      ],
+      "pan": [
+        0.008,
+        -0.004
+      ],
+      "focus": [
+        0.52,
+        0.58
+      ],
+      "foliage": {
+        "polygon": [
+          [
+            0,
+            0.35
+          ],
+          [
+            0.23,
+            0.35
+          ],
+          [
+            0.38,
+            0.67
+          ],
+          [
+            0.29,
+            0.87
+          ],
+          [
+            0,
+            0.91
+          ]
+        ],
+        "strength": 1.0,
+        "speed": 0.55
+      },
+      "caption": "Let the earth bring forth grass, the herb yielding seed",
+      "water": {
+        "horizon": 0.5,
+        "polygon": [
+          [
+            0.5,
+            0.56
+          ],
+          [
+            0.74,
+            0.56
+          ],
+          [
+            0.86,
+            0.69
+          ],
+          [
+            0.85,
+            0.78
+          ],
+          [
+            0.68,
+            0.88
+          ],
+          [
+            0.83,
+            1
+          ],
+          [
+            0.38,
+            1
+          ],
+          [
+            0.45,
+            0.84
+          ],
+          [
+            0.58,
+            0.74
+          ],
+          [
+            0.51,
+            0.67
+          ]
+        ],
+        "strength": 1.3,
+        "speed": 0.55
+      }
+    },
+    {
+      "id": "firmament",
+      "asset": "firmament.png",
+      "day": 4,
+      "label": "Lights in the firmament",
+      "verse": 16,
+      "seconds": 5.0,
+      "transition": "dissolve",
+      "blend_seconds": 0.4,
+      "dolly": [
+        1.025,
+        1.045
+      ],
+      "pan": [
+        -0.008,
+        -0.005
+      ],
+      "focus": [
+        0.48,
+        0.35
+      ],
+      "water": {
+        "horizon": 0.6,
+        "polygon": [
+          [
+            0,
+            0.615
+          ],
+          [
+            1,
+            0.61
+          ],
+          [
+            1,
+            0.92
+          ],
+          [
+            0.67,
+            0.88
+          ],
+          [
+            0.35,
+            0.8
+          ],
+          [
+            0,
+            0.77
+          ]
+        ],
+        "strength": 0.58,
+        "speed": 0.25
+      },
+      "caption": "he made the stars also."
+    },
+    {
+      "id": "waters-life",
+      "asset": "waters-life-clean.png",
+      "day": 5,
+      "label": "Life in the waters and sky",
+      "verse": 20,
+      "seconds": 5.0,
+      "transition": "dissolve",
+      "blend_seconds": 0.4,
+      "dolly": [
+        1.025,
+        1.055
+      ],
+      "pan": [
+        0.007,
+        -0.002
+      ],
+      "focus": [
+        0.53,
+        0.55
+      ],
+      "water": {
+        "horizon": 0.35,
+        "polygon": [
+          [
+            0.24,
+            0.39
+          ],
+          [
+            1,
+            0.36
+          ],
+          [
+            1,
+            0.57
+          ],
+          [
+            0.28,
+            0.56
+          ]
+        ],
+        "strength": 1.7,
+        "speed": 0.42
+      },
+      "caption": "Let the waters bring forth abundantly the moving creature that hath life",
+      "protect": [
+        [
+          [
+            0.3,
+            0.54
+          ],
+          [
+            1,
+            0.54
+          ],
+          [
+            1,
+            0.79
+          ],
+          [
+            0.3,
+            0.79
+          ]
+        ],
+        [
+          [
+            0.25,
+            0.04
+          ],
+          [
+            0.95,
+            0.04
+          ],
+          [
+            0.95,
+            0.22
+          ],
+          [
+            0.25,
+            0.22
+          ]
+        ]
+      ],
+      "sprites": [
+        {
+          "asset": "bird-01.png",
+          "pixel_origin": [
+            363,
+            59
+          ],
+          "velocity": [
+            0.064,
+            -0.012
+          ],
+          "area_pixels": 1355,
+          "bird_index": 1
+        },
+        {
+          "asset": "bird-02.png",
+          "pixel_origin": [
+            300,
+            109
+          ],
+          "velocity": [
+            0.053,
+            -0.009
+          ],
+          "area_pixels": 462,
+          "bird_index": 2
+        },
+        {
+          "asset": "bird-03.png",
+          "pixel_origin": [
+            177,
+            129
+          ],
+          "velocity": [
+            0.042,
+            -0.006
+          ],
+          "area_pixels": 248,
+          "bird_index": 3
+        },
+        {
+          "asset": "bird-04.png",
+          "pixel_origin": [
+            247,
+            144
+          ],
+          "velocity": [
+            0.047,
+            -0.011
+          ],
+          "area_pixels": 201,
+          "bird_index": 4
+        },
+        {
+          "asset": "bird-05.png",
+          "pixel_origin": [
+            142,
+            163
+          ],
+          "velocity": [
+            0.038,
+            -0.007
+          ],
+          "area_pixels": 139,
+          "bird_index": 5
+        },
+        {
+          "asset": "bird-06.png",
+          "pixel_origin": [
+            189,
+            175
+          ],
+          "velocity": [
+            0.034,
+            -0.004
+          ],
+          "area_pixels": 53,
+          "bird_index": 6
+        }
+      ]
+    },
+    {
+      "id": "earth-life",
+      "asset": "earth-life.png",
+      "day": 6,
+      "label": "Humanity and the living earth",
+      "verse": 27,
+      "seconds": 5.5,
+      "transition": "cut",
+      "dolly": [
+        1.03,
+        1.064
+      ],
+      "pan": [
+        0,
+        0.003
+      ],
+      "focus": [
+        0.5,
+        0.52
+      ],
+      "foliage": {
+        "polygon": [
+          [
+            0,
+            0.76
+          ],
+          [
+            0.21,
+            0.76
+          ],
+          [
+            0.26,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "strength": 0.8,
+        "speed": 0.45
+      },
+      "ending": true,
+      "caption": "So God created man in his own image",
+      "protect": [
+        [
+          [
+            0.19,
+            0.41
+          ],
+          [
+            0.36,
+            0.41
+          ],
+          [
+            0.36,
+            0.56
+          ],
+          [
+            0.19,
+            0.56
+          ]
+        ],
+        [
+          [
+            0.47,
+            0.47
+          ],
+          [
+            0.95,
+            0.47
+          ],
+          [
+            0.95,
+            0.59
+          ],
+          [
+            0.47,
+            0.59
+          ]
+        ]
+      ],
+      "subcues": [
+        {
+          "seconds": 3.3,
+          "verse": 31,
+          "label": "It was very good",
+          "caption": "and, behold, it was very good."
+        }
+      ]
+    }
+  ]
+}

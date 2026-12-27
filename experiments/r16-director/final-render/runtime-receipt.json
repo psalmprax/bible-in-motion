@@ -1,0 +1,848 @@
+{
+  "captures": 30,
+  "rows": [
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "gen-1-26",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "gen-1-26",
+        "kind": "composite",
+        "assetPath": "cinema-r16/plates/garden_eve.webp",
+        "actor": "adam",
+        "profileId": "dialogue",
+        "lastFrame": {
+          "actorRect": [
+            61,
+            155,
+            260,
+            543
+          ],
+          "foot": 692,
+          "ground": 692,
+          "profile": "dialogue",
+          "semanticEffects": []
+        }
+      },
+      "flow": true,
+      "flowExtension": false,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "gen-9-8",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "gen-9-8",
+        "kind": "composite",
+        "assetPath": "cinema-r16/plates/mount_eve.webp",
+        "actor": "noahrainbow",
+        "profileId": "sacred",
+        "lastFrame": {
+          "actorRect": [
+            78,
+            156,
+            250,
+            528
+          ],
+          "foot": 684,
+          "ground": 684,
+          "profile": "sacred",
+          "semanticEffects": [
+            "covenant-rainbow"
+          ]
+        }
+      },
+      "flow": false,
+      "flowExtension": false,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "gen-22-9",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "gen-22-9",
+        "kind": "composite",
+        "assetPath": "cinema-r16/plates/mount_eve.webp",
+        "actor": "abraise",
+        "profileId": "sacred",
+        "lastFrame": {
+          "actorRect": [
+            17,
+            288,
+            364,
+            396
+          ],
+          "foot": 684,
+          "ground": 684,
+          "profile": "sacred",
+          "semanticEffects": []
+        }
+      },
+      "flow": true,
+      "flowExtension": true,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "gen-4-4",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "gen-4-4",
+        "kind": "composite",
+        "assetPath": "cinema-r16/plates/pasture_dawn.webp",
+        "actor": "abelgift",
+        "profileId": "narrative",
+        "lastFrame": {
+          "actorRect": [
+            44,
+            386,
+            380,
+            303
+          ],
+          "foot": 684,
+          "ground": 684,
+          "profile": "narrative",
+          "semanticEffects": []
+        }
+      },
+      "flow": true,
+      "flowExtension": false,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "gen-8-20",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "gen-8-20",
+        "kind": "composite",
+        "assetPath": "cinema-r16/plates/field_day.webp",
+        "actor": "noahpray",
+        "profileId": "sacred",
+        "lastFrame": {
+          "actorRect": [
+            31,
+            393,
+            364,
+            291
+          ],
+          "foot": 684,
+          "ground": 684,
+          "profile": "sacred",
+          "semanticEffects": []
+        }
+      },
+      "flow": true,
+      "flowExtension": false,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "noah",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "noah",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/noah.webp",
+        "actor": null,
+        "profileId": "storm",
+        "lastFrame": {
+          "profile": "storm",
+          "zoom": 1.069128248426649,
+          "asset": [
+            432,
+            768
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "redsea",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "redsea",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/redsea.webp",
+        "actor": null,
+        "profileId": "water-corridor",
+        "lastFrame": {
+          "profile": "water-corridor",
+          "zoom": 1.0694437851140528,
+          "asset": [
+            432,
+            768
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "bush",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "bush",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/bush.webp",
+        "actor": null,
+        "profileId": "fire-revelation",
+        "lastFrame": {
+          "profile": "fire-revelation",
+          "zoom": 1.0688169858756258,
+          "asset": [
+            432,
+            768
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "birth",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "birth",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/birth.webp",
+        "actor": null,
+        "profileId": "intimate-birth",
+        "lastFrame": {
+          "profile": "intimate-birth",
+          "zoom": 1.068528363493835,
+          "asset": [
+            432,
+            768
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "walk",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "walk",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/walk.webp",
+        "actor": null,
+        "profileId": "water-walk",
+        "lastFrame": {
+          "profile": "water-walk",
+          "zoom": 1.0689704800829474,
+          "asset": [
+            432,
+            768
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "cross",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "cross",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/cross.webp",
+        "actor": null,
+        "profileId": "respectful-witness",
+        "lastFrame": {
+          "profile": "respectful-witness",
+          "zoom": 0.512745949074074,
+          "asset": [
+            900,
+            1600
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "r16",
+      "id": "tomb",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": {
+        "id": "tomb",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/tomb.webp",
+        "actor": null,
+        "profileId": "light-revelation",
+        "lastFrame": {
+          "profile": "light-revelation",
+          "zoom": 0.5128823683491254,
+          "asset": [
+            900,
+            1600
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        1000,
+        620
+      ],
+      "mode": "r16",
+      "id": "gen-1-26",
+      "imageSize": [
+        682,
+        620
+      ],
+      "route": {
+        "id": "gen-1-26",
+        "kind": "composite",
+        "assetPath": "cinema-r16/plates/garden_eve.webp",
+        "actor": "adam",
+        "profileId": "dialogue",
+        "lastFrame": {
+          "actorRect": [
+            202,
+            120,
+            202,
+            420
+          ],
+          "foot": 536,
+          "ground": 536,
+          "profile": "dialogue",
+          "semanticEffects": []
+        }
+      },
+      "flow": true,
+      "flowExtension": false,
+      "gl": true,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        1000,
+        620
+      ],
+      "mode": "r16",
+      "id": "gen-9-8",
+      "imageSize": [
+        682,
+        620
+      ],
+      "route": {
+        "id": "gen-9-8",
+        "kind": "composite",
+        "assetPath": "cinema-r16/plates/mount_eve.webp",
+        "actor": "noahrainbow",
+        "profileId": "sacred",
+        "lastFrame": {
+          "actorRect": [
+            226,
+            121,
+            194,
+            409
+          ],
+          "foot": 530,
+          "ground": 530,
+          "profile": "sacred",
+          "semanticEffects": [
+            "covenant-rainbow"
+          ]
+        }
+      },
+      "flow": false,
+      "flowExtension": false,
+      "gl": true,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        1000,
+        620
+      ],
+      "mode": "r16",
+      "id": "gen-22-9",
+      "imageSize": [
+        682,
+        620
+      ],
+      "route": {
+        "id": "gen-22-9",
+        "kind": "composite",
+        "assetPath": "cinema-r16/plates/mount_eve.webp",
+        "actor": "abraise",
+        "profileId": "sacred",
+        "lastFrame": {
+          "actorRect": [
+            128,
+            121,
+            376,
+            409
+          ],
+          "foot": 530,
+          "ground": 530,
+          "profile": "sacred",
+          "semanticEffects": []
+        }
+      },
+      "flow": true,
+      "flowExtension": true,
+      "gl": true,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        1000,
+        620
+      ],
+      "mode": "r16",
+      "id": "noah",
+      "imageSize": [
+        465,
+        620
+      ],
+      "route": {
+        "id": "noah",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/noah.webp",
+        "actor": null,
+        "profileId": "storm",
+        "lastFrame": {
+          "profile": "storm",
+          "zoom": 1.1047658567075374,
+          "asset": [
+            432,
+            768
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": true,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        1000,
+        620
+      ],
+      "mode": "r16",
+      "id": "redsea",
+      "imageSize": [
+        465,
+        620
+      ],
+      "route": {
+        "id": "redsea",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/redsea.webp",
+        "actor": null,
+        "profileId": "water-corridor",
+        "lastFrame": {
+          "profile": "water-corridor",
+          "zoom": 1.105091911284521,
+          "asset": [
+            432,
+            768
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": true,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        1000,
+        620
+      ],
+      "mode": "r16",
+      "id": "birth",
+      "imageSize": [
+        465,
+        620
+      ],
+      "route": {
+        "id": "birth",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/birth.webp",
+        "actor": null,
+        "profileId": "intimate-birth",
+        "lastFrame": {
+          "profile": "intimate-birth",
+          "zoom": 1.104145975610296,
+          "asset": [
+            432,
+            768
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": true,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        1000,
+        620
+      ],
+      "mode": "r16",
+      "id": "walk",
+      "imageSize": [
+        465,
+        620
+      ],
+      "route": {
+        "id": "walk",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/walk.webp",
+        "actor": null,
+        "profileId": "water-walk",
+        "lastFrame": {
+          "profile": "water-walk",
+          "zoom": 1.1046028294190455,
+          "asset": [
+            432,
+            768
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": true,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        1000,
+        620
+      ],
+      "mode": "r16",
+      "id": "cross",
+      "imageSize": [
+        465,
+        620
+      ],
+      "route": {
+        "id": "cross",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/cross.webp",
+        "actor": null,
+        "profileId": "respectful-witness",
+        "lastFrame": {
+          "profile": "respectful-witness",
+          "zoom": 0.5298374807098766,
+          "asset": [
+            900,
+            1600
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": true,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        1000,
+        620
+      ],
+      "mode": "r16",
+      "id": "tomb",
+      "imageSize": [
+        465,
+        620
+      ],
+      "route": {
+        "id": "tomb",
+        "kind": "bespoke",
+        "assetPath": "cinema-r16/bespoke/tomb.webp",
+        "actor": null,
+        "profileId": "light-revelation",
+        "lastFrame": {
+          "profile": "light-revelation",
+          "zoom": 0.5299784472940963,
+          "asset": [
+            900,
+            1600
+          ]
+        }
+      },
+      "flow": null,
+      "flowExtension": null,
+      "gl": true,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "classic",
+      "id": "gen-1-26",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": null,
+      "flow": true,
+      "flowExtension": false,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "classic",
+      "id": "gen-9-8",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": null,
+      "flow": false,
+      "flowExtension": false,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "classic",
+      "id": "gen-22-9",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": null,
+      "flow": false,
+      "flowExtension": false,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "classic",
+      "id": "noah",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": null,
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "classic",
+      "id": "redsea",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": null,
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "classic",
+      "id": "birth",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": null,
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "classic",
+      "id": "walk",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": null,
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "classic",
+      "id": "cross",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": null,
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "classic",
+      "id": "tomb",
+      "imageSize": [
+        430,
+        800
+      ],
+      "route": null,
+      "flow": null,
+      "flowExtension": null,
+      "gl": false,
+      "sceneCount": 565
+    }
+  ],
+  "visible_classic_toggle_roundtrip": "passed same ID",
+  "page_errors": [],
+  "physical_android": "not tested"
+}

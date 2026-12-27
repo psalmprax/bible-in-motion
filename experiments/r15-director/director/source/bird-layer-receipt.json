@@ -1,0 +1,92 @@
+{
+  "source_sha256": "f40b520c7289f12c69459955dcbea1c44fdf2b1ea1f3a048d043a3dec360eefc",
+  "mask_sha256": "20d30ae6339cc2a7a0eb0c31de55b0fd038dc328e7171b3bbe614961084510e7",
+  "clean_sha256": "036ad6c8f3cdb4018aad1b9ebd736f449b48c790ed990118f39c6a6c8cf737bf",
+  "source_dimensions": [
+    552,
+    935
+  ],
+  "extracted": [
+    {
+      "asset": "bird-01.png",
+      "pixel_origin": [
+        363,
+        59
+      ],
+      "velocity": [
+        0.064,
+        -0.012
+      ],
+      "area_pixels": 1355,
+      "bird_index": 1
+    },
+    {
+      "asset": "bird-02.png",
+      "pixel_origin": [
+        300,
+        109
+      ],
+      "velocity": [
+        0.053,
+        -0.009
+      ],
+      "area_pixels": 462,
+      "bird_index": 2
+    },
+    {
+      "asset": "bird-03.png",
+      "pixel_origin": [
+        177,
+        129
+      ],
+      "velocity": [
+        0.042,
+        -0.006
+      ],
+      "area_pixels": 248,
+      "bird_index": 3
+    },
+    {
+      "asset": "bird-04.png",
+      "pixel_origin": [
+        247,
+        144
+      ],
+      "velocity": [
+        0.047,
+        -0.011
+      ],
+      "area_pixels": 201,
+      "bird_index": 4
+    },
+    {
+      "asset": "bird-05.png",
+      "pixel_origin": [
+        142,
+        163
+      ],
+      "velocity": [
+        0.038,
+        -0.007
+      ],
+      "area_pixels": 139,
+      "bird_index": 5
+    },
+    {
+      "asset": "bird-06.png",
+      "pixel_origin": [
+        189,
+        175
+      ],
+      "velocity": [
+        0.034,
+        -0.004
+      ],
+      "area_pixels": 53,
+      "bird_index": 6
+    }
+  ],
+  "masked_mean_error_codes": 2.11786150932312,
+  "global_mean_error_codes": 0.023490939289331436,
+  "scope": "Independent rigid gliding layers from original generated bird image; no articulated wing simulation"
+}

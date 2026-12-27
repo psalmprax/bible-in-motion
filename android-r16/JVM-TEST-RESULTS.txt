@@ -1,0 +1,4 @@
+PASS 37119 checks: 66 books / 1189 chapters / 31102 exact stored verses; all chapter transitions and resume bounds
+PASS 63 native film cue/catalogue cases (JVM, no Android device)
+PASS: 21 pure path and MIME checks (not Android service tests)
+PASS 29 native media Range/offset/limited-stream checks (pure JVM)

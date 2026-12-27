@@ -1,0 +1,406 @@
+{
+  "coverage": 25,
+  "rows": [
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        47,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "c4773c9a94c27c78414e5ea743f208913e8a98b31a509b9aa1a49e8e81cc8bfd"
+    },
+    {
+      "id": "isa-22-15",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        28,
+        398,
+        363,
+        406
+      ],
+      "height": 800,
+      "image_sha256": "f9cde1734fd0970b377b8f28542ec6d799d31ac9d6aafcfb7b9a49b6467e6184"
+    },
+    {
+      "id": "isa-29-22",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        6,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "a499b6319667ec3bdd69d26cbf27de3e5ebb3124cab95e64e25d725ab99c836a"
+    },
+    {
+      "id": "isa-33-13",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        21,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "fd3850d14ead2c1205457ec0d5ee92eb7516bb3a21a6bfa8b63e5f0a01fe29c6"
+    },
+    {
+      "id": "isa-43-14",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        6,
+        398,
+        363,
+        406
+      ],
+      "height": 800,
+      "image_sha256": "7597fd7194c5db6566b65bb98ad0d86764a33c06408e53fef5703b1662bad11a"
+    },
+    {
+      "id": "isa-45-1",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        28,
+        398,
+        363,
+        406
+      ],
+      "height": 800,
+      "image_sha256": "38da2634a86377bf0b2020994b7637bddcf61ea1d2cdac15e83483cfc376482c"
+    },
+    {
+      "id": "isa-48-1",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        30,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "6290cd0091792dd391ecc10a8008e2e2d1d92179a728b926a6240e1dae6bfb52"
+    },
+    {
+      "id": "isa-51-1",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        32,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "f0d127f729e211c04550a09519c082f475d80caa540a978fe8bebbb7ccaadc79"
+    },
+    {
+      "id": "isa-55-6",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        47,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "65002f6ffd50a02177dcf64c2f5b7b8a46a85590471de744f136608e5d0d0198"
+    },
+    {
+      "id": "isa-65-8",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        47,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "0e0672b8cd171d5531fbc83e6765f57a6b20c790793ee687953f7631f6c34912"
+    },
+    {
+      "id": "jer-6-6",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        32,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "74041de22a7adb127b76070a2378dbdf96c93c5738f763d3c4c162ad50d97125"
+    },
+    {
+      "id": "jer-9-7",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        21,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "e9468533111729f05e97b57b4806b308d2645663b27c6c46b8234c2537e9f064"
+    },
+    {
+      "id": "jer-11-1",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        6,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "3d49193e405e2f0de638e2440ad88c76b8370156d1e11e424670963852446211"
+    },
+    {
+      "id": "jer-13-9",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        19,
+        398,
+        363,
+        406
+      ],
+      "height": 800,
+      "image_sha256": "203be8fd48541bb9ab5adf107ca15588a4f392f4040b43023002392efe0183a7"
+    },
+    {
+      "id": "jer-15-19",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        47,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "b25dce409914487043fcf8c0c99e5d6e59848342db99fa587b934f3af6056763"
+    },
+    {
+      "id": "jer-20-4",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        39,
+        398,
+        363,
+        406
+      ],
+      "height": 800,
+      "image_sha256": "810009d7f28f50757a24892dd9a61438748883e61a2f45476a19c2bdc131d9f8"
+    },
+    {
+      "id": "jer-26-2",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        6,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "154a9d247ce3f003fea6ca3300d0de5aeb69fbef3d7180b132b02d64a2018946"
+    },
+    {
+      "id": "jer-28-14",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        28,
+        398,
+        363,
+        406
+      ],
+      "height": 800,
+      "image_sha256": "385d74fe2c56385bc956de48fe50e242e55b49a69a3e55bd37749c3fb7a475b5"
+    },
+    {
+      "id": "jer-36-30",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        6,
+        350,
+        406,
+        453
+      ],
+      "height": 800,
+      "image_sha256": "ab2d15d836f1eab3ef54c4824253e3bd781aea0e2b4dbe0c743d099c7487f4dc"
+    },
+    {
+      "id": "jer-38-2",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        14,
+        348,
+        407,
+        455
+      ],
+      "height": 800,
+      "image_sha256": "36cfd5cbeeabfaf726d083556b1544dad5eedf24afb629c421fe3132c08822ef"
+    },
+    {
+      "id": "jer-45-1",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        42,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "b5462d7c97d3127ba5ee778815a2897431ef5a491b710fcb7e65828a336607f1"
+    },
+    {
+      "id": "jer-48-40",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        30,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "06ec38d027e2fd02dd4dab8978e65a4bf1d13d6bc517cb9e08ad38ccd5de80b5"
+    },
+    {
+      "id": "jer-51-1",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        6,
+        383,
+        376,
+        420
+      ],
+      "height": 800,
+      "image_sha256": "2dd652f50c2667099299106dbea9ad374be6d42de76ba7a0ad61da7d4cbf48ff"
+    },
+    {
+      "id": "mic-1-1",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        60,
+        398,
+        363,
+        406
+      ],
+      "height": 800,
+      "image_sha256": "1f8752fa085260c11a2d700112f8e9d538049d9d73d6d92e986ec7ba07ba5fa5"
+    },
+    {
+      "id": "zec-11-4",
+      "actor": "sayyoung",
+      "atlas": 23,
+      "way": "P",
+      "mouth": true,
+      "framing": "waist-exits-frame",
+      "rect": [
+        48,
+        398,
+        363,
+        406
+      ],
+      "height": 800,
+      "image_sha256": "a2cfd34704da4266b093576ffe98011ecc69fe5057fffac873108995683e6ce4"
+    }
+  ],
+  "page_errors": []
+}

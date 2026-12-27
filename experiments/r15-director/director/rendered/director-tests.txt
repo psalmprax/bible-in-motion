@@ -1,0 +1,1 @@
+PASS 60 shot/cue/coordinate/protection/rigid-layer checks

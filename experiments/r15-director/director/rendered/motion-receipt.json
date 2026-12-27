@@ -1,0 +1,236 @@
+{
+  "film": "genesis-creation-r15",
+  "frames": 936,
+  "distinct_raw_frames": 936,
+  "fps": 24,
+  "seconds": 39.0,
+  "resolution": [
+    540,
+    960
+  ],
+  "audio_streams": 0,
+  "full_decode_passed": true,
+  "video_sha256": "0044ba6acdcdd8a0b9d6ccd8062a08e9dcd474086fb3089a7d631f664270f918",
+  "poster_sha256": "1503b1dc489e6344984e0ff860c5933a6ed8fb0c6e2a302bb4f5d0aeb7d00a00",
+  "cues_sha256": "d3398f4296dd01dec1d7c2c53b21488cdf13cc5bca01be769bc56ecb3b4e9424",
+  "shots": [
+    {
+      "id": "deep",
+      "source_sha256": "01b05224eeb431f3c6553a68b1f0684511f719a88b6623d839ecac9b7df35c05",
+      "frames": 108,
+      "transition_frames": 0,
+      "independent_sprite_layers": 0,
+      "frame_mean_absolute_delta_from_first": [
+        0.0,
+        5.3998,
+        8.9489,
+        9.5943
+      ],
+      "sample_raw_hashes": [
+        {
+          "frame": 0,
+          "sha256_raw": "3f20b180fd7927f3cbd7131741d8470dcd9568470adc73160283ef3ef9da0cb1"
+        },
+        {
+          "frame": 54,
+          "sha256_raw": "6d8b9c7f72c80b58ba1ccef767e54cd1672f0e83f2f22b9ebe6dda6bb6c0bf24"
+        },
+        {
+          "frame": 107,
+          "sha256_raw": "53351a37b13afa64bd9eea4138bccdd84933f30448a9601655f0520f5bf051a3"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "source_sha256": "61a1be850376f3d7419742f2809bb2d095c6c356381608b5b16015e783f6e951",
+      "frames": 120,
+      "transition_frames": 13,
+      "independent_sprite_layers": 0,
+      "frame_mean_absolute_delta_from_first": [
+        0.0,
+        65.5802,
+        84.9267,
+        85.7874
+      ],
+      "sample_raw_hashes": [
+        {
+          "frame": 108,
+          "sha256_raw": "4a3a69b44d6548a33d4820e6c695edc723dc0ed4c23618c8187d1af8b078838d"
+        },
+        {
+          "frame": 168,
+          "sha256_raw": "eb73b69080c6d60c9d49eb39445fa4f07145b23c32c47b8df2e0652dc0657040"
+        },
+        {
+          "frame": 227,
+          "sha256_raw": "914076f032cae441c687c229cc1bd068dad63fcda0803fc2a44961ea8ee12819"
+        }
+      ]
+    },
+    {
+      "id": "sky",
+      "source_sha256": "3f452d917fb7d0c526cc930724f50686fbc654a21944790ea2a48cf1cbc6e7b3",
+      "frames": 108,
+      "transition_frames": 8,
+      "independent_sprite_layers": 0,
+      "frame_mean_absolute_delta_from_first": [
+        0.0,
+        52.4415,
+        52.367,
+        52.4009
+      ],
+      "sample_raw_hashes": [
+        {
+          "frame": 228,
+          "sha256_raw": "9d6a3ac8205b328a971b11232c0a73c2dd9b3e8c4ed378c3e38e528a286781cd"
+        },
+        {
+          "frame": 282,
+          "sha256_raw": "b383b6d05f8defb5201401956fc31dd146e31dc12454a0a30fd9f54f31314b49"
+        },
+        {
+          "frame": 335,
+          "sha256_raw": "b7b9438849168ac0c27c4d6b9c18e22a3119090ec01625e649b54825115d2ccd"
+        }
+      ]
+    },
+    {
+      "id": "land",
+      "source_sha256": "6a84b24e1fb10f098db267e0c908ccdb05451190f9e6922301fdda79d2ab130e",
+      "frames": 120,
+      "transition_frames": 0,
+      "independent_sprite_layers": 0,
+      "frame_mean_absolute_delta_from_first": [
+        0.0,
+        10.5259,
+        17.4371,
+        21.1064
+      ],
+      "sample_raw_hashes": [
+        {
+          "frame": 336,
+          "sha256_raw": "7b7e54d2ac10f28a45808b81fb86f98a57156cb6baa7a2342f4a8dbde35b029e"
+        },
+        {
+          "frame": 396,
+          "sha256_raw": "544034c418622e1c736eb4644b687b45ea8ff8e1f9ada6682e3bd6213ce233b1"
+        },
+        {
+          "frame": 455,
+          "sha256_raw": "865a265512d75eece063600e6174673deb25cc545354b3dd1ea8b25d3de9b9b7"
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "source_sha256": "9b8380e3f39a3762044d73fd73dccbc96ece2240df7117ad714a9076f37c21c9",
+      "frames": 108,
+      "transition_frames": 9,
+      "independent_sprite_layers": 0,
+      "frame_mean_absolute_delta_from_first": [
+        0.0,
+        61.3991,
+        61.1317,
+        61.0051
+      ],
+      "sample_raw_hashes": [
+        {
+          "frame": 456,
+          "sha256_raw": "2e8a278e7d8c0eeddd999209a700e3cd6a131dd52a985e6add1f611d7f8e7c65"
+        },
+        {
+          "frame": 510,
+          "sha256_raw": "9f4fc61edfbdb767739b8fe4551216de836e547626a4264c37ab7cb748509c4a"
+        },
+        {
+          "frame": 563,
+          "sha256_raw": "a0c278bbb2c1436c32aba1aa7da0f1bbb20ed08b83031d013f73e96dcf7947fc"
+        }
+      ]
+    },
+    {
+      "id": "firmament",
+      "source_sha256": "d346a1056b23e1ae0a8209edc82d414d8169eeadf4af4a0100a2511eb94698cf",
+      "frames": 120,
+      "transition_frames": 10,
+      "independent_sprite_layers": 0,
+      "frame_mean_absolute_delta_from_first": [
+        0.0,
+        58.6064,
+        58.5605,
+        58.4866
+      ],
+      "sample_raw_hashes": [
+        {
+          "frame": 564,
+          "sha256_raw": "9a3d0e9413a2ea4e991cce239a1b402f7ed5a5183bf711c6f9e506d48950bea0"
+        },
+        {
+          "frame": 624,
+          "sha256_raw": "2888901e91d967eb3ba9c33129c25011b0896cf44e02ac5d899ee73880fa3538"
+        },
+        {
+          "frame": 683,
+          "sha256_raw": "7180c2c58b3e5b4c542b62207280defd3d1bbe0a1b76406d95a2b0af649d809f"
+        }
+      ]
+    },
+    {
+      "id": "waters-life",
+      "source_sha256": "036ad6c8f3cdb4018aad1b9ebd736f449b48c790ed990118f39c6a6c8cf737bf",
+      "frames": 120,
+      "transition_frames": 10,
+      "independent_sprite_layers": 6,
+      "frame_mean_absolute_delta_from_first": [
+        0.0,
+        75.939,
+        75.8897,
+        75.7701
+      ],
+      "sample_raw_hashes": [
+        {
+          "frame": 684,
+          "sha256_raw": "c2c531484e4f425331229f263911dffa773ef2c1bfebf9e20a6caf71ef5fdc43"
+        },
+        {
+          "frame": 744,
+          "sha256_raw": "417578e03b8eacacb8685ac58cb607d503b40d8b6e21d294478f98e1fa340c1a"
+        },
+        {
+          "frame": 803,
+          "sha256_raw": "9bc0a0794c56f0e4bacb9c5099e8a70197847be070a097023c5b9ed05fa19751"
+        }
+      ]
+    },
+    {
+      "id": "earth-life",
+      "source_sha256": "dbc1e9008b049fbf94e07029ada0b7c6d69a9cfd62ac241a2c2ef20346738afd",
+      "frames": 132,
+      "transition_frames": 0,
+      "independent_sprite_layers": 0,
+      "frame_mean_absolute_delta_from_first": [
+        0.0,
+        11.0049,
+        18.3811,
+        21.8508
+      ],
+      "sample_raw_hashes": [
+        {
+          "frame": 804,
+          "sha256_raw": "19ce79f53e61cf59027c05a3a58018534a4c56216b0d3137e5af00cab4e4784c"
+        },
+        {
+          "frame": 870,
+          "sha256_raw": "d982f411ac5b6ffb768fb2541b0808c0a86a2ecb35e8e0443fbf207c12e53ece"
+        },
+        {
+          "frame": 935,
+          "sha256_raw": "e70427fb21d77e821a3e92a28df8a850d21ec8e65ccbf59c347366ac01c71bfb"
+        }
+      ]
+    }
+  ],
+  "scope": "Original AI-generated cinematic matte artwork, scene-specific 2.5D masks, independently gliding original bird layers, intentional editorial transitions, not full 3D or physical creature simulation",
+  "remap_backend": "OpenCV INTER_LINEAR"
+}

@@ -5,7 +5,7 @@ An animated Bible app. Stories play as acted scenes, drawn on the device in an o
 | Folder | What it is |
 | --- | --- |
 | `free/` | The free edition with painted scenes, ready to serve |
-| `real-view/` | The paid edition, Real View, with 557 cinematic scenes, ready to serve |
+| `real-view/` | The paid edition, Real View, with 565 cinematic scenes, ready to serve |
 | `source/` | The code that films the actors, renders the places and builds both editions |
 
 ## Branches
@@ -41,4 +41,26 @@ Bible translations, their licences and their sources are listed inside the app. 
 - [R4 cinematic reassessment and research prototype](research/r4/R4-CINEMATIC-REASSESSMENT.md): 557-scene review, restored dressed rig and true 3D ocean/character studies. These are exploratory, **not** an approved 9.9/10 film-quality replacement. [Reproduction and source attribution](research/r4/README.md).
 - [R4 3D motion study](research/r4/Noah-R4-3D-motion-study.mp4): 36 actual rendered frames, silent; low-resolution engineering preview.
 
+- [R13 Genesis creation cinematography and compact pose-retiming pilot](docs/visual/R13-GENESIS-CINEMATIC-PILOT.md): five new live procedural 3D scenes and four independently admitted midpoint sidecars. Not an approved film-quality release; no global 9.9 claim.
+
+- [R14 directed film studies](docs/visual/R14-DIRECTED-FILM-STUDIES.md): two distinct opt-in Genesis 1:9 films: an original AI-generated cinematic matte with depth-aware motion, and a real Blender path-traced 3D engineering study. These are not replacements for the existing verse scenes or a claim that the full catalogue is film quality.
+
+- [R15 In the Beginning directed Genesis film](docs/visual/R15-GENESIS-DIRECTOR.md): a complete eight-shot, 39-second cinematic visual interpretation of Genesis 1 with exact selected KJV cues, chapter-aware playback navigation and independent gliding bird layers. Not full 3D or a full-library visual quality claim.
+
+- [R16 cinematic director](docs/visual/R16-CINEMATIC-DIRECTOR.md): default 34 generated photographic environment plates across all 544 composite entries and 13 full-scene original cinematic mattes, with semantic camera/lighting/grounding, preserved original character atlases, and explicit Classic fallback. No claim of 557 independently rebuilt 3D films.
+
 All original translation licensing/credits are retained. The optimized default does not require the optional research assets or Blender to run.
+
+## R16/R18 stage integration
+
+The default cinematic shelf retains all 557 original scene identities and eight earlier research stories/films (565 total). R16 adds 34 reusable location photos, 13 bespoke 2.5D story mattes, and 16 quality-gated motion atlas extensions. The original Classic mode remains available; this is not 557 separately filmed physical 3D scenes.
+
+R18 character/prop pilots are deliberately **opt-in**. They coexist in one renderer without altering the default:
+- Older photographic speaker and refined sole contact: `moments.html?photoActor=1&grounding=1#deu-30-11`.
+- Younger photographic speaker and corrected cropped-waist framing: `moments.html?photoActor=1&framing=1#isa-2-1`.
+- Photographic bread-break with separate topology phases: `moments.html?photoBread=1#mat-14-19` (see experiment ledger for validated exact scene IDs).
+- Original R16 and Classic remain accessible with no pilot query parameters.
+- Pilot installation, reproducible source and receipts: [photo actors](experiments/r18-photo-actor/), [bread](experiments/r18-bread/), [R16 visual evidence](experiments/r16-director/), [R16 motion evidence](experiments/r16-actor-motion/).
+- [Android R16 source](android-r16/) is a separately built native preview shell. It applies the Android-specific index/app patches at build time, rather than modifying the ordinary web source. The large APK is not checked into Git. No device validation or production deployment claim.
+
+The optional photographic assets preserve the supplied actor silhouettes/timing but are not new physical 3D rigs or speech-synchronized photoreal animations. Experimental texture-transfer improvements incur additional storage. Published here to stage for review, not production release.

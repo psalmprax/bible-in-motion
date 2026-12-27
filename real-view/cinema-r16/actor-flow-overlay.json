@@ -1,0 +1,66 @@
+{
+  "breadbreak": {
+    "my": 3472,
+    "file": "cinema-r16/motion/h_breadbreak-mid.webp"
+  },
+  "sonlow": {
+    "my": 2464,
+    "file": "cinema-r16/motion/h_sonlow-mid.webp"
+  },
+  "falldown": {
+    "my": 1824,
+    "file": "cinema-r16/motion/h_falldown-mid.webp"
+  },
+  "abraise": {
+    "my": 2608,
+    "file": "cinema-r16/motion/h_abraise-mid.webp"
+  },
+  "runembrace": {
+    "my": 2640,
+    "file": "cinema-r16/motion/h_runembrace-mid.webp"
+  },
+  "jacobmourn": {
+    "my": 3264,
+    "file": "cinema-r16/motion/h_jacobmourn-mid.webp"
+  },
+  "upperroom": {
+    "my": 3168,
+    "file": "cinema-r16/motion/h_upperroom-mid.webp"
+  },
+  "glean": {
+    "my": 2368,
+    "file": "cinema-r16/motion/h_glean-mid.webp"
+  },
+  "estherking": {
+    "my": 1956,
+    "file": "cinema-r16/motion/h_estherking-mid.webp"
+  },
+  "abeldown": {
+    "my": 2496,
+    "file": "cinema-r16/motion/h_abeldown-mid.webp"
+  },
+  "coatgift": {
+    "my": 2880,
+    "file": "cinema-r16/motion/h_coatgift-mid.webp"
+  },
+  "manger": {
+    "my": 2608,
+    "file": "cinema-r16/motion/h_manger-mid.webp"
+  },
+  "samaritan": {
+    "my": 2856,
+    "file": "cinema-r16/motion/h_samaritan-mid.webp"
+  },
+  "gourd": {
+    "my": 1560,
+    "file": "cinema-r16/motion/h_gourd-mid.webp"
+  },
+  "liondens": {
+    "my": 2384,
+    "file": "cinema-r16/motion/h_liondens-mid.webp"
+  },
+  "zacch": {
+    "my": 2912,
+    "file": "cinema-r16/motion/h_zacch-mid.webp"
+  }
+}

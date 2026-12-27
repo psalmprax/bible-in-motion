@@ -1,0 +1,101 @@
+{
+  "actual_local_moments_entry": true,
+  "catalogue_count": 565,
+  "native_h264_play_pause": true,
+  "seek_cue_checks": [
+    {
+      "expected": "Genesis 1:1",
+      "seek": 0.875,
+      "runtime": {
+        "current": 0.875,
+        "top": "In the beginning",
+        "caption": "In the beginning God created the heaven and the earth.Day 1 · Genesis 1:1 · King James"
+      }
+    },
+    {
+      "expected": "Genesis 1:2",
+      "seek": 3.125,
+      "runtime": {
+        "current": 3.125,
+        "top": "The deep",
+        "caption": "darkness was upon the face of the deep.Day 1 · Genesis 1:2 · King James"
+      }
+    },
+    {
+      "expected": "Genesis 1:3",
+      "seek": 7.0,
+      "runtime": {
+        "current": 7,
+        "top": "Let there be light",
+        "caption": "Let there be light: and there was light.Day 1 · Genesis 1:3 · King James"
+      }
+    },
+    {
+      "expected": "Genesis 1:6",
+      "seek": 11.75,
+      "runtime": {
+        "current": 11.75,
+        "top": "The sky and the waters",
+        "caption": "let it divide the waters from the waters.Day 2 · Genesis 1:6 · King James"
+      }
+    },
+    {
+      "expected": "Genesis 1:9",
+      "seek": 16.5,
+      "runtime": {
+        "current": 16.5,
+        "top": "Let the dry land appear",
+        "caption": "let the dry land appear: and it was so.Day 3 · Genesis 1:9 · King James"
+      }
+    },
+    {
+      "expected": "Genesis 1:11",
+      "seek": 21.25,
+      "runtime": {
+        "current": 21.25,
+        "top": "The earth brings forth life",
+        "caption": "Let the earth bring forth grass, the herb yielding seedDay 3 · Genesis 1:11 · King James"
+      }
+    },
+    {
+      "expected": "Genesis 1:16",
+      "seek": 26.0,
+      "runtime": {
+        "current": 26,
+        "top": "Lights in the firmament",
+        "caption": "he made the stars also.Day 4 · Genesis 1:16 · King James"
+      }
+    },
+    {
+      "expected": "Genesis 1:20",
+      "seek": 31.0,
+      "runtime": {
+        "current": 31,
+        "top": "Life in the waters and sky",
+        "caption": "Let the waters bring forth abundantly the moving creature that hath lifeDay 5 · Genesis 1:20 · King James"
+      }
+    },
+    {
+      "expected": "Genesis 1:27",
+      "seek": 35.146,
+      "runtime": {
+        "current": 35.146,
+        "top": "Humanity and the living earth",
+        "caption": "So God created man in his own imageDay 6 · Genesis 1:27 · King James"
+      }
+    },
+    {
+      "expected": "Genesis 1:31",
+      "seek": 37.896,
+      "runtime": {
+        "current": 37.896,
+        "top": "It was very good",
+        "caption": "and, behold, it was very good.Day 6 · Genesis 1:31 · King James"
+      }
+    }
+  ],
+  "old_r14_3d_and_r13_route_retained": true,
+  "page_errors": [],
+  "physical_android": "not tested",
+  "main_index_entry": "actual DOM-handler smoke passed, 200ms RAF throttle, reduced motion"
+}

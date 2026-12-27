@@ -1,0 +1,16 @@
+{
+  "actual_renderer_mouth_open_control": [
+    0,
+    0.5,
+    1
+  ],
+  "changed_pixels_gt2": 858,
+  "delta_bbox": [
+    388,
+    236,
+    449,
+    307
+  ],
+  "page_errors": [],
+  "note": "Forced mouth state weights in production renderer, not actual speech synchronization."
+}

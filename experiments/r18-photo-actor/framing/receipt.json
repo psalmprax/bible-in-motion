@@ -1,0 +1,65 @@
+{
+  "frames": [
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "photo",
+      "rect": [
+        47,
+        300,
+        376,
+        420
+      ],
+      "framing": null,
+      "height": 800
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "mode": "framed",
+      "rect": [
+        47,
+        383,
+        376,
+        420
+      ],
+      "framing": "waist-exits-frame",
+      "height": 800
+    },
+    {
+      "viewport": [
+        1000,
+        620
+      ],
+      "mode": "photo",
+      "rect": [
+        176,
+        72,
+        435,
+        486
+      ],
+      "framing": null,
+      "height": 620
+    },
+    {
+      "viewport": [
+        1000,
+        620
+      ],
+      "mode": "framed",
+      "rect": [
+        176,
+        137,
+        435,
+        486
+      ],
+      "framing": "waist-exits-frame",
+      "height": 620
+    }
+  ],
+  "page_errors": []
+}

@@ -1,0 +1,22 @@
+.native-android #native-transport {
+  position:absolute;z-index:5;bottom:calc(var(--b) + 10px);left:50%;transform:translateX(-50%);
+  display:flex;align-items:center;justify-content:center;gap:6px;max-width:calc(100% - 24px);
+  width:max-content;padding:6px 8px;border:1px solid #ffffff36;border-radius:20px;
+  background:rgba(9,15,23,.82);backdrop-filter:blur(16px);box-shadow:0 10px 24px #0006;
+}
+.native-android #native-transport .native-transport-button {
+  min-height:46px;min-width:52px;padding:0 14px;font-size:13px;font-weight:650;
+  border-radius:14px;background:#ffffff14;color:#fff4df;outline-offset:3px;
+}
+.native-android #native-transport #native-play-pause {
+  background:#ffd98a;color:#16130e;font-size:15px;min-width:70px;
+}
+.native-android #native-transport button:disabled{opacity:.42}
+.native-android #native-progress{font-size:11px;color:#ddd2bd;padding:0 7px;white-space:nowrap;max-width:80px;text-overflow:ellipsis;overflow:hidden}
+.native-android #cap{bottom:calc(max(18%,92px) + var(--b))}
+.native-android #native-resume{margin:8px 0 0;max-width:100%;min-height:48px;text-align:start;padding-inline:16px}
+.native-android .native-offline-banner{font-size:10px!important;letter-spacing:.18em;color:#e5c27e!important;margin:0 0 6px!important}
+.native-android .native-device-note{padding:10px 14px;border:1px solid #fff4bb24;border-radius:10px;font-size:14px}
+@media(max-width:355px){.native-android #native-progress{display:none}.native-android #native-transport .native-transport-button{padding:0 12px}}
+@media(max-height:550px){.native-android #native-transport{bottom:calc(var(--b) + 4px);padding:3px 4px}.native-android #native-transport .native-transport-button{min-height:42px}
+ .native-android #cap{bottom:calc(var(--b) + 70px);font-size:clamp(20px,4.2vw,34px)}}

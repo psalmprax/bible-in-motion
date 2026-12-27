@@ -1,0 +1,322 @@
+{
+  "schema": "bible-in-motion.cinema-r16.bespoke-mattes/v1",
+  "coverage": {
+    "expected": 13,
+    "verified": 13,
+    "missing": []
+  },
+  "generation_method": "built-in image generation; original source sheets and exact prompt records preserved outside runtime path",
+  "source_manifest": {
+    "tool": "built-in image_gen",
+    "sources": [
+      {
+        "file": "old-testament-a.png",
+        "prompt": "Use case: historical-scene. Asset type: original cinematic narrative matte for mobile Bible story animation. Cinematic live-action still photographic realism, natural optical depth, physically plausible atmospheric light, tactile weathered materials, restrained warm amber versus slate-teal grading, fine film-grain aesthetic, subtle volumetric haze, richly detailed environment and readable silhouettes. Real human anatomy, ancient Near Eastern period clothing, no modern objects, no text of any kind, no letters, no watermark, no frame or borders, no gore. Compose story subjects centered in upper-middle with a calm lower region (captions will be overlaid separately); keep meaningful objects clear of edges. Do not copy a particular film frame; create original scene imagery. One single PORTRAIT 9:16 image composed as a precise full-bleed 2\u00d72 contact sheet: four completely independent equal size rectangular portrait 9:16 stills, hard split exactly at the middle horizontal and vertical axes, no padding, label, border or gutters. Four stories distinguished visually. The four tiles must never blend into each other. TOP LEFT NOAH: enormous ancient wooden ark, a broad multi-deck rectangular barge with weathered timber and pitched roof riding a vast flood at twilight, surging rain, waves and a sliver of light in the clouds, no modern ship. TOP RIGHT MOSES BURNING BUSH: solitary older shepherd Moses in worn linen robe and staff standing several paces from a thorny acacia bush truly alight in bright gold flame but intact, desert Sinai rocky slopes, twilight, reverent and mysterious. BOTTOM LEFT RED SEA: a broad dry sandy corridor between immense towering parted blue-green seawater walls on both sides, Moses with staff and a distant procession of families crossing, golden light through sea spray, water forms two distinct walls. BOTTOM RIGHT JERICHO: ancient fortified mudbrick city walls in the act of collapsing into dust, distant Israelites with rams horns witnessing, warm early morning, dynamic dust, no bodies, no gore.",
+        "ids": [
+          "noah",
+          "bush",
+          "redsea",
+          "jericho"
+        ]
+      },
+      {
+        "file": "old-testament-b.png",
+        "prompt": "Use case: historical-scene. Asset type: original cinematic narrative matte for mobile Bible story animation. Cinematic live-action still photographic realism, natural optical depth, physically plausible atmospheric light, tactile weathered materials, restrained warm amber versus slate-teal grading, fine film-grain aesthetic, subtle volumetric haze, richly detailed environment and readable silhouettes. Real human anatomy, ancient Near Eastern period clothing, no modern objects, no text of any kind, no letters, no watermark, no frame or borders, no gore. Compose story subjects centered in upper-middle with a calm lower region (captions will be overlaid separately); keep meaningful objects clear of edges. Do not copy a particular film frame; create original scene imagery. One single PORTRAIT 9:16 image composed as a precise full-bleed 2\u00d72 contact sheet: four completely independent equal size rectangular portrait 9:16 stills, hard split exactly at the middle horizontal and vertical axes, no padding, label, border or gutters. Four stories distinguished visually. The four tiles must never blend into each other. TOP LEFT DAVID AND GOLIATH: youthful ancient Israelite shepherd David standing in a dry valley holding sling, facing a much taller distant armored Philistine champion Goliath with bronze helmet and spear, opposing armies small on ridges, tense and non-graphic. TOP RIGHT FIERY FURNACE: ancient Babylonian brick furnace interior, roaring orange fire at sides, three dignified young men in linen and a radiant fourth companion stand unharmed within, respectful sacred awe, no injury, full figures and fire readable. BOTTOM LEFT DANIEL AND LIONS: Daniel, an elderly bearded man with calm posture and clasped hands, in a dim stone lions' den, several realistic resting lions with calm closed mouths surrounding him, narrow shafts of dawn light from overhead, no peril injury. BOTTOM RIGHT JONAH: turbulent Mediterranean sea with a tiny ancient wooden ship and a huge great fish emerging from a wave near the solitary robed Jonah in water, dark ocean and beam of light, a powerful non-graphic moment; no swallowing depiction of injuries.",
+        "ids": [
+          "david",
+          "furnace",
+          "den",
+          "jonah"
+        ]
+      },
+      {
+        "file": "gospel.png",
+        "prompt": "Use case: historical-scene. Asset type: original cinematic narrative matte for mobile Bible story animation. Cinematic live-action still photographic realism, realistic natural depth, tactile weathered materials, restrained warm amber versus slate-teal grading, fine film-grain aesthetic, subtle volumetric haze, richly detailed environment and readable silhouettes. Real human anatomy, ancient Near Eastern period clothing, no modern objects, no text of any kind, no letters, no watermark, no frame or borders, no harm. Compose story subjects centered in upper-middle with a calm lower region for separate captions. One single PORTRAIT 9:16 image composed as a precise full-bleed 2\u00d72 contact sheet: four completely independent equal size rectangular portrait stills, hard split exactly at the middle horizontal and vertical axes, no padding, labels, borders or gutters. Four stories distinguished visually. The four tiles must never blend into each other. TOP LEFT NATIVITY: tender realistic ancient Bethlehem stable carved into rough stone, Mary in simple woven veil and Joseph beside a newborn securely wrapped in linen lying in a low wooden manger, oil lamp warmth, quiet animals only in distant shadow, starry night visible at entry, historically grounded and reverent. TOP RIGHT CALMING STORM: Jesus of Nazareth, young adult Middle Eastern man with short dark wavy hair, beard and simple cream robe, standing in small ancient Galilean fishing boat with disciples seated in awe, open hand toward waves, storm clouds breaking and water beginning to calm, natural motion and light, respectful. BOTTOM LEFT WALKING ON WATER: same historical appearance Jesus wearing cream robe walking upright on dark stormy lake surface at dawn, distant wooden fishing boat and astonished disciples, visible ripples under feet, gentle light through clouds. BOTTOM RIGHT ALTERNATE EMPTY TOMB: sunlit ancient garden beside a rock-cut tomb, rolled-away round stone, folded pale linen on empty burial bench, warm sunrise, hopeful, no bodies.",
+        "ids": [
+          "birth",
+          "calm",
+          "walk"
+        ],
+        "unused_tile": "alternate empty tomb"
+      },
+      {
+        "file": "cross-symbolic.png",
+        "prompt": "Use case: historical-scene. Asset type: original cinematic narrative matte for mobile Bible story animation. Cinematic live-action still photographic realism, realistic natural depth, tactile weathered materials, restrained warm amber versus slate-teal grading, fine film-grain aesthetic, subtle volumetric haze, richly detailed environment and readable silhouettes. Real human anatomy, ancient Near Eastern period clothing, no modern objects, no text of any kind, no letters, no watermark, no frame or borders, no harm. Compose story subjects centered in upper-middle with a calm lower region for separate captions. Single portrait 9:16 symbolic sacred historical scene. A tranquil hillside outside ancient Jerusalem at late dusk. Three distant **empty** upright wooden crosses with simple crossbeams silhouetted against heavy amber and indigo clouds. There are absolutely no people on the crosses and nothing attached to them. A small group of robed figures stand silently on the far hillside in reflective contemplation, facing the sunset. This is purely a symbolic religious landscape of remembrance, no physical suffering or violence, no depiction of an execution, no injured people, no blood. Dignified quiet mood; wind lifts dust, ancient hills soften into haze. No text.",
+        "ids": [
+          "cross"
+        ]
+      },
+      {
+        "file": "tomb.png",
+        "prompt": "Use case: historical-scene. Asset type: original cinematic narrative matte for mobile Bible story animation. Cinematic live-action still photographic realism, natural optical depth, physically plausible atmospheric light, tactile weathered materials, restrained warm amber versus slate-teal grading, fine film-grain aesthetic, subtle volumetric haze, richly detailed environment and readable silhouettes. Real human anatomy, ancient Near Eastern period clothing, no modern objects, no text of any kind, no letters, no watermark, no frame or borders, no gore. Compose story subjects centered in upper-middle with a calm lower region (captions will be overlaid separately); keep meaningful objects clear of edges. Do not copy a particular film frame; create original scene imagery. A single portrait 9:16 still ONLY, not a contact sheet. EMPTY TOMB: view from just outside an ancient first-century Jerusalem rock-cut tomb early dawn. A massive circular limestone rolling stone has been moved beside the entrance, open dark cave and a simple empty stone burial bench with folded white linen cloth clearly visible inside, a shaft of warm dawn light from the opening, garden olive trees and weathered rock framing the scene, quiet sacred hope. No person on the bench, no body, no ghost, no modern cemetery or lettering.",
+        "ids": [
+          "tomb"
+        ]
+      }
+    ],
+    "notes": "Original generated matte art. First Gospel sheet rejected; safe replacement depicts cross symbolically, with empty wooden crosses and distant mourners."
+  },
+  "assets": [
+    {
+      "scene_id": "noah",
+      "file": "noah.webp",
+      "sha256": "04c163704dc3e97479a101d08014cdf343c0425b397d891536a96cf832db742e",
+      "bytes": 92908,
+      "size": [
+        432,
+        768
+      ],
+      "source_file": "old-testament-a.png",
+      "source_sha256": "1b7f8b1db36a9ff0a3164c0328cdc81147a6ca806119e1092df6d3f4633d6ab1",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "source_tile": 0,
+      "crop": "equal-quadrant extraction, 1px seam trim, centered 9:16 crop, Lanczos; WebP quality92",
+      "semantic_review": "Weathered timber ark in turbulent rain and flood; silhouette readable.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "bush",
+      "file": "bush.webp",
+      "sha256": "7e31f74fd8a66b535fa35bad328021bf27c66601b31a28ad79b09110fdc8ccdb",
+      "bytes": 107602,
+      "size": [
+        432,
+        768
+      ],
+      "source_file": "old-testament-a.png",
+      "source_sha256": "1b7f8b1db36a9ff0a3164c0328cdc81147a6ca806119e1092df6d3f4633d6ab1",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "source_tile": 1,
+      "crop": "equal-quadrant extraction, 1px seam trim, centered 9:16 crop, Lanczos; WebP quality92",
+      "semantic_review": "Moses with staff, intact luminous thorn bush, rocky desert.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "redsea",
+      "file": "redsea.webp",
+      "sha256": "7e7645f6893ea6d7b4f142f87d66608f9a09239558a797522c5adebdc8828fd5",
+      "bytes": 116008,
+      "size": [
+        432,
+        768
+      ],
+      "source_file": "old-testament-a.png",
+      "source_sha256": "1b7f8b1db36a9ff0a3164c0328cdc81147a6ca806119e1092df6d3f4633d6ab1",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "source_tile": 2,
+      "crop": "equal-quadrant extraction, 1px seam trim, centered 9:16 crop, Lanczos; WebP quality92",
+      "semantic_review": "Two distinct towering seawater walls and people walking dry corridor.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "jericho",
+      "file": "jericho.webp",
+      "sha256": "59aba82c0f4f69628d4913f769749c2beae7e6ebb7858d023f02f1c0032afb94",
+      "bytes": 102230,
+      "size": [
+        432,
+        768
+      ],
+      "source_file": "old-testament-a.png",
+      "source_sha256": "1b7f8b1db36a9ff0a3164c0328cdc81147a6ca806119e1092df6d3f4633d6ab1",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "source_tile": 3,
+      "crop": "equal-quadrant extraction, 1px seam trim, centered 9:16 crop, Lanczos; WebP quality92",
+      "semantic_review": "Collapsing fortified wall with dust and horn players.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "david",
+      "file": "david.webp",
+      "sha256": "b90319a51084f3cbcf521d7e67678025f8a7037f1fe7eb58e2b27fd0a2a400cf",
+      "bytes": 109172,
+      "size": [
+        405,
+        720
+      ],
+      "source_file": "old-testament-b.png",
+      "source_sha256": "101c95a89203f19d30c44b5deb6103a4270e11349f3cbb9620e0f356cc084c5e",
+      "source_size": [
+        1086,
+        1448
+      ],
+      "source_tile": 0,
+      "crop": "equal-quadrant extraction, 1px seam trim, centered 9:16 crop, Lanczos; WebP quality92",
+      "semantic_review": "Shepherd sling against taller armored champion; distant armies.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "furnace",
+      "file": "furnace.webp",
+      "sha256": "4a9ce79254af7c0165c5131fe2ae1bc55ab8a5abef4692d4d50f53503b4a391f",
+      "bytes": 88144,
+      "size": [
+        405,
+        720
+      ],
+      "source_file": "old-testament-b.png",
+      "source_sha256": "101c95a89203f19d30c44b5deb6103a4270e11349f3cbb9620e0f356cc084c5e",
+      "source_size": [
+        1086,
+        1448
+      ],
+      "source_tile": 1,
+      "crop": "equal-quadrant extraction, 1px seam trim, centered 9:16 crop, Lanczos; WebP quality92",
+      "semantic_review": "Four distinct unharmed figures inside brick furnace with surrounding fire.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "den",
+      "file": "den.webp",
+      "sha256": "0bc7cc4700b342cbc2fc854168aa20b2fb30bd1110954bb77124ef03f362b013",
+      "bytes": 79900,
+      "size": [
+        405,
+        720
+      ],
+      "source_file": "old-testament-b.png",
+      "source_sha256": "101c95a89203f19d30c44b5deb6103a4270e11349f3cbb9620e0f356cc084c5e",
+      "source_size": [
+        1086,
+        1448
+      ],
+      "source_tile": 2,
+      "crop": "equal-quadrant extraction, 1px seam trim, centered 9:16 crop, Lanczos; WebP quality92",
+      "semantic_review": "Daniel in stone den with resting lions and descending light.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "jonah",
+      "file": "jonah.webp",
+      "sha256": "525407812a4fff5a97e5b32c5b68cda4f76b4c1f14e5a89d09407cfb813241ba",
+      "bytes": 87038,
+      "size": [
+        405,
+        720
+      ],
+      "source_file": "old-testament-b.png",
+      "source_sha256": "101c95a89203f19d30c44b5deb6103a4270e11349f3cbb9620e0f356cc084c5e",
+      "source_size": [
+        1086,
+        1448
+      ],
+      "source_tile": 3,
+      "crop": "equal-quadrant extraction, 1px seam trim, centered 9:16 crop, Lanczos; WebP quality92",
+      "semantic_review": "Jonah, giant fish and distant ancient ship in turbulent sea.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "birth",
+      "file": "birth.webp",
+      "sha256": "0e2d9b9a622c935d986f19c792327c7d65f0e5b6aca87e8c5365690797cd6e5e",
+      "bytes": 80792,
+      "size": [
+        432,
+        768
+      ],
+      "source_file": "gospel.png",
+      "source_sha256": "76002844422268f6e460936d35116e35f78869e815abb290fe67211680789b1e",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "source_tile": 0,
+      "crop": "equal-quadrant extraction, 1px seam trim, centered 9:16 crop, Lanczos; WebP quality92",
+      "semantic_review": "Mary and Joseph beside safely wrapped infant in wooden manger.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "calm",
+      "file": "calm.webp",
+      "sha256": "38d6e90cb52fca5dc4dc9a83b794365cc090b84d5087d37383ba38e22b42b2b9",
+      "bytes": 88366,
+      "size": [
+        432,
+        768
+      ],
+      "source_file": "gospel.png",
+      "source_sha256": "76002844422268f6e460936d35116e35f78869e815abb290fe67211680789b1e",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "source_tile": 1,
+      "crop": "equal-quadrant extraction, 1px seam trim, centered 9:16 crop, Lanczos; WebP quality92",
+      "semantic_review": "Jesus in boat with disciples, outstretched hand and breaking clouds.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "walk",
+      "file": "walk.webp",
+      "sha256": "bd60dcc16199e62e2fdcc5d28a25ad91abc404c0f331f094ceed93aa9c2cee28",
+      "bytes": 94382,
+      "size": [
+        432,
+        768
+      ],
+      "source_file": "gospel.png",
+      "source_sha256": "76002844422268f6e460936d35116e35f78869e815abb290fe67211680789b1e",
+      "source_size": [
+        1024,
+        1536
+      ],
+      "source_tile": 2,
+      "crop": "equal-quadrant extraction, 1px seam trim, centered 9:16 crop, Lanczos; WebP quality92",
+      "semantic_review": "Jesus upright on water, feet and ripples visible, boat behind.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "cross",
+      "file": "cross.webp",
+      "sha256": "47ca2e35070dd6b140ad2bfbd3d2ce2a2f6b916c58ce6f3ae92de7ab3fde5fb9",
+      "bytes": 307190,
+      "size": [
+        900,
+        1600
+      ],
+      "source_file": "cross-symbolic.png",
+      "source_sha256": "63d6675dc05f673acaee3441be2ee558b89f71067d1e5f9db00d6907bbd51a68",
+      "source_size": [
+        992,
+        1586
+      ],
+      "source_tile": null,
+      "crop": "single-image 9:16 fit, WebP quality92",
+      "semantic_review": "Purely symbolic bare wooden crosses and mourners on Golgotha-like hillside. No depicted execution.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    },
+    {
+      "scene_id": "tomb",
+      "file": "tomb.webp",
+      "sha256": "e142ae875d000a029dd901a84913c76dd94c42d45d467b7ee9edb350d5cf0a25",
+      "bytes": 457050,
+      "size": [
+        900,
+        1600
+      ],
+      "source_file": "tomb.png",
+      "source_sha256": "2f12c16631e7bece58d08b9f6ac050a6bd8fb924de0e09a464fbfa9a3020d914",
+      "source_size": [
+        941,
+        1672
+      ],
+      "source_tile": null,
+      "crop": "single-image 9:16 fit, WebP quality92",
+      "semantic_review": "Open rock-cut tomb, rolled-away stone, empty bench and folded linen.",
+      "art_type": "original generated cinematic matte; not full character animation"
+    }
+  ],
+  "limitations": "Matte images support directed camera/lighting motion in renderer. Artistic historical interpretation, not historically verified depiction. Cross rendered as non-graphic symbolic landscape."
+}

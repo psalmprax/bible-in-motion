@@ -1,0 +1,18 @@
+package: name='org.psalmprax.bibleinmotion.r16' versionCode='5' versionName='5.0-all-scenes-cinematic-preview' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+minSdkVersion:'24'
+targetSdkVersion:'34'
+uses-permission: name='android.permission.RECORD_AUDIO'
+application-label:'Bible in Motion R16'
+application-icon-160:'res/drawable/bible_icon.xml'
+application: label='Bible in Motion R16' icon='res/drawable/bible_icon.xml'
+launchable-activity: name='org.psalmprax.bibleinmotion.NativeActivity'  label='' icon=''
+feature-group: label=''
+  uses-feature-not-required: name='android.hardware.microphone'
+  uses-feature: name='android.hardware.faketouch'
+  uses-implied-feature: name='android.hardware.faketouch' reason='default feature for all apps'
+main
+other-activities
+supports-screens: 'small' 'normal' 'large' 'xlarge'
+supports-any-density: 'true'
+locales: '--_--'
+densities: '160'
