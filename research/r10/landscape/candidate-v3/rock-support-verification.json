@@ -1,0 +1,10 @@
+{
+  "status": "PASS_SAMPLED_TERRAIN_SUPPORT",
+  "source_receipt_sha256": "daab9aa9550cd7888e88ac4391c30a90e78e07f6916b720e09fc6ce43b56df92",
+  "rocks_checked": 229,
+  "sampled_lowest_vertices": 21984,
+  "max_final_gap_m": -0.022,
+  "max_lowering_m": 0.03281462032640412,
+  "rocks_repositioned": 15,
+  "limitations": "Transform-time sampled low vertex heights against the analytic terrain height function; deterministic downward correction. Not an exact closed mesh collision/structural stability proof."
+}

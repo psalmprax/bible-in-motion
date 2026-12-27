@@ -1,0 +1,305 @@
+{
+  "status": "PASS",
+  "viewport_studies": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "eden-v6-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "eden-v7-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1.5,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "noah-r9-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          480,
+          692
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "noah-r9-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          540,
+          780
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "eden-v6-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "eden-v7-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1.5,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "noah-r9-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          480,
+          692
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "noah-r9-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          540,
+          780
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "eden-v6-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "eden-v7-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1.5,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "noah-r9-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          480,
+          692
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "noah-r9-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          540,
+          780
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "eden-v6-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "eden-v7-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1.5,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "noah-r9-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          480,
+          692
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "noah-r9-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          540,
+          780
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    }
+  ],
+  "negative_controls": [
+    "return_to_distinct_still_restores_focus",
+    "video_hash_mismatch",
+    "receipt_hash_mismatch",
+    "video_dimensions_mismatch",
+    "video_duration_mismatch",
+    "video_byte_length_mismatch",
+    "video_path_escape",
+    "external_url",
+    "redirect_refused",
+    "rapid_switch_no_stale_media"
+  ],
+  "production_changed": false,
+  "source_sha256": {
+    "study-manifest.json": "bcb45731d826c5fe988fc8756c10db548dbb3735e13ba0b30f30d974cbf45b95",
+    "preview.html": "ea16d68b6b8b54408fe03b52568ce571485c782efbcb1fa310f05f3139c9dfc2",
+    "preview.js": "8493daae67913003d2559691e390f8b9161a25385643a23f6576ad25d10b083a"
+  },
+  "browser_version": "159.0.8154.112",
+  "page_errors": []
+}

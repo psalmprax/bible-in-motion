@@ -1,0 +1,12 @@
+{
+  "status": "PASS_CREDITED_DERIVATIVE",
+  "credited_sha256": "9f0c1791fb1ee92ba960590b1a1e328f69bcdc697598571974f2c37d716f5c19",
+  "resolution": [
+    640,
+    900
+  ],
+  "source_png_sha256": "1919f52cc627ef258f8106b2ddb13c2231e3baf7cf0bc0713d62d10dc0f627a9",
+  "source_receipt_sha256": "9bafa0b14e352aabca5f8a90cef0a6a4729ed77f202f1b80be2ad909973fe79a",
+  "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "limitations": "Credited view derivative; no independently approved artistic score, not a production replacement."
+}

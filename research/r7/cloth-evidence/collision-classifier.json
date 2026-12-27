@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "inside_expected": true,
+      "votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "point": [
+        0.99,
+        0,
+        0
+      ],
+      "inside_expected": true,
+      "votes": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "point": [
+        1.01,
+        0,
+        0
+      ],
+      "inside_expected": false,
+      "votes": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "point": [
+        3,
+        0.1,
+        -0.2
+      ],
+      "inside_expected": false,
+      "votes": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "point": [
+        0.2,
+        0.3,
+        -1.05
+      ],
+      "inside_expected": false,
+      "votes": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "point": [
+        -0.95,
+        0.95,
+        0.95
+      ],
+      "inside_expected": true,
+      "votes": [
+        true,
+        true,
+        true
+      ]
+    }
+  ]
+}

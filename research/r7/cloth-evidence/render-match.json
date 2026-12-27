@@ -1,0 +1,7 @@
+{
+  "actual_render_candidate_equal_to_final_verified_candidate": true,
+  "actual_render_control_equal_to_final_verified_control": true,
+  "candidate_array_sha256": "6ffdaa0919e794f2c626b8b0d06bc02faef90f2aaf48216340812ac9f24fad43",
+  "control_array_sha256": "2021caad0f05198ed395df9dcb006a62d54bb9948869a01901634dcad0a6f5e8",
+  "notes": "No tiny clearance changes were applied; the one signed-nearest-normal alarm 71.48 mm from nearest body point was unanimously classified outside by three oblique ray tests."
+}

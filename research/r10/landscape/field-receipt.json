@@ -1,0 +1,12 @@
+{
+  "status": "ANALYTICAL_SAMPLED_CHECKS",
+  "terrain_source_sha256": "cdc9d9f58ae692d0dcc6a081b13d49b5ac57fe68bed19deffa3827768da23288",
+  "lateral_edges_sampled": 3002,
+  "minimum_edge_ground_above_water_m": 0.08577972169782319,
+  "largest_declared_wave_m": 0.036500000000000005,
+  "minimum_sampled_center_depth_m": 0.28842817142548716,
+  "continuous_material_samples": 2989,
+  "max_change_over_1mm": 0.008641832258476811,
+  "foam_changes_above_point01_percent": 10.304449648711945,
+  "limitations": "Samples world-metre analytic field, no fluid simulation, actual render still required. No artistic score."
+}

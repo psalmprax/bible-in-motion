@@ -1,0 +1,184 @@
+{
+  "status": "PASS_RENDER",
+  "asset_counts": {
+    "island_tree_01": 1303928,
+    "island_tree_02": 874494,
+    "fern_02": 4337,
+    "rock_moss_set_01": 33988,
+    "pine_roots": 86788,
+    "moss_01": 204,
+    "grass_medium_02": 7031,
+    "shrub_03": 5905,
+    "shrub_04": 18285,
+    "shrub_sorrel_01": 2844,
+    "island_tree_03": 1708346,
+    "jacaranda_tree": 3680496,
+    "rock_moss_set_02": 30334,
+    "tree_small_02": 1777278
+  },
+  "instance_counts": {
+    "island_tree_01": 9,
+    "island_tree_02": 6,
+    "island_tree_03": 8,
+    "jacaranda_tree": 4,
+    "tree_small_02": 3,
+    "rock_moss_set_02": 14,
+    "rock_moss_set_01": 55,
+    "pine_roots": 5,
+    "fern_02": 362,
+    "moss_01": 308,
+    "grass_medium_02": 509,
+    "shrub_04": 99,
+    "shrub_03": 116,
+    "shrub_sorrel_01": 40
+  },
+  "actual_terrain_vertices": 52961,
+  "actual_water_vertices": 30623,
+  "frames": [
+    {
+      "frame": 0,
+      "camera": [
+        0.14000000059604645,
+        -4.21999979019165,
+        0.8299999833106995
+      ],
+      "water_surface_sha256": "38b257e065b3db4250b15fa868f4d41b648f67fee2ab5101f9592f7f0bd8fd36",
+      "render_seconds": 26.91932702064514,
+      "png_sha256": "fa65e7df26088eb8574000f1135cce71c0f834ed90e8e65343fdfa033c7936e3"
+    },
+    {
+      "frame": 1,
+      "camera": [
+        0.1287499964237213,
+        -4.183750152587891,
+        0.8362500071525574
+      ],
+      "water_surface_sha256": "2eea6957b008cd00a092d5d18b86bde1b945e789e791b8dfd64b274b514ed36c",
+      "render_seconds": 11.40869402885437,
+      "png_sha256": "703c09b02931adb3243ede2e8b426805c2800e35f53a31784fc65c419f047c91"
+    },
+    {
+      "frame": 2,
+      "camera": [
+        0.11749999970197678,
+        -4.147500038146973,
+        0.8424999713897705
+      ],
+      "water_surface_sha256": "ea966a43bacc0e56db190f9cff5229a49408649aba2c2daa000cdc0985219db5",
+      "render_seconds": 8.979786157608032,
+      "png_sha256": "655f6aa466aad7cc9793ca19558d990dbfef395e36c6d4cacca6f90064378b45"
+    },
+    {
+      "frame": 3,
+      "camera": [
+        0.10625000298023224,
+        -4.111249923706055,
+        0.8487499952316284
+      ],
+      "water_surface_sha256": "e0596420ade88a2fbc33bb71352a34a63f972b6a5af647156213df02beb99d60",
+      "render_seconds": 10.064197301864624,
+      "png_sha256": "57ce798845298db2128dab509ce98b7ff231ee197f2fa1f20db15840a572eb36"
+    },
+    {
+      "frame": 4,
+      "camera": [
+        0.0949999988079071,
+        -4.074999809265137,
+        0.8550000190734863
+      ],
+      "water_surface_sha256": "57b27bf84366edb58d439b22d87c8afb7a375390764bd38b539afc6e5193812f",
+      "render_seconds": 8.454045057296753,
+      "png_sha256": "e5876c22bbfa39f9a0c8e194afba14d134bbdccf4a7307372ba227def5cec743"
+    },
+    {
+      "frame": 5,
+      "camera": [
+        0.08375000208616257,
+        -4.038750171661377,
+        0.8612499833106995
+      ],
+      "water_surface_sha256": "85d0e54232133880139abc95437d957f352d6a5294eb1f144c8e1607b115853b",
+      "render_seconds": 8.91659688949585,
+      "png_sha256": "827a14888b0ccf821a88035156ea29f1b84dc18a7740c1f76f27c51d994ced59"
+    },
+    {
+      "frame": 6,
+      "camera": [
+        0.07249999791383743,
+        -4.002500057220459,
+        0.8675000071525574
+      ],
+      "water_surface_sha256": "a845b34a8638faa5c846c694cd84f080239014ec87eda1823e8ab1b796581166",
+      "render_seconds": 8.577441453933716,
+      "png_sha256": "cb22a8939b7536836298ff069210b38bb42b01085df51d9bec315dc7c1c29136"
+    },
+    {
+      "frame": 7,
+      "camera": [
+        0.061250001192092896,
+        -3.966249942779541,
+        0.8737499713897705
+      ],
+      "water_surface_sha256": "81a8b47da6602acbe89e5a325c78cab1402dbd0bbed3a470d9778a1cd70cbda3",
+      "render_seconds": 9.414888858795166,
+      "png_sha256": "96647f26573f4f547435c209c96f560120c58553d4e948b66cc8fb577c7c04a3"
+    },
+    {
+      "frame": 8,
+      "camera": [
+        0.05000000074505806,
+        -3.930000066757202,
+        0.8799999952316284
+      ],
+      "water_surface_sha256": "0e98aa50d0916eb0edf4ddfa4cf8fb4a51dfe9263ba345c907fa938bd91ecd3f",
+      "render_seconds": 11.084867477416992,
+      "png_sha256": "f556afe7c20d4800ea48fb2a2b23968a0b177dac2422a2d597068e1e590f0c09"
+    },
+    {
+      "frame": 9,
+      "camera": [
+        0.038750000298023224,
+        -3.893749952316284,
+        0.8862500190734863
+      ],
+      "water_surface_sha256": "515271ef02b9b2b896cf662154420eea39a58142eeeeb501be424a7e163342ad",
+      "render_seconds": 10.939463376998901,
+      "png_sha256": "48f985eef6b71f22883a1f774ded5fb892ab085b0d6f126362838a0d3731045d"
+    },
+    {
+      "frame": 10,
+      "camera": [
+        0.027499999850988388,
+        -3.8575000762939453,
+        0.8924999833106995
+      ],
+      "water_surface_sha256": "6f047f1d81e97a1413cf3239637dc058b9d741a18a3ab40f1a8219a5a70be9a6",
+      "render_seconds": 9.811522960662842,
+      "png_sha256": "194f61bbd2cb067604152741395c240a9163341745c58e943edfec0765dd94c0"
+    },
+    {
+      "frame": 11,
+      "camera": [
+        0.016249999403953552,
+        -3.8212499618530273,
+        0.8987500071525574
+      ],
+      "water_surface_sha256": "a993a27d5114d2312eddec42baa1466043bf582979cd208ab71ea4cfcec7d766",
+      "render_seconds": 9.742890357971191,
+      "png_sha256": "22f76dd884be26402a0c01d086457470c6948a8b12d136822fb9268a6039a527"
+    }
+  ],
+  "samples": 10,
+  "resolution": [
+    480,
+    270
+  ],
+  "fps": 8,
+  "shot": "stream",
+  "limits": [
+    "Source trees are shared static geometry; only fern clumps and actual water mesh are time animated.",
+    "HDRI contributes real world illumination and distant dome visibility; central scene uses actual meshes.",
+    "CC0 official assets, no generative video, no audio.",
+    "Offline research render, not integrated in deployed app. No artistic score asserted."
+  ]
+}

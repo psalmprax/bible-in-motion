@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "visual_unit_tests": 37,
+  "metadata_fingerprints": 557,
+  "research_studies": 9,
+  "browser_viewport_studies": 36,
+  "actual_video_playbacks": 16,
+  "negative_controls": 13,
+  "page_errors": 0,
+  "production_route": "existing",
+  "browser_receipt_sha256": "bfd091ab38031577d81a7dac5087d79ec0fd50f2630ad9cec0b9cf96e662401a"
+}

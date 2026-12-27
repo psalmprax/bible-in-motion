@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "rows": [
+    {
+      "target_offset": [
+        -0.18,
+        -1.2,
+        0.12
+      ],
+      "clamped": {
+        "L": false,
+        "R": false
+      },
+      "angular_target_error_degrees": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "rotation_degrees": {
+        "L": 18.5838501937902,
+        "R": 14.218880347136507
+      }
+    },
+    {
+      "target_offset": [
+        0.25,
+        -1.6,
+        0.04
+      ],
+      "clamped": {
+        "L": false,
+        "R": false
+      },
+      "angular_target_error_degrees": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "rotation_degrees": {
+        "L": 10.553424324329667,
+        "R": 15.787203624919092
+      }
+    },
+    {
+      "target_offset": [
+        0,
+        -0.8,
+        -0.08
+      ],
+      "clamped": {
+        "L": false,
+        "R": false
+      },
+      "angular_target_error_degrees": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "rotation_degrees": {
+        "L": 5.410771700099259,
+        "R": 5.410771700099259
+      }
+    },
+    {
+      "target_offset": [
+        3,
+        -1,
+        0
+      ],
+      "clamped": {
+        "L": true,
+        "R": true
+      },
+      "angular_target_error_degrees": {
+        "L": 44.72714544018083,
+        "R": 50.763311458801255
+      },
+      "rotation_degrees": {
+        "L": 24.000004082955428,
+        "R": 24.000004082955428
+      }
+    }
+  ],
+  "limitations": [
+    "one restored male rig",
+    "direction-only, not eyelid collision, pupil accommodation or eye rendering"
+  ]
+}

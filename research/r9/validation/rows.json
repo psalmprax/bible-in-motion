@@ -1,0 +1,1066 @@
+[
+  {
+    "id": "1ch-21-16",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.0160570987654321,
+    "mae": 0.03164094686508179,
+    "errors": []
+  },
+  {
+    "id": "1ch-21-26",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.027762345679012347,
+    "mae": 0.12911780178546906,
+    "errors": []
+  },
+  {
+    "id": "1ch-29-20",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.02271604938271605,
+    "mae": 0.04193415492773056,
+    "errors": []
+  },
+  {
+    "id": "1co-15-22",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.026905864197530865,
+    "mae": 0.26857510209083557,
+    "errors": []
+  },
+  {
+    "id": "1jn-3-12",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.030169753086419754,
+    "mae": 0.2230401188135147,
+    "errors": []
+  },
+  {
+    "id": "1ki-18-26",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.025887345679012345,
+    "mae": 0.17913837730884552,
+    "errors": []
+  },
+  {
+    "id": "1ki-18-32",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03483024691358025,
+    "mae": 0.1795833259820938,
+    "errors": []
+  },
+  {
+    "id": "1ki-18-39",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.017723765432098765,
+    "mae": 0.023454217240214348,
+    "errors": []
+  },
+  {
+    "id": "1sa-14-35",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.029853395061728395,
+    "mae": 0.1275745928287506,
+    "errors": []
+  },
+  {
+    "id": "1sa-17-40",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03473765432098765,
+    "mae": 0.37628859281539917,
+    "errors": []
+  },
+  {
+    "id": "1sa-17-44",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03540123456790124,
+    "mae": 0.4079912602901459,
+    "errors": []
+  },
+  {
+    "id": "2ch-20-18",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.02287037037037037,
+    "mae": 0.050087448209524155,
+    "errors": []
+  },
+  {
+    "id": "2ch-29-30",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.019004629629629628,
+    "mae": 0.0364043228328228,
+    "errors": []
+  },
+  {
+    "id": "2ch-7-3",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.022484567901234567,
+    "mae": 0.041828703135252,
+    "errors": []
+  },
+  {
+    "id": "2sa-24-25",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03223765432098766,
+    "mae": 0.14903034269809723,
+    "errors": []
+  },
+  {
+    "id": "act-1-13",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.027916666666666666,
+    "mae": 0.09390689432621002,
+    "errors": []
+  },
+  {
+    "id": "act-12-5",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.027114197530864196,
+    "mae": 0.07263374328613281,
+    "errors": []
+  },
+  {
+    "id": "act-2-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.027546296296296298,
+    "mae": 0.09044495970010757,
+    "errors": []
+  },
+  {
+    "id": "act-4-24",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.027507716049382715,
+    "mae": 0.09562499821186066,
+    "errors": []
+  },
+  {
+    "id": "act-7-13",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03205246913580247,
+    "mae": 0.14200103282928467,
+    "errors": []
+  },
+  {
+    "id": "act-7-9",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.038564814814814816,
+    "mae": 0.3204629719257355,
+    "errors": []
+  },
+  {
+    "id": "amo-2-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03684413580246913,
+    "mae": 0.6430478692054749,
+    "errors": []
+  },
+  {
+    "id": "amo-4-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03615740740740741,
+    "mae": 0.5292283892631531,
+    "errors": []
+  },
+  {
+    "id": "birth",
+    "eligible": false,
+    "runtime_has_support": false,
+    "changed_fraction": 0.0,
+    "mae": 0.0,
+    "errors": []
+  },
+  {
+    "id": "deu-27-5",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.033726851851851855,
+    "mae": 0.2600771486759186,
+    "errors": []
+  },
+  {
+    "id": "deu-30-11",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03925154320987655,
+    "mae": 0.7160571217536926,
+    "errors": []
+  },
+  {
+    "id": "deu-4-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.036813271604938275,
+    "mae": 0.683297336101532,
+    "errors": []
+  },
+  {
+    "id": "est-2-17",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.028125,
+    "mae": 0.23455503582954407,
+    "errors": []
+  },
+  {
+    "id": "est-5-2",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.030810185185185184,
+    "mae": 0.24507716298103333,
+    "errors": []
+  },
+  {
+    "id": "est-7-6",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.0428858024691358,
+    "mae": 0.3871244788169861,
+    "errors": []
+  },
+  {
+    "id": "est-8-4",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03229166666666667,
+    "mae": 0.2383873462677002,
+    "errors": []
+  },
+  {
+    "id": "exo-17-15",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03418981481481481,
+    "mae": 0.2965097725391388,
+    "errors": []
+  },
+  {
+    "id": "exo-24-4",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.031010802469135804,
+    "mae": 0.1664300411939621,
+    "errors": []
+  },
+  {
+    "id": "exo-32-6",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.026242283950617284,
+    "mae": 0.15170781314373016,
+    "errors": []
+  },
+  {
+    "id": "exo-4-31",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.023240740740740742,
+    "mae": 0.04963991791009903,
+    "errors": []
+  },
+  {
+    "id": "ezk-11-7",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03572530864197531,
+    "mae": 0.3304475247859955,
+    "errors": []
+  },
+  {
+    "id": "ezk-14-21",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03952160493827161,
+    "mae": 0.6833178997039795,
+    "errors": []
+  },
+  {
+    "id": "ezk-17-19",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03627314814814815,
+    "mae": 0.3051028847694397,
+    "errors": []
+  },
+  {
+    "id": "ezk-22-19",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03838734567901234,
+    "mae": 0.46108537912368774,
+    "errors": []
+  },
+  {
+    "id": "ezk-25-6",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03763117283950617,
+    "mae": 0.6082330346107483,
+    "errors": []
+  },
+  {
+    "id": "ezk-26-3",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03516975308641975,
+    "mae": 0.32910752296447754,
+    "errors": []
+  },
+  {
+    "id": "ezk-29-8",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03908950617283951,
+    "mae": 0.6198328137397766,
+    "errors": []
+  },
+  {
+    "id": "ezk-32-3",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.038796296296296294,
+    "mae": 0.4243595600128174,
+    "errors": []
+  },
+  {
+    "id": "ezk-34-10",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03645061728395062,
+    "mae": 0.3190457820892334,
+    "errors": []
+  },
+  {
+    "id": "ezk-35-14",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03679783950617284,
+    "mae": 0.5971939563751221,
+    "errors": []
+  },
+  {
+    "id": "ezk-36-2",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03722222222222222,
+    "mae": 0.4723353981971741,
+    "errors": []
+  },
+  {
+    "id": "ezk-38-10",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03876543209876543,
+    "mae": 0.4001106023788452,
+    "errors": []
+  },
+  {
+    "id": "ezk-45-9",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.037878086419753085,
+    "mae": 0.4094727337360382,
+    "errors": []
+  },
+  {
+    "id": "ezk-46-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.042083333333333334,
+    "mae": 0.6888657212257385,
+    "errors": []
+  },
+  {
+    "id": "ezr-3-2",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.027121913580246914,
+    "mae": 0.10538323223590851,
+    "errors": []
+  },
+  {
+    "id": "gen-1-26",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.0295679012345679,
+    "mae": 0.2567000985145569,
+    "errors": []
+  },
+  {
+    "id": "gen-1-27",
+    "eligible": false,
+    "runtime_has_support": false,
+    "changed_fraction": 0.0,
+    "mae": 0.0,
+    "errors": []
+  },
+  {
+    "id": "gen-12-7",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.027554012345679012,
+    "mae": 0.18375256657600403,
+    "errors": []
+  },
+  {
+    "id": "gen-13-18",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.02803240740740741,
+    "mae": 0.2154398113489151,
+    "errors": []
+  },
+  {
+    "id": "gen-2-17",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.028958333333333332,
+    "mae": 0.16217078268527985,
+    "errors": []
+  },
+  {
+    "id": "gen-2-7",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.0258179012345679,
+    "mae": 0.1766100823879242,
+    "errors": []
+  },
+  {
+    "id": "gen-22-3",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.04675925925925926,
+    "mae": 0.6500848531723022,
+    "errors": []
+  },
+  {
+    "id": "gen-22-6",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03690586419753086,
+    "mae": 0.5554038286209106,
+    "errors": []
+  },
+  {
+    "id": "gen-22-9",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.023387345679012347,
+    "mae": 0.10238683223724365,
+    "errors": []
+  },
+  {
+    "id": "gen-26-25",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.032608024691358026,
+    "mae": 0.24801954627037048,
+    "errors": []
+  },
+  {
+    "id": "gen-29-13",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.02125,
+    "mae": 0.03378600999712944,
+    "errors": []
+  },
+  {
+    "id": "gen-33-4",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.027469135802469135,
+    "mae": 0.09885545074939728,
+    "errors": []
+  },
+  {
+    "id": "gen-35-7",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.0326466049382716,
+    "mae": 0.2639017403125763,
+    "errors": []
+  },
+  {
+    "id": "gen-37-23",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.038564814814814816,
+    "mae": 0.3204629719257355,
+    "errors": []
+  },
+  {
+    "id": "gen-37-3",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.04220679012345679,
+    "mae": 0.6633616089820862,
+    "errors": []
+  },
+  {
+    "id": "gen-4-1",
+    "eligible": false,
+    "runtime_has_support": false,
+    "changed_fraction": 0.0,
+    "mae": 0.0,
+    "errors": []
+  },
+  {
+    "id": "gen-4-10",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.020069444444444445,
+    "mae": 0.03415894880890846,
+    "errors": []
+  },
+  {
+    "id": "gen-45-12",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.032615740740740744,
+    "mae": 0.17361882328987122,
+    "errors": []
+  },
+  {
+    "id": "hag-2-6",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03489969135802469,
+    "mae": 0.313088983297348,
+    "errors": []
+  },
+  {
+    "id": "heb-11-17",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.023317901234567902,
+    "mae": 0.1110905334353447,
+    "errors": []
+  },
+  {
+    "id": "isa-49-7",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03539351851851852,
+    "mae": 0.4428703784942627,
+    "errors": []
+  },
+  {
+    "id": "isa-58-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.037253086419753084,
+    "mae": 0.37999486923217773,
+    "errors": []
+  },
+  {
+    "id": "isa-66-5",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03643518518518519,
+    "mae": 0.4366023540496826,
+    "errors": []
+  },
+  {
+    "id": "isa-7-7",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03747685185185185,
+    "mae": 0.5679938197135925,
+    "errors": []
+  },
+  {
+    "id": "jas-2-21",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.027785493827160494,
+    "mae": 0.12546296417713165,
+    "errors": []
+  },
+  {
+    "id": "jas-5-17",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.02984567901234568,
+    "mae": 0.12607768177986145,
+    "errors": []
+  },
+  {
+    "id": "jdg-21-4",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03371141975308642,
+    "mae": 0.22046296298503876,
+    "errors": []
+  },
+  {
+    "id": "jdg-6-24",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.025910493827160493,
+    "mae": 0.06792695820331573,
+    "errors": []
+  },
+  {
+    "id": "jer-10-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03818672839506173,
+    "mae": 0.4858153164386749,
+    "errors": []
+  },
+  {
+    "id": "jer-14-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.034382716049382714,
+    "mae": 0.1571553498506546,
+    "errors": []
+  },
+  {
+    "id": "jer-18-13",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03594135802469136,
+    "mae": 0.5004012584686279,
+    "errors": []
+  },
+  {
+    "id": "jer-22-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03554783950617284,
+    "mae": 0.37735339999198914,
+    "errors": []
+  },
+  {
+    "id": "jer-30-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03658179012345679,
+    "mae": 0.32114967703819275,
+    "errors": []
+  },
+  {
+    "id": "jer-34-13",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03921296296296296,
+    "mae": 0.6863811612129211,
+    "errors": []
+  },
+  {
+    "id": "jer-46-13",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03501543209876543,
+    "mae": 0.32031121850013733,
+    "errors": []
+  },
+  {
+    "id": "jer-5-14",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03483024691358025,
+    "mae": 0.3324896991252899,
+    "errors": []
+  },
+  {
+    "id": "jer-50-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.0389429012345679,
+    "mae": 0.6707741618156433,
+    "errors": []
+  },
+  {
+    "id": "jhn-20-11",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.031967592592592596,
+    "mae": 0.2461831271648407,
+    "errors": []
+  },
+  {
+    "id": "jhn-20-15",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.028371913580246915,
+    "mae": 0.22139403223991394,
+    "errors": []
+  },
+  {
+    "id": "job-2-8",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.01615740740740741,
+    "mae": 0.07873456925153732,
+    "errors": []
+  },
+  {
+    "id": "job-3-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.016496913580246915,
+    "mae": 0.09208590537309647,
+    "errors": []
+  },
+  {
+    "id": "job-3-11",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.018780864197530864,
+    "mae": 0.11158178746700287,
+    "errors": []
+  },
+  {
+    "id": "job-30-16",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.01580246913580247,
+    "mae": 0.07853652536869049,
+    "errors": []
+  },
+  {
+    "id": "job-30-19",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.016087962962962964,
+    "mae": 0.07826388627290726,
+    "errors": []
+  },
+  {
+    "id": "jon-4-1",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.009783950617283951,
+    "mae": 0.005169752985239029,
+    "errors": []
+  },
+  {
+    "id": "jon-4-6",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.00974537037037037,
+    "mae": 0.005360082257539034,
+    "errors": []
+  },
+  {
+    "id": "jos-23-5",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.038919753086419755,
+    "mae": 0.6445344686508179,
+    "errors": []
+  },
+  {
+    "id": "jos-24-2",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03446759259259259,
+    "mae": 0.4653523564338684,
+    "errors": []
+  },
+  {
+    "id": "jos-8-30",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.030632716049382717,
+    "mae": 0.23264659941196442,
+    "errors": []
+  },
+  {
+    "id": "lev-9-24",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.01720679012345679,
+    "mae": 0.03727623447775841,
+    "errors": []
+  },
+  {
+    "id": "luk-10-30",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.028101851851851854,
+    "mae": 0.15922068059444427,
+    "errors": []
+  },
+  {
+    "id": "luk-10-33",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.02577932098765432,
+    "mae": 0.14406120777130127,
+    "errors": []
+  },
+  {
+    "id": "luk-15-14",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.01682098765432099,
+    "mae": 0.12271604686975479,
+    "errors": []
+  },
+  {
+    "id": "luk-15-20",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.025424382716049382,
+    "mae": 0.050084877759218216,
+    "errors": []
+  },
+  {
+    "id": "luk-19-4",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.030185185185185186,
+    "mae": 0.29312756657600403,
+    "errors": []
+  },
+  {
+    "id": "luk-19-8",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03479938271604938,
+    "mae": 0.34041666984558105,
+    "errors": []
+  },
+  {
+    "id": "luk-24-4",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.028811728395061728,
+    "mae": 0.12311728298664093,
+    "errors": []
+  },
+  {
+    "id": "mat-1-5",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.04302469135802469,
+    "mae": 0.6983410716056824,
+    "errors": []
+  },
+  {
+    "id": "mat-17-6",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.014544753086419754,
+    "mae": 0.01623971201479435,
+    "errors": []
+  },
+  {
+    "id": "neh-8-6",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.01396604938271605,
+    "mae": 0.01507716067135334,
+    "errors": []
+  },
+  {
+    "id": "noah",
+    "eligible": false,
+    "runtime_has_support": false,
+    "changed_fraction": 0.0,
+    "mae": 0.0,
+    "errors": []
+  },
+  {
+    "id": "num-16-22",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.021435185185185186,
+    "mae": 0.030496399849653244,
+    "errors": []
+  },
+  {
+    "id": "num-20-6",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.022955246913580248,
+    "mae": 0.04780864343047142,
+    "errors": []
+  },
+  {
+    "id": "psa-102-3",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.01875,
+    "mae": 0.10641203820705414,
+    "errors": []
+  },
+  {
+    "id": "psa-105-17",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.034791666666666665,
+    "mae": 0.28209105134010315,
+    "errors": []
+  },
+  {
+    "id": "psa-105-23",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03324074074074074,
+    "mae": 0.27054011821746826,
+    "errors": []
+  },
+  {
+    "id": "psa-143-4",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.018117283950617284,
+    "mae": 0.11061470955610275,
+    "errors": []
+  },
+  {
+    "id": "psa-31-9",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.017608024691358026,
+    "mae": 0.08310185372829437,
+    "errors": []
+  },
+  {
+    "id": "psa-38-3",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.015848765432098764,
+    "mae": 0.0783076137304306,
+    "errors": []
+  },
+  {
+    "id": "psa-42-3",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.017800925925925925,
+    "mae": 0.08687499910593033,
+    "errors": []
+  },
+  {
+    "id": "redsea",
+    "eligible": false,
+    "runtime_has_support": false,
+    "changed_fraction": 0.0,
+    "mae": 0.0,
+    "errors": []
+  },
+  {
+    "id": "rev-11-16",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.02281635802469136,
+    "mae": 0.04491255059838295,
+    "errors": []
+  },
+  {
+    "id": "rev-19-4",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.016921296296296295,
+    "mae": 0.03240998089313507,
+    "errors": []
+  },
+  {
+    "id": "rev-5-8",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.021921296296296296,
+    "mae": 0.03751543164253235,
+    "errors": []
+  },
+  {
+    "id": "rev-7-11",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.018341049382716048,
+    "mae": 0.031388889998197556,
+    "errors": []
+  },
+  {
+    "id": "rom-5-12",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.030439814814814815,
+    "mae": 0.3137628734111786,
+    "errors": []
+  },
+  {
+    "id": "rut-1-8",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.04685956790123457,
+    "mae": 0.6821501851081848,
+    "errors": []
+  },
+  {
+    "id": "rut-2-11",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.04349537037037037,
+    "mae": 0.28579989075660706,
+    "errors": []
+  },
+  {
+    "id": "rut-2-15",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.046141975308641975,
+    "mae": 0.5468441247940063,
+    "errors": []
+  },
+  {
+    "id": "rut-2-3",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.03999228395061728,
+    "mae": 0.48907920718193054,
+    "errors": []
+  },
+  {
+    "id": "rut-2-8",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.039205246913580245,
+    "mae": 0.4977494776248932,
+    "errors": []
+  },
+  {
+    "id": "rut-3-9",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.032623456790123455,
+    "mae": 0.2319290190935135,
+    "errors": []
+  },
+  {
+    "id": "rut-4-13",
+    "eligible": true,
+    "runtime_has_support": true,
+    "changed_fraction": 0.04330246913580247,
+    "mae": 0.6022093892097473,
+    "errors": []
+  }
+]

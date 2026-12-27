@@ -1,0 +1,90 @@
+{
+  "status": "PASS_MATCHED_RENDER_GUIDED_DENOISE_AND_IMAGE_DECODE",
+  "resolution": [
+    640,
+    832
+  ],
+  "maximum_spp": 48,
+  "adaptive_min_samples": 16,
+  "raw_sha256": "8f98de97e69faed7487aa8a1a48451bab2fd9d3d7d276e18f5ca87875329d87c",
+  "denoised_sha256": "4f5caf881a53d79715f471da5c27e3ad7630092202db65249926f55b28512a3e",
+  "source_sha256": "a82fe006bce359ad0a9f518bd83c89972338e2720504658472c879ff9ec86f3f",
+  "source_eye_sha256": "ea4143dbd4b052c10ee318b9ad71adf7a84a2b6bceb2e2283563c318f4ae41f6",
+  "geometry_and_gaze": {
+    "eyes": {
+      "L": {
+        "vertices": 6240,
+        "faces": 6144,
+        "iris_diameter_m": 0.0118
+      },
+      "R": {
+        "vertices": 6240,
+        "faces": 6144,
+        "iris_diameter_m": 0.0118
+      }
+    },
+    "gaze": {
+      "L": {
+        "error_deg": 0.0,
+        "turn_deg": 21.774405724926993
+      },
+      "R": {
+        "error_deg": 0.0,
+        "turn_deg": 25.123636795766934
+      }
+    }
+  },
+  "oidn_version": "2.5.1",
+  "oidn_release_sha256": "743c3e2aff8c220d5d70fe6cb970fb3d36f2702d2693c61d1d148e404cf37cd6",
+  "oidn_filter_seconds": 0.6708310000000001,
+  "display_rgb_mean_absolute_difference_raw_denoised": 6.787893295288086,
+  "expression_assets_verified": 10,
+  "cc0_skin_stamp_assets_used_in_hero": false,
+  "visual_verdict": "Cleaner readable eyes and light, no grain, still stylized skin topology and patchy beard/hair. No photoreal or 9.9 claim. Not web-integrated.",
+  "skin_microdetail_module_test": {
+    "status": "PASS_RENDER_AND_IMAGE_DECODE",
+    "resolution": [
+      400,
+      220
+    ],
+    "height_m": 7.5e-05,
+    "strength": 0.75,
+    "both_verified_tiles_loaded": true,
+    "image_sha256": "3ea7e13846bba2d650ceeba258ffd53d13ed5e9eea9c21b0932ac51973f62b76",
+    "limitations": "isolated material spheres, not face, bright lighting"
+  },
+  "clean_variant": {
+    "status": "PASS_RENDER_DENOISE_AND_IMAGE_DECODE",
+    "resolution": [
+      480,
+      624
+    ],
+    "maximum_spp": 32,
+    "same_camera_and_gaze": true,
+    "skin_stamp_height_m": 7.5e-05,
+    "skin_stamp_strength": 0.34,
+    "both_CCO_pore_tiles_loaded": true,
+    "source_sha256": "85e42699cd78c0f6a65a0574f9494ea6e525a842e512aa639bb8434615b86477",
+    "raw_sha256": "67e41bbe8b085f617177a114d009a85d30e5059ab5fc8e567a783311ec1e5e91",
+    "denoised_sha256": "221a865920f1ae02e3e9fd8fbb10793a48a1d7a84e6dd3bcb046164ad9693ba7",
+    "visual_verdict": "Cleaner coherent youthful jaw, no patchy beard, but lower resolution and denoising conceal pores and still synthetic. Useful direction, no matched resolution superiority claim."
+  },
+  "repository_source_sha256": {
+    "eden_r7.py": "6ed3baf3f4c26b97108511528fcefb647a3d44728c399fe94a38c66f0bb8f5a2",
+    "eden_r7_clean.py": "f5b3eeff29d1853e6adc4a92a7647c65b331d02b8a81677c5f405ba09fe7ae3b",
+    "scanned_materials.py": "d0925002d141b061887bf55c250a40b30c1bab25bd9102b408f1017c77fa9b20",
+    "eyes.py": "ea4143dbd4b052c10ee318b9ad71adf7a84a2b6bceb2e2283563c318f4ae41f6"
+  },
+  "repository_source_changes": "Portable relative R4 rig and R6 scan map imports. Source scene render receipt retained; no functional art changes.",
+  "repository_clean_variant_smoke": {
+    "status": "PASS_RENDER_AND_DECODE",
+    "resolution": [
+      160,
+      208
+    ],
+    "spp": 4,
+    "sha256": "b29db8acbfd3475ed5a6ed81e1dd0f20955b0727207f8783a1b83f100714296c",
+    "pore_tile_load_confirmed": true,
+    "scope": "Portable local source smoke; original high quality images separately verified."
+  }
+}

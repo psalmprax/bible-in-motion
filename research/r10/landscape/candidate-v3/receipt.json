@@ -1,0 +1,1692 @@
+{
+  "status": "PASS_RENDER",
+  "asset_counts": {
+    "island_tree_01": 1303928,
+    "island_tree_02": 874494,
+    "fern_02": 4337,
+    "rock_moss_set_01": 33988,
+    "pine_roots": 86788,
+    "moss_01": 204,
+    "grass_medium_02": 7031,
+    "shrub_03": 5905,
+    "shrub_04": 18285,
+    "shrub_sorrel_01": 2844,
+    "island_tree_03": 1708346,
+    "rock_moss_set_02": 30334,
+    "tree_small_02": 1777278
+  },
+  "instance_counts": {
+    "island_tree_01": 9,
+    "island_tree_02": 7,
+    "island_tree_03": 8,
+    "tree_small_02": 6,
+    "rock_moss_set_02": 174,
+    "rock_moss_set_01": 55,
+    "pine_roots": 5,
+    "fern_02": 358,
+    "moss_01": 500,
+    "shrub_04": 103,
+    "grass_medium_02": 516,
+    "shrub_sorrel_01": 32,
+    "shrub_03": 105
+  },
+  "material_audit": {
+    "thin_sheet_masks_rebuilt": 9,
+    "thin_sheet_masks_preserved": 0,
+    "thin_sheet_opaque": 0
+  },
+  "sampled_rock_support": {
+    "count": 229,
+    "max_final_gap_m": -0.022,
+    "max_lowering_m": 0.03281462032640412,
+    "rows": [
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.2634298861919485,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.2634298861919485
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.4152937720508586,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.4152937720508586
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.34521948098672384,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.34521948098672384
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.1252848762248842,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.1252848762248842
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.042478668788263986,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.042478668788263986
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08461067620540186,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08461067620540186
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08531174425215032,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08531174425215032
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.16214589308264793,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.16214589308264793
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.24275127418659947,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.24275127418659947
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.143654651726636,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.143654651726636
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.12594928695897672,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.12594928695897672
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.16708326861212763,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.16708326861212763
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.11225106251135375,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.11225106251135375
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.07796895707237861,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.07796895707237861
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.21107136871304022,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.21107136871304022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09945117569780115,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09945117569780115
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05154530243306199,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05154530243306199
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.041451829305167776,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.041451829305167776
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.002880323121258188,
+        "lowering_m": 0.01911967687874181,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08074824828196459,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08074824828196459
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.005649662751664841,
+        "lowering_m": 0.016350337248335158,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.2696238769018926,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.2696238769018926
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.18648765868316786,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.18648765868316786
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.2642582456051272,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.2642582456051272
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08922067491040195,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08922067491040195
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.17776155731031945,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.17776155731031945
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.044533197344618414,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.044533197344618414
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.23354455375615973,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.23354455375615973
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.27529968807828115,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.27529968807828115
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05111955692060033,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05111955692060033
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.24152301542457744,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.24152301542457744
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09410043711974786,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09410043711974786
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10354012716909161,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10354012716909161
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.24643926355963652,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.24643926355963652
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08559656486622913,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08559656486622913
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10479020275899326,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10479020275899326
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.13402681320389642,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.13402681320389642
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10109708417157093,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10109708417157093
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.2439584166993286,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.2439584166993286
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.4871856135883931,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.4871856135883931
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.21621505966804255,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.21621505966804255
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.40812205973176496,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.40812205973176496
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10219097854548226,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10219097854548226
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.37001976190917696,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.37001976190917696
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.22458575841797995,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.22458575841797995
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.1704024485361852,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.1704024485361852
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.19033647126973724,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.19033647126973724
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.31693042093220025,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.31693042093220025
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08150666612479845,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08150666612479845
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.2605584543918648,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.2605584543918648
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.418007772176357,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.418007772176357
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.37019074879930175,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.37019074879930175
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.39829028638567937,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.39829028638567937
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.2531251116209812,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.2531251116209812
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08300028948023536,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08300028948023536
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.12139536623907071,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.12139536623907071
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.44386244253217616,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.44386244253217616
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.679771733403358,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.679771733403358
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.3676273856971105,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.3676273856971105
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.4500677959359329,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.4500677959359329
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.6169069783668917,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.6169069783668917
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.38764401682085586,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.38764401682085586
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.2380769760035531,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.2380769760035531
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.5161286845901323,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.5161286845901323
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.2590633168742174,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.2590633168742174
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.13735583614946728,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.13735583614946728
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.16830661965358712,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.16830661965358712
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.29201594793851476,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.29201594793851476
+      },
+      {
+        "asset": "rock_moss_set_01",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.1105694470888769,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.1105694470888769
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.004016854155776239,
+        "lowering_m": 0.01798314584422376,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09442209588740358,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09442209588740358
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.04725995855902633,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.04725995855902633
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.15835515394498278,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.15835515394498278
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.028073015217690747,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.028073015217690747
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08518391926572207,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08518391926572207
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.028615975352917787,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.028615975352917787
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.07240630885298771,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.07240630885298771
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.14273791402995883,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.14273791402995883
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09484373345418642,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09484373345418642
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05087727942425621,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05087727942425621
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06529445509134972,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06529445509134972
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08558974384148371,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08558974384148371
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06163296644379998,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06163296644379998
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10715777610358657,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10715777610358657
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08776500089482986,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08776500089482986
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08242309574138382,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08242309574138382
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05742512118472608,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05742512118472608
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09091991180521086,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09091991180521086
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.0523981566651322,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.0523981566651322
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.07216082261595008,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.07216082261595008
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.013093197667053136,
+        "lowering_m": 0.008906802332946863,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.041620420880671694,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.041620420880671694
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.13471009890965124,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.13471009890965124
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.123071627025849,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.123071627025849
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.00582465792515912,
+        "lowering_m": 0.01617534207484088,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10153543280509914,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10153543280509914
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.061277725378023805,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.061277725378023805
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09166322498917046,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09166322498917046
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09949830056818676,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09949830056818676
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08192201597240545,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08192201597240545
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10591987188702072,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10591987188702072
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.010422309029790022,
+        "lowering_m": 0.011577690970209976,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10001856631059092,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10001856631059092
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08079988397582702,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08079988397582702
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05199798293035035,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05199798293035035
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06416632342730669,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06416632342730669
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09080552538051678,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09080552538051678
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.11202154684450327,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.11202154684450327
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.014322305820155083,
+        "lowering_m": 0.0076776941798449155,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.12523996101173235,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.12523996101173235
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05747408430811102,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05747408430811102
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.017163301516620072,
+        "lowering_m": 0.004836698483379927,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.0704430437665361,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.0704430437665361
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.14554946697014268,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.14554946697014268
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08799051620086717,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08799051620086717
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06395274880835933,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06395274880835933
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.046132485068401397,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.046132485068401397
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06024716076627115,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06024716076627115
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.0520634566924436,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.0520634566924436
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.16088648392592594,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.16088648392592594
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.0746497014167396,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.0746497014167396
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.12257246147005646,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.12257246147005646
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06014605957839872,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06014605957839872
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.11808030231031302,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.11808030231031302
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.042425374212752796,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.042425374212752796
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06658973613090913,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06658973613090913
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.0861980399289281,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.0861980399289281
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.041872139458410174,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.041872139458410174
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05157046913506497,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05157046913506497
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06008633793539925,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06008633793539925
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05634922387314176,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05634922387314176
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06404242998477261,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06404242998477261
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09594017576751657,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09594017576751657
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.057482531564172545,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.057482531564172545
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.04415697508860285,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.04415697508860285
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09455488002549375,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09455488002549375
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.005768224277536649,
+        "lowering_m": 0.01623177572246335,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08068443522247826,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08068443522247826
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.02817916352960531,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.02817916352960531
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08063845833182959,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08063845833182959
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.13018359656817352,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.13018359656817352
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.1271223982158363,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.1271223982158363
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.047638468318454,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.047638468318454
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06771725886300167,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06771725886300167
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06925764356083519,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06925764356083519
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.07154295448034753,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.07154295448034753
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.02870963900164336,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.02870963900164336
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05114812220345702,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05114812220345702
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10937980764707574,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10937980764707574
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06177741418980026,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06177741418980026
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.04011151707401872,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.04011151707401872
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09665027284785557,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09665027284785557
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08942042083672846,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08942042083672846
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.045529624593056595,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.045529624593056595
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.11282493454758402,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.11282493454758402
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.03760458537770339,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.03760458537770339
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.060476872479656905,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.060476872479656905
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.14192275992826542,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.14192275992826542
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.029886105291640763,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.029886105291640763
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.13045703304068262,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.13045703304068262
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.12312458844327342,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.12312458844327342
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08872474222267418,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08872474222267418
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06223515895822879,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06223515895822879
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05158654897291676,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05158654897291676
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.16993933194841826,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.16993933194841826
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06545706142235808,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06545706142235808
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08433994696676106,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08433994696676106
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06669755843931377,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06669755843931377
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08763313648707347,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08763313648707347
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08761007222953798,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08761007222953798
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.010034671236722803,
+        "lowering_m": 0.011965328763277196,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.15085512422702252,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.15085512422702252
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09925315163411191,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09925315163411191
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08290567992694547,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08290567992694547
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.04702726962398551,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.04702726962398551
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06521230688605606,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06521230688605606
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06513079185813692,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06513079185813692
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08320061955435408,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08320061955435408
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.07892980816104772,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.07892980816104772
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06460311143507913,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06460311143507913
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08991879536381822,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08991879536381822
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08383660656978098,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08383660656978098
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.13933918580557406,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.13933918580557406
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.04103106668446235,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.04103106668446235
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.003966463617449144,
+        "lowering_m": 0.018033536382550855,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10444797196673183,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10444797196673183
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09759701525520692,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09759701525520692
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.07291399716769195,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.07291399716769195
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09727146893317351,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09727146893317351
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10334184678087416,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10334184678087416
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.04045233795571368,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.04045233795571368
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.02792297548548056,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.02792297548548056
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.0977958150604962,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.0977958150604962
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06907666973365328,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06907666973365328
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09068949051971309,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09068949051971309
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.016331958003446778,
+        "lowering_m": 0.0056680419965532206,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.0392608979061041,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.0392608979061041
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.0903427708995751,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.0903427708995751
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": 0.010814620326404123,
+        "lowering_m": 0.03281462032640412,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05084887349182238,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05084887349182238
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06321966515991487,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06321966515991487
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05968214076970228,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05968214076970228
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06891226468394585,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06891226468394585
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10256642984899622,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10256642984899622
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08938589843174763,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08938589843174763
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08994148634302251,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08994148634302251
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.16089451628619178,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.16089451628619178
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.08675806011262387,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.08675806011262387
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.047578235910850586,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.047578235910850586
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05252107729228772,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05252107729228772
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.046989588937660365,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.046989588937660365
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.11533346742884931,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.11533346742884931
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.07922127347851277,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.07922127347851277
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.07813937170338026,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.07813937170338026
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.09269844794252602,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.09269844794252602
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06517193055791581,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06517193055791581
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.07393014937252188,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.07393014937252188
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.07992185095746285,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.07992185095746285
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06169865092704854,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06169865092704854
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.01190809834369766,
+        "lowering_m": 0.01009190165630234,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.10392786172404342,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.10392786172404342
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06196983826543395,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06196983826543395
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.0968492687791663,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.0968492687791663
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.030209183969698072,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.030209183969698072
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.05717484094411207,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.05717484094411207
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.027442302529932516,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.027442302529932516
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.020972449053964337,
+        "lowering_m": 0.0010275509460356616,
+        "final_min_gap_m": -0.022
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.0888103019966967,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.0888103019966967
+      },
+      {
+        "asset": "rock_moss_set_02",
+        "sampled_vertices": 96,
+        "initial_min_gap_m": -0.06930480495376666,
+        "lowering_m": 0.0,
+        "final_min_gap_m": -0.06930480495376666
+      }
+    ]
+  },
+  "actual_terrain_vertices": 75551,
+  "actual_water_vertices": 30623,
+  "terrain_field_sha256": "7c5f9a637ec6d9e7e907ef17913988b79864747a157b31ed533c4280ee408e0f",
+  "terrain_field_ranges": {
+    "wetness": [
+      0.0,
+      1.0
+    ],
+    "vegetation": [
+      0.0,
+      1.0
+    ],
+    "pebbles": [
+      0.0,
+      1.0
+    ]
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "camera": [
+        -0.23999999463558197,
+        -0.699999988079071,
+        1.2999999523162842
+      ],
+      "water_surface_sha256": "51e9dbd809899979b08555e5e7885a0c33ca748530b196676814cc09b114a4c1",
+      "foam_field_sha256": "e179739b7d8793b1ceaa80b5b5aa7df5a331eae0e2ae013efd4ea7ec0dde8cd9",
+      "render_seconds": 55.556902170181274,
+      "png_sha256": "12e16e8fdc37228eb7828d45108aa4b4af402612f008bd09769533e25f434369"
+    }
+  ],
+  "samples": 24,
+  "resolution": [
+    640,
+    360
+  ],
+  "fps": 24,
+  "shot": "cascade",
+  "limits": [
+    "Source trees are shared static geometry; fern clumps, actual water mesh and procedural advected foam field are time animated; not a hydrodynamic solver.",
+    "HDRI contributes real world illumination and distant dome visibility; central scene uses actual meshes.",
+    "CC0 official assets, no generative video, no audio.",
+    "Offline research render, not integrated in deployed app. No artistic score asserted."
+  ]
+}

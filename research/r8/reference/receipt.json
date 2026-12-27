@@ -1,0 +1,41 @@
+{
+  "status": "PASS_PROFESSIONAL_REFERENCE_RENDER_DENOISE_AND_IMAGE_DECODE",
+  "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "license": "CC-BY 4.0",
+  "source_archive_sha256": "3cbb5a1dd9ffd3ca39edab420a83ea7f7db337b435a78ef27a0c87ff3e6977f7",
+  "source_archive_bytes": 579834421,
+  "asset_is_adam": false,
+  "source_scripts_executed": false,
+  "reference_resolution": [
+    480,
+    480
+  ],
+  "samples": 24,
+  "raw_sha256": "096e84796a2519788ebbd24a5b570b9b431e20811abc208fb1c04560af083f75",
+  "denoised_sha256": "a3433f2b6a22dc31fe7b19b1c1914f3efb6bd1df9724b6aa812092124ceebed3",
+  "oidn_filter_seconds": 0.23856899999999998,
+  "head_base_vertices": 4596,
+  "head_shape_key_count": 66,
+  "source_4k_face_map_count": 10,
+  "migration_warnings": {
+    "attribute_geometry": 24,
+    "invalid_driver": 42
+  },
+  "stat_material_test": {
+    "status": "PASS_RENDER_ALL_3_TEXTURE_CHANNELS_LOADED",
+    "image_sha256": "b80d011cb7c184e59f26b2c68522da539742abd1235d3cd48eca476576bf3e12",
+    "resolution": [
+      400,
+      220
+    ],
+    "normalized_unmeasured_bump_amplitude_m": 5.5e-05
+  },
+  "texture_derivative_manifest_sha256": "d073329f20416ab7de10586fa49fa10ec0b4474074375fd4c2f88189d89c87c1",
+  "limitations": [
+    "source identity retained only in clearly credited independent benchmark",
+    "not matched lighting/identity/pose comparison",
+    "older asset migration warnings; full performance rig not validated",
+    "generic statistical microtexture test on spheres, not face",
+    "no web integration or publishing"
+  ]
+}

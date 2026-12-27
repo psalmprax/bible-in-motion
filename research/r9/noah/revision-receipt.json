@@ -1,0 +1,90 @@
+{
+  "asset_credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "adaptation": "Noah period character study; legally licensed derivative, not original sculpt",
+  "identity_delta_max_m": 0.007980691682401893,
+  "shape_keys_modified": 66,
+  "relief_texture_edits": [
+    {
+      "image": "disp_default",
+      "size": [
+        4096,
+        4096
+      ],
+      "changed_pixels": 1028450
+    },
+    {
+      "image": "shapes-E-F-DEFAULT-DETAIL",
+      "size": [
+        4096,
+        4096
+      ],
+      "changed_pixels": 1028450
+    },
+    {
+      "image": "shapes-A-B-C-D",
+      "size": [
+        4096,
+        4096
+      ],
+      "changed_pixels": 1028450
+    }
+  ],
+  "groom_edits": [
+    {
+      "object": "GEO-einar_beard",
+      "curves": 21970,
+      "method": "root-preserving tip length variation"
+    },
+    {
+      "object": "GEO-einar_beard.messy",
+      "curves": 3889,
+      "method": "root-preserving tip length variation"
+    }
+  ],
+  "period_mantle_vertices": 6960,
+  "period_mantle_faces": 6768,
+  "period_tunic_vertices": 6480,
+  "period_tunic_faces": 6336,
+  "period_hood_vertices": 4361,
+  "period_hood_faces": 4224,
+  "drape_candidate_admitted": true,
+  "scalp_groom_hidden_to_remove_source_specific_forehead_sweep": true,
+  "actual_head_cloth_clearance": {
+    "actual_head_evaluated_vertices": 4596,
+    "tested_near_surface_vertices": 438,
+    "vertices_corrected": 0,
+    "max_projection_mm": 0.0,
+    "minimum_post_projection_near_signed_clearance_mm": 13.859380036592484,
+    "method": "local actual-head mesh nearest triangle + outward normal, not watertight signed volume",
+    "projection_admitted": true
+  },
+  "authored_facial_action_values": {
+    "A_EyebrowRaise_Inner.L": 0.12999999523162842,
+    "A_EyebrowRaise_Inner.R": 0.10000000149011612,
+    "A_UpperEyelid_Up.L": 0.09000000357627869,
+    "A_UpperEyelid_Up.R": 0.07000000029802322,
+    "C_LipsSmile.L": 0.04500000178813934,
+    "C_LipsSmile.R": 0.03500000014901161
+  },
+  "render": [
+    640,
+    832,
+    48
+  ],
+  "source_scripts_executed": false,
+  "status": "PASS_RENDER_DENOISE_AND_IMAGE_DECODE",
+  "resolution": [
+    640,
+    832
+  ],
+  "max_spp": 48,
+  "candidate_drape_sha256": "6465133e9daa250f1353fe50b508720915389715f9ae5d3df421e07b26758764",
+  "hood_drape_receipt_sha256": "3baa30fda358a63cb948325ebccb71d13d80024541cfd39a8b8ca0d3ec8f8831",
+  "raw_sha256": "51273204eb5fd730565e618a28cb70f02845c4e6b67d3e76f2ed7b8b5ad504c1",
+  "denoised_sha256": "493b5a06070aef0954eb303404899885881c5cea7bbf30e8170c1fca65680296",
+  "source_sha256": "aaca45300b2cb96bf597f935d9877a262dd6dd793cfaac1e16f448e59f0af5ed",
+  "oidn_filter_seconds": 0.49193000000000003,
+  "visual_verdict": "More coherent natural bald silhouette and more rounded irregular cloth folds, less chalky complexion; still recognizably source-derived face, somewhat rigid static head cover, simple background and visible tertiary marks. Subjective ~8/10, not 9.5 photoreal. No browser integration.",
+  "source_migrated_rig_fully_validated": false,
+  "cc_by_credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org"
+}

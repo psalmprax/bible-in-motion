@@ -1,0 +1,82 @@
+{
+  "status": "PASS_RENDER",
+  "asset_counts": {
+    "island_tree_01": 1303928,
+    "island_tree_02": 874494,
+    "fern_02": 4337,
+    "rock_moss_set_01": 33988,
+    "pine_roots": 86788,
+    "moss_01": 204,
+    "grass_medium_02": 7031,
+    "shrub_03": 5905,
+    "shrub_04": 18285,
+    "shrub_sorrel_01": 2844,
+    "island_tree_03": 1708346,
+    "rock_moss_set_02": 30334,
+    "tree_small_02": 1777278
+  },
+  "instance_counts": {
+    "island_tree_01": 9,
+    "island_tree_02": 7,
+    "island_tree_03": 8,
+    "tree_small_02": 6,
+    "rock_moss_set_02": 174,
+    "rock_moss_set_01": 55,
+    "pine_roots": 5,
+    "fern_02": 358,
+    "moss_01": 500,
+    "shrub_03": 106,
+    "grass_medium_02": 513,
+    "shrub_sorrel_01": 34,
+    "shrub_04": 103
+  },
+  "material_audit": {
+    "thin_sheet_masks_rebuilt": 9,
+    "thin_sheet_masks_preserved": 0,
+    "thin_sheet_opaque": 0
+  },
+  "actual_terrain_vertices": 75551,
+  "actual_water_vertices": 30623,
+  "terrain_field_sha256": "7c5f9a637ec6d9e7e907ef17913988b79864747a157b31ed533c4280ee408e0f",
+  "terrain_field_ranges": {
+    "wetness": [
+      0.0,
+      1.0
+    ],
+    "vegetation": [
+      0.0,
+      1.0
+    ],
+    "pebbles": [
+      0.0,
+      1.0
+    ]
+  },
+  "frames": [
+    {
+      "frame": 0,
+      "camera": [
+        -0.36000001430511475,
+        0.4000000059604645,
+        1.1699999570846558
+      ],
+      "water_surface_sha256": "51e9dbd809899979b08555e5e7885a0c33ca748530b196676814cc09b114a4c1",
+      "foam_field_sha256": "e179739b7d8793b1ceaa80b5b5aa7df5a331eae0e2ae013efd4ea7ec0dde8cd9",
+      "render_seconds": 170.67243814468384,
+      "png_sha256": "71f373a47a4243baaedb8f2ec8e8d0efddab29beb88e7a6b66d0a1c120909ef5"
+    }
+  ],
+  "samples": 40,
+  "resolution": [
+    960,
+    540
+  ],
+  "fps": 24,
+  "shot": "cascade",
+  "limits": [
+    "Source trees are shared static geometry; fern clumps, actual water mesh and procedural advected foam field are time animated; not a hydrodynamic solver.",
+    "HDRI contributes real world illumination and distant dome visibility; central scene uses actual meshes.",
+    "CC0 official assets, no generative video, no audio.",
+    "Offline research render, not integrated in deployed app. No artistic score asserted."
+  ]
+}

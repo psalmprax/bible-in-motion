@@ -1,0 +1,36 @@
+{
+  "resolution": [
+    640,
+    360
+  ],
+  "image_sha256": "1b50a1146ac68a29e82da916028db98f2cf5a11320e54df1d6263691708a508a",
+  "mean_luma": 0.30274565708401413,
+  "p05_luma": 0.10082823529411765,
+  "p95_luma": 0.6447000784313724,
+  "dark_fraction_below_3percent": 0.007000868055555555,
+  "bright_fraction_above_97percent": 0.0006684027777777777,
+  "green_dominance_average": 0.00956430419389978,
+  "engineering_checks": {
+    "actual_render": true,
+    "resolution_matches": true,
+    "uses_verified_3d_asset_groups": true,
+    "terrain_and_water_geometry_recorded": true
+  },
+  "artistic_review": {
+    "independent_score": null,
+    "target_minimum": 9.5,
+    "status": "RESEARCH_NOT_APPROVED",
+    "note": "R10 V1: true larger waterfall and more complex shoreline, physically layered shader, better view depth. Still stylized exposed soil and stone shapes, repetitive canopy; around 7.3/10 subjective research preview, not production quality.",
+    "review_dimensions": [
+      "composition",
+      "light and color",
+      "physically believable surfaces and water",
+      "botanical depth and scale",
+      "story fidelity",
+      "motion and temporal stability",
+      "character performance where present",
+      "device and delivery quality"
+    ]
+  },
+  "production_replacement": false
+}

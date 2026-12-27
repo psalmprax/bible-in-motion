@@ -1,0 +1,1470 @@
+{
+  "version": 1,
+  "source_candidate_count": 73,
+  "storyboards_proposed": 73,
+  "garden_or_river_priority": 25,
+  "approved_replacements": 0,
+  "rows": [
+    {
+      "scene_id": "gen-1-26",
+      "actor": "adam",
+      "existing_location": "garden_eve",
+      "reference": "And God said, Let us make man in our image, after our likeness …",
+      "direction": "eden_creation",
+      "shot_proposal": "Low wide frame, unfinished garden through foreground leaves; human presence implied by silhouette, no visible depiction of God.",
+      "story_gate": "creation context; no added physical claims",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-1-27",
+      "actor": "adameve",
+      "existing_location": "garden_eve",
+      "reference": "So God created man in his own image, in the image of God created he him; male and female created he them.",
+      "direction": "eden_creation",
+      "shot_proposal": "Two human silhouettes with distinct upright posture in a bright clearing, framed respectfully with foliage and period-neutral coverage.",
+      "story_gate": "both people clearly identifiable; respectful framing",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-2-7",
+      "actor": "adam",
+      "existing_location": "garden_eve",
+      "reference": "And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life …",
+      "direction": "eden_creation",
+      "shot_proposal": "Macro of soil and a human hand, then a breathing-character close-up; use moist soil PBR and soft morning light.",
+      "story_gate": "birth-of-life visual metaphor; human actor required",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-2-17",
+      "actor": "adam",
+      "existing_location": "garden_eve",
+      "reference": "But of the tree of the knowledge of good and evil, thou shalt not eat of it …",
+      "direction": "eden_tree",
+      "shot_proposal": "Distinctive fruit-bearing tree in a garden clearing; restrained push-in on the fruit, actor receives instruction off-camera.",
+      "story_gate": "ban and tree are the story focus; no invented fruit species",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-2-22",
+      "actor": "adameve",
+      "existing_location": "garden_eve",
+      "reference": "And the rib, which the LORD God had taken from man, made he a woman, and brought her unto the man.",
+      "direction": "eden_creation",
+      "shot_proposal": "Two-person reveal in soft garden light; frame faces and reaction, with modest foliage or fabric occlusion.",
+      "story_gate": "respectful presentation; both actors and blocking",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-3-8",
+      "actor": "adameve",
+      "existing_location": "garden_eve",
+      "reference": "And they heard the voice of the LORD God walking in the garden in the cool of the day …",
+      "direction": "eden_tree",
+      "shot_proposal": "Blue-gold evening, tense movement behind trunks; camera holds back from hiding figures.",
+      "story_gate": "heard voice and human reaction; no visible depiction of God",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-3-11",
+      "actor": "adameve",
+      "existing_location": "garden_eve",
+      "reference": "And he said, Who told thee that thou wast naked? Hast thou eaten of the tree …",
+      "direction": "eden_tree",
+      "shot_proposal": "Low-key dappled light, hesitant human eyeline and listening posture behind greenery.",
+      "story_gate": "question and response; no explicit nudity",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-4-1",
+      "actor": "adameve",
+      "existing_location": "pasture_dawn",
+      "reference": "And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the LORD.",
+      "direction": "family_homestead",
+      "shot_proposal": "Quiet family interior or shaded homestead with newborn Cain; gentle close faces, pasture only as exterior establishing context.",
+      "story_gate": "newborn and family context; no field-only loop",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-4-3",
+      "actor": "caingift",
+      "existing_location": "pasture_dawn",
+      "reference": "And in process of time it came to pass, that Cain brought of the fruit of the ground an offering unto the LORD.",
+      "direction": "early_offering",
+      "shot_proposal": "Close crop offering to rough stone altar at dawn; rack focus from produce to Cain and gesture.",
+      "story_gate": "fruit of the ground, Cain and altar",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-4-4",
+      "actor": "abelgift",
+      "existing_location": "pasture_dawn",
+      "reference": "And Abel, he also brought of the firstlings of his flock and of the fat thereof.",
+      "direction": "early_offering",
+      "shot_proposal": "Abel approaches altar with firstlings; wide silhouette of flock at sunrise, close respectful offering framing.",
+      "story_gate": "Abel, flock and offering; animal rig",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-4-5",
+      "actor": "cainface",
+      "existing_location": "pasture_dawn",
+      "reference": "But unto Cain and to his offering he had not respect. And Cain was very wroth, and his countenance fell.",
+      "direction": "early_offering",
+      "shot_proposal": "Close on Cain’s downcast expression in cooling light; hold altar and foreground grain as continuity props.",
+      "story_gate": "face and posture communicate rejection",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-4-8",
+      "actor": "cainabel",
+      "existing_location": "pasture_day",
+      "reference": "And Cain talked with Abel his brother: and it came to pass, when they were in the field …",
+      "direction": "field_encounter",
+      "shot_proposal": "Two figures across isolated field, tense distance then cut away before violence.",
+      "story_gate": "Cain and Abel confrontation; non-graphic",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-4-10",
+      "actor": "abeldown",
+      "existing_location": "pasture_dawn",
+      "reference": "And he said, What hast thou done? the voice of thy brother's blood crieth unto me from the ground.",
+      "direction": "field_aftermath",
+      "shot_proposal": "Quiet field with disturbed earth; Cain’s listening face and empty landscape.",
+      "story_gate": "no visible God or graphic injury",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-5-1",
+      "actor": "adameve",
+      "existing_location": "garden_day",
+      "reference": "This is the book of the generations of Adam. In the day that God created man, in the likeness of God made he him;",
+      "direction": "eden_genealogy",
+      "shot_proposal": "Slow wide clearing transitioning to a close portrait of Adam; avoid generic scene-loop substitution.",
+      "story_gate": "genealogical textual prologue; portrait or cutaway",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-8-20",
+      "actor": "noahpray",
+      "existing_location": "field_day",
+      "reference": "And Noah builded an altar unto the LORD; and took of every clean beast, and of every clean fowl …",
+      "direction": "post_flood_altar",
+      "shot_proposal": "Weathered post-flood ground, Noah and stone altar, atmospheric smoke with correct contact lighting.",
+      "story_gate": "altar and Noah; animals need distinct rigs",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-9-13",
+      "actor": "noahrainbow",
+      "existing_location": "field_day",
+      "reference": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.",
+      "direction": "post_flood_covenant",
+      "shot_proposal": "Wide wet landscape with credible atmospheric rainbow behind receding cloud; no printed arc overlay.",
+      "story_gate": "rainbow, cloud and covenant; optical review",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-30-25",
+      "actor": "askfather",
+      "existing_location": "pasture_day",
+      "reference": "And it came to pass, when Rachel had born Joseph, that Jacob said unto Laban, Send me away …",
+      "direction": "pastoral_dialogue",
+      "shot_proposal": "Two-character dialogue at pastoral camp; tents, animal silhouettes, Jacob and Laban identifiable.",
+      "story_gate": "departure request; dialogue rather than generic flock motion",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "gen-30-30",
+      "actor": "askfather",
+      "existing_location": "pasture_day",
+      "reference": "For it was little which thou hadst before I came, and it is now increased unto a multitude …",
+      "direction": "pastoral_dialogue",
+      "shot_proposal": "Track across herd then cut to Jacob speaking; distinct flock density indicates growth without implying numeric count.",
+      "story_gate": "Jacob and Laban continuity; animal gait",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jdg-6-24",
+      "actor": "elijahpray",
+      "existing_location": "pasture_dawn",
+      "reference": "Then Gideon built an altar there unto the LORD, and called it Jehovah-shalom …",
+      "direction": "altar_scene",
+      "shot_proposal": "Gideon builds low stone altar, dawn shaft lands on rough surface; close hand placement.",
+      "story_gate": "altar and Gideon; label Jehovah-shalom in text only",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "rut-2-3",
+      "actor": "glean",
+      "existing_location": "field_day",
+      "reference": "And she went, and came, and gleaned in the field after the reapers …",
+      "direction": "harvest_field",
+      "shot_proposal": "Wide layered barley field, group reapers in background, Ruth bends to glean, close hands and stalks.",
+      "story_gate": "Ruth gleaning; crop geometry and contact",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "rut-2-8",
+      "actor": "boazruth",
+      "existing_location": "field_day",
+      "reference": "Then said Boaz unto Ruth, Hearest thou not, my daughter? Go not to glean in another field …",
+      "direction": "harvest_dialogue",
+      "shot_proposal": "Boaz and Ruth face one another among reapers; medium shot, respectful distance and steady eyelines.",
+      "story_gate": "Boaz and Ruth dialogue; character continuity",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "rut-2-11",
+      "actor": "boazruth",
+      "existing_location": "field_eve",
+      "reference": "And Boaz answered and said unto her, It hath fully been shewed me …",
+      "direction": "harvest_dialogue",
+      "shot_proposal": "Evening reverse angle of Boaz explaining; warm edge light, reaction close-up on Ruth.",
+      "story_gate": "speech and reaction; no generic repeated gesture",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "rut-2-15",
+      "actor": "glean",
+      "existing_location": "field_day",
+      "reference": "And when she was risen up to glean, Boaz commanded his young men, saying, Let her glean even among the sheaves …",
+      "direction": "harvest_field",
+      "shot_proposal": "Boaz instructs reapers, Ruth works in separate foreground; use distinct group blocking.",
+      "story_gate": "permission to glean; coordinated crowd",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "rut-3-9",
+      "actor": "boazruth",
+      "existing_location": "field_night",
+      "reference": "And he said, Who art thou? And she answered, I am Ruth thine handmaid …",
+      "direction": "threshing_floor",
+      "shot_proposal": "Low-light threshing floor with grain bedding, Ruth and Boaz in modest dialogue; careful shadow detail.",
+      "story_gate": "night and threshing floor; respectful narrative",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "1sa-8-14",
+      "actor": "elijahcall",
+      "existing_location": "field_day",
+      "reference": "And he will take your fields, and your vineyards, and your oliveyards, even the best of them …",
+      "direction": "warning_cutaway",
+      "shot_proposal": "Speaker framed with illustrative short vistas of cultivated fields, vineyards and olive trees.",
+      "story_gate": "specific agricultural holdings; not single generic pasture",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "1sa-14-35",
+      "actor": "elijahpray",
+      "existing_location": "field_eve",
+      "reference": "And Saul built an altar unto the LORD: the same was the first altar that he built unto the LORD.",
+      "direction": "altar_scene",
+      "shot_proposal": "Saul stands at stone altar in evening; shot follows a placed stone and hands.",
+      "story_gate": "Saul and first altar; accurate prop",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "1sa-15-22",
+      "actor": "saymoses",
+      "existing_location": "field_day",
+      "reference": "And Samuel said, Hath the LORD as great delight in burnt offerings and sacrifices …",
+      "direction": "prophetic_dialogue",
+      "shot_proposal": "Medium close Samuel addresses Saul, altar appears in background as context.",
+      "story_gate": "obedience versus sacrifice dialogue; identities",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "1ki-21-20",
+      "actor": "elijahcall",
+      "existing_location": "field_eve",
+      "reference": "And Ahab said to Elijah, Hast thou found me, O mine enemy? And he answered, I have found thee …",
+      "direction": "vineyard_encounter",
+      "shot_proposal": "Ahab and Elijah confront each other beside low vines and stone walls; hold dramatic distance.",
+      "story_gate": "Naboth vineyard context; vineyard assets",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "isa-7-7",
+      "actor": "sayold",
+      "existing_location": "pasture_day",
+      "reference": "Thus saith the Lord GOD, It shall not stand, neither shall it come to pass.",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Portrait of prophet with listeners; exterior backdrop subdued, no literal battle reenactment.",
+      "story_gate": "oracle context; no invented event",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "isa-30-15",
+      "actor": "sayisaiah",
+      "existing_location": "field_eve",
+      "reference": "For thus saith the Lord GOD, the Holy One of Israel; In returning and rest shall ye be saved …",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Reflective still poses and quiet wind through muted plants, preserve text and speaker.",
+      "story_gate": "return/rest oracle, illustrative mood",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "isa-42-18",
+      "actor": "sayisaiah",
+      "existing_location": "garden_day",
+      "reference": "Hear, ye deaf; and look, ye blind, that ye may see.",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Hold speaker and attentive listeners; foliage may be used for visual texture only, not a literal Eden location.",
+      "story_gate": "speech location unspecified; illustrative only",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "isa-47-8",
+      "actor": "sayisaiah",
+      "existing_location": "pasture_day",
+      "reference": "Therefore hear now this, thou that art given to pleasures, that dwellest carelessly, that sayest in thine heart …",
+      "direction": "city_oracle",
+      "shot_proposal": "Distant rich city and seated figure as restrained symbolic imagery; no generic lush pasture.",
+      "story_gate": "Babylon oracle context, city build",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "isa-52-3",
+      "actor": "sayisaiah",
+      "existing_location": "field_eve",
+      "reference": "For thus saith the LORD, Ye have sold yourselves for nought; and ye shall be redeemed without money.",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Close worn hands opening, speaker and text retained; urban context rather than a literal field transaction.",
+      "story_gate": "redemption metaphor; distinguish illustration",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "isa-58-1",
+      "actor": "saywide",
+      "existing_location": "garden_day",
+      "reference": "Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression …",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Medium close-up of prophet addressing listeners, emphatic gesture with controlled camera advance.",
+      "story_gate": "prophetic proclamation, not a literal garden narrative",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jer-13-9",
+      "actor": "sayyoung",
+      "existing_location": "field_eve",
+      "reference": "Thus saith the LORD, After this manner will I mar the pride of Judah, and the great pride of Jerusalem.",
+      "direction": "prophetic_oracle",
+      "shot_proposal": "Speaker and weathered fabric symbolic insert; Jerusalem backdrop only where appropriate.",
+      "story_gate": "pride metaphor; optional cloth prop",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jer-26-2",
+      "actor": "sayyoung",
+      "existing_location": "field_eve",
+      "reference": "Thus saith the LORD; Stand in the court of the LORD'S house, and speak unto all the cities of Judah …",
+      "direction": "temple_court",
+      "shot_proposal": "Temple courtyard, stone paved floor and listeners; use vegetation only beyond courtyard.",
+      "story_gate": "court of the Lord’s house; architecture required",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jer-40-1",
+      "actor": "saywarn",
+      "existing_location": "field_eve",
+      "reference": "The word that came to Jeremiah from the LORD …",
+      "direction": "historical_context",
+      "shot_proposal": "Road and subdued historical backdrop with Jeremiah, grounded costume and expression.",
+      "story_gate": "narrative context; no assumed field location",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "ezk-5-5",
+      "actor": "sayezekiel",
+      "existing_location": "river_day",
+      "reference": "Thus saith the Lord GOD; This is Jerusalem …",
+      "direction": "jerusalem_context",
+      "shot_proposal": "Begin with city silhouette and stone walls, using terrain only where appropriate; no tropical river substitute.",
+      "story_gate": "Jerusalem architecture is essential",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "ezk-16-36",
+      "actor": "sayezekiel",
+      "existing_location": "river_day",
+      "reference": "Thus saith the Lord GOD; Because thy filthiness was poured out …",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Restrained close speaker and symbolic cutaway; avoid explicit imagery; river material only where geographically justified.",
+      "story_gate": "judgment oracle, symbolic imagery",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "ezk-21-24",
+      "actor": "sayezekiel",
+      "existing_location": "shore_eve",
+      "reference": "Therefore thus saith the Lord GOD; Because ye have made your iniquity to be remembered …",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Speaker with restrained symbolic composition; no literal shoreline event asserted.",
+      "story_gate": "oracle context; keep metaphor separate",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "ezk-24-6",
+      "actor": "sayezekiel",
+      "existing_location": "river_day",
+      "reference": "Wherefore thus saith the Lord GOD; Woe to the bloody city, to the pot whose scum is therein …",
+      "direction": "judgment_parable",
+      "shot_proposal": "A weathered cooking pot and urban stone texture; use the existing spoken scene and preserve exact metaphor.",
+      "story_gate": "pot and city imagery; actual prop needed",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "ezk-32-3",
+      "actor": "sayold",
+      "existing_location": "river_day",
+      "reference": "Thus saith the Lord GOD; I will therefore spread out my net over thee with a company of many people …",
+      "direction": "river_parable",
+      "shot_proposal": "Wide riverbank with mesh net entering composition; keep speaker and symbolic imagery distinct.",
+      "story_gate": "net metaphor; do not imply literal event",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "ezk-35-14",
+      "actor": "sayold",
+      "existing_location": "shore_eve",
+      "reference": "Thus saith the Lord GOD; When the whole earth rejoiceth, I will make thee desolate.",
+      "direction": "desolate_land",
+      "shot_proposal": "Barren rocky landscape, distant hills and restrained haze, speaker/text remain central.",
+      "story_gate": "desolation imagery; no bright Eden backdrop",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "ezk-38-10",
+      "actor": "sayold",
+      "existing_location": "river_day",
+      "reference": "Thus saith the Lord GOD; It shall also come to pass, that at the same time shall things come into thy mind …",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Contemplative portrait with distant landscape silhouette; no new battlefield narrative.",
+      "story_gate": "prophetic speech rather than literal river scene",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "hos-4-1",
+      "actor": "saywarn",
+      "existing_location": "field_day",
+      "reference": "Hear the word of the LORD, ye children of Israel …",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Prophet addresses group, subtle landscape beyond; close reactions distinguish listeners.",
+      "story_gate": "oracle and audience",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jol-1-1",
+      "actor": "saykush",
+      "existing_location": "field_eve",
+      "reference": "The word of the LORD that came to Joel the son of Pethuel.",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Portrait of Joel introducing prophecy, evening sky and restrained vegetation only as backdrop.",
+      "story_gate": "introductory text; no invented event",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "amo-1-3",
+      "actor": "saywarn",
+      "existing_location": "pasture_day",
+      "reference": "Thus saith the LORD; For three transgressions of Damascus, and for four …",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Speaker near rocky highland with distant city symbolic cutaway; distinguish speech from scene.",
+      "story_gate": "Damascus oracle, not literal field",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "amo-8-4",
+      "actor": "saywarn",
+      "existing_location": "pasture_day",
+      "reference": "Hear this, O ye that swallow up the needy, even to make the poor of the land to fail,",
+      "direction": "market_oracle",
+      "shot_proposal": "Speaker near village and visible measuring baskets as illustrative commerce props.",
+      "story_gate": "warning to exploiters; context distinct from pasture",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jon-4-6",
+      "actor": "gourd",
+      "existing_location": "field_day",
+      "reference": "And the LORD God prepared a gourd, and made it to come up over Jonah, that it might be a shadow over his head …",
+      "direction": "shade_gourd",
+      "shot_proposal": "Jonah seated under broad-leaf shading plant, sun-to-shadow transition and natural leaf movement.",
+      "story_gate": "gourd as shade; no unsupported precise species",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "zec-9-12",
+      "actor": "sayisaiah",
+      "existing_location": "field_eve",
+      "reference": "Turn you to the strong hold, ye prisoners of hope: even to day do I declare that I will render double unto thee;",
+      "direction": "prophetic_cutaway",
+      "shot_proposal": "Stone stronghold in distance at warm evening, speaker and text remain central.",
+      "story_gate": "stronghold imagery and promise",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "zec-11-4",
+      "actor": "sayyoung",
+      "existing_location": "river_day",
+      "reference": "Thus saith the LORD my God; Feed the flock of the slaughter;",
+      "direction": "shepherd_scene",
+      "shot_proposal": "Open grazing ground with flock and shepherd; lens follows animal movement instead of repeating Eden trees.",
+      "story_gate": "flock and shepherd; animal rig and pasture required",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "mat-14-19",
+      "actor": "breadbreak",
+      "existing_location": "pasture_dawn",
+      "reference": "And he commanded the multitude to sit down on the grass, and took the five loaves, and the two fishes …",
+      "direction": "crowd_feeding",
+      "shot_proposal": "Layered seated crowd on grass, Jesus foreground with loaves and fish; show distribution in smaller groups.",
+      "story_gate": "five loaves/two fish; crowd and food interactions",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "mat-15-36",
+      "actor": "breadbreak",
+      "existing_location": "pasture_day",
+      "reference": "And he took the seven loaves and the fishes, and gave thanks, and brake them, and gave to his disciples …",
+      "direction": "crowd_feeding",
+      "shot_proposal": "Separate hillside and crowd continuity, close blessing then distribution; distinct seven-loaf props.",
+      "story_gate": "seven loaves and fish; do not reuse five-loaf props",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "mat-19-4",
+      "actor": "adameve",
+      "existing_location": "garden_day",
+      "reference": "And he answered and said unto them, Have ye not read …",
+      "direction": "teaching_flashback",
+      "shot_proposal": "Teacher in dialogue; creation imagery as explicit cutaway only, not a relocation of Jesus into Eden.",
+      "story_gate": "speaker continuity; distinguish flashback",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "mrk-1-22",
+      "actor": "crowdawe",
+      "existing_location": "river_day",
+      "reference": "And they were astonished at his doctrine: for he taught them as one that had authority, and not as the scribes.",
+      "direction": "teaching_scene",
+      "shot_proposal": "Synagogue interior with listeners reacting, soft window light; use natural assets only for exterior establishing cut.",
+      "story_gate": "context is teaching in synagogue; interior build needed",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "mrk-6-41",
+      "actor": "breadbreak",
+      "existing_location": "pasture_dawn",
+      "reference": "And when he had taken the five loaves and the two fishes, he looked up to heaven, and blessed …",
+      "direction": "crowd_feeding",
+      "shot_proposal": "Focus blessing upward eyeline, bread breaking and disciples receiving; separate shot from Matthew.",
+      "story_gate": "five loaves/two fish and disciples",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "mrk-8-6",
+      "actor": "breadbreak",
+      "existing_location": "pasture_day",
+      "reference": "And he commanded the people to sit down on the ground: and he took the seven loaves, and gave thanks, and brake …",
+      "direction": "crowd_feeding",
+      "shot_proposal": "Ground-seated crowd in a separate setting, seven loaves; action framed on giving thanks.",
+      "story_gate": "seven loaves and distribution",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "mrk-10-6",
+      "actor": "adameve",
+      "existing_location": "garden_day",
+      "reference": "But from the beginning of the creation God made them male and female.",
+      "direction": "teaching_flashback",
+      "shot_proposal": "Teacher and audience; short creation flashback composed distinctly from present speech.",
+      "story_gate": "speaker context; flashback clearly marked",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "luk-5-26",
+      "actor": "crowdawe",
+      "existing_location": "shore_eve",
+      "reference": "And they were all amazed, and they glorified God, and were filled with fear, saying …",
+      "direction": "healing_reaction",
+      "shot_proposal": "Interior or courtyard audience reacts, visible amazement and praise; shoreline cutaway only if illustrative.",
+      "story_gate": "context is healing and reaction, no literal shore event",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "luk-9-16",
+      "actor": "breadbreak",
+      "existing_location": "pasture_day",
+      "reference": "Then he took the five loaves and the two fishes, and looking up to heaven, he blessed them, and brake …",
+      "direction": "crowd_feeding",
+      "shot_proposal": "Over-shoulder blessing, disciples and crowd rising in frame; five loaves/two fish.",
+      "story_gate": "blessing and distribution; separate action",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "luk-24-4",
+      "actor": "emptytomb",
+      "existing_location": "garden_eve",
+      "reference": "And it came to pass, as they were much perplexed thereabout, behold, two men stood by them in shining garments:",
+      "direction": "tomb_garden",
+      "shot_proposal": "Tomb interior/threshold and two luminous figures; garden plants around stone exterior, reaction close-ups.",
+      "story_gate": "stone tomb and two figures essential",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jhn-1-47",
+      "actor": "jyoung",
+      "existing_location": "river_day",
+      "reference": "Jesus saw Nathanael coming to him, and saith of him, Behold an Israelite indeed, in whom is no guile!",
+      "direction": "teaching_scene",
+      "shot_proposal": "Two-person meeting and recognition shot; subdued courtyard or landscape background, no invented river event.",
+      "story_gate": "Jesus and Nathanael identity and eyelines",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jhn-6-11",
+      "actor": "breadbreak",
+      "existing_location": "shore_day",
+      "reference": "And Jesus took the loaves; and when he had given thanks, he distributed to the disciples …",
+      "direction": "crowd_feeding",
+      "shot_proposal": "Close passing bread between hands in seated crowd, open terrain behind.",
+      "story_gate": "distribution after thanksgiving; object contact",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jhn-20-11",
+      "actor": "emptytomb",
+      "existing_location": "field_day",
+      "reference": "But Mary stood without at the sepulchre weeping: and as she wept, she stooped down, and looked into the sepulchre,",
+      "direction": "tomb_garden",
+      "shot_proposal": "Mary beside rock tomb opening, tearful face and downward gaze, stone-shadow detail.",
+      "story_gate": "tomb and grief, not field loop",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jhn-20-15",
+      "actor": "emptytomb",
+      "existing_location": "field_day",
+      "reference": "Jesus saith unto her, Woman, why weepest thou? whom seekest thou? She, supposing him to be the gardener …",
+      "direction": "tomb_garden",
+      "shot_proposal": "Shot/reverse-shot of Mary and Jesus at garden tomb; preserve recognition sequence and eyelines.",
+      "story_gate": "Mary initially supposes gardener; identities",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jhn-21-15",
+      "actor": "jpeter",
+      "existing_location": "shore_eve",
+      "reference": "So when they had dined, Jesus saith to Simon Peter, Simon, son of Jonas, lovest thou me more than these?",
+      "direction": "shore_meal",
+      "shot_proposal": "Low morning shore composition after meal, Jesus and Peter dialogue near water and meal remains.",
+      "story_gate": "meal and dialogue; shore-specific water and props",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "rom-5-12",
+      "actor": "adam",
+      "existing_location": "garden_eve",
+      "reference": "Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men …",
+      "direction": "epistle_cutaway",
+      "shot_proposal": "Letter/speaker or reader frame, then symbolic shadow crossing Eden ground; transition back to textual context.",
+      "story_gate": "theological argument; visual metaphor identified",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "1co-15-22",
+      "actor": "adam",
+      "existing_location": "garden_eve",
+      "reference": "For as in Adam all die, even so in Christ shall all be made alive.",
+      "direction": "epistle_cutaway",
+      "shot_proposal": "Contrast shadowed garden image with hopeful light, preserve voice/text as epistle rather than reenactment.",
+      "story_gate": "Adam/Christ comparison without invented event",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "eph-5-31",
+      "actor": "adameve",
+      "existing_location": "garden_day",
+      "reference": "For this cause shall a man leave his father and mother, and shall be joined unto his wife …",
+      "direction": "epistle_cutaway",
+      "shot_proposal": "Two people walking in modest, respectful medium-wide composition as symbolic union; preserve epistle context.",
+      "story_gate": "marriage metaphor; no invented named characters",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "1ti-2-13",
+      "actor": "adameve",
+      "existing_location": "garden_eve",
+      "reference": "For Adam was first formed, then Eve.",
+      "direction": "epistle_cutaway",
+      "shot_proposal": "Ordered creation cutaway expressed through two separately introduced silhouettes, then return to teaching context.",
+      "story_gate": "sequence referenced in epistle; cutaway not literal setting",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "heb-11-4",
+      "actor": "abelgift",
+      "existing_location": "pasture_dawn",
+      "reference": "By faith Abel offered unto God a more excellent sacrifice than Cain …",
+      "direction": "epistle_cutaway",
+      "shot_proposal": "Epistle reading with distinct Abel offering cutaway, focus on altar and symbolic acceptance.",
+      "story_gate": "faith comparison; not new narrative event",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "1jn-3-12",
+      "actor": "cainstrike",
+      "existing_location": "field_eve",
+      "reference": "Not as Cain, who was of that wicked one, and slew his brother. And wherefore slew he him?",
+      "direction": "epistle_cutaway",
+      "shot_proposal": "Letter context, brief non-graphic Cain/Abel silhouette cutaway with tense spacing.",
+      "story_gate": "comparison in epistle; no graphic injury",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    },
+    {
+      "scene_id": "jud-1-11",
+      "actor": "cainface",
+      "existing_location": "pasture_dawn",
+      "reference": "Woe unto them! for they have gone in the way of Cain, and ran greedily after the error of Balaam for reward …",
+      "direction": "epistle_cutaway",
+      "shot_proposal": "Reader/speaker with brief symbolic paths through barren land, retain warning in narration.",
+      "story_gate": "references Cain, Balaam, Core; not literal pasture",
+      "requirements": [
+        "exact_shot_render",
+        "story_review",
+        "asset_rights",
+        "motion_check",
+        "independent_visual_score_at_least_9_5",
+        "reviewer_approval"
+      ],
+      "gate_evidence": {},
+      "state": "storyboard_proposed",
+      "production_route": "existing"
+    }
+  ],
+  "limit": "These are plans, not finished visual scenes. Shared geometry does not authorize promotion."
+}

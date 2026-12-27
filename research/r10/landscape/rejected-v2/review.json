@@ -1,0 +1,36 @@
+{
+  "resolution": [
+    960,
+    540
+  ],
+  "image_sha256": "bc28459542af897dd8e0c8456de04c3d7bf8904d6fa145ac1ffd792b65935d92",
+  "mean_luma": 0.3660088251512951,
+  "p05_luma": 0.13834039215686275,
+  "p95_luma": 0.7362533333333334,
+  "dark_fraction_below_3percent": 0.0002025462962962963,
+  "bright_fraction_above_97percent": 0.003780864197530864,
+  "green_dominance_average": 0.006691532014040184,
+  "engineering_checks": {
+    "actual_render": true,
+    "resolution_matches": true,
+    "uses_verified_3d_asset_groups": true,
+    "terrain_and_water_geometry_recorded": true
+  },
+  "artistic_review": {
+    "independent_score": null,
+    "target_minimum": 9.5,
+    "status": "RESEARCH_NOT_APPROVED",
+    "note": "Rejected R10 close 960x540 cascade: actual under-supported stones visibly appear floating above the water surface. The framing gives a useful close-up of this defect; no quality promotion. V3 places rocks at terrain height and samples actual transformed low vertices for support.",
+    "review_dimensions": [
+      "composition",
+      "light and color",
+      "physically believable surfaces and water",
+      "botanical depth and scale",
+      "story fidelity",
+      "motion and temporal stability",
+      "character performance where present",
+      "device and delivery quality"
+    ]
+  },
+  "production_replacement": false
+}

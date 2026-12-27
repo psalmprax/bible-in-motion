@@ -1,0 +1,7 @@
+# R9 Noah – licensed native performance and costume development
+
+Source and attribution: Einar Rig (CC-BY) Blender Foundation | studio.blender.org. The character is a licensed adaptation, not an original independent sculpt. Exact original archive hash and source URLs, change logs, texture and CC0 scenery provenance, license text, binary source and denoising instructions are in the source ZIP. It does not redistribute the upstream asset archives.
+
+The separately rendered one-second silent animation uses 12 independently rendered, guide-denoised frames (270×360 native; credited display upscale). Direct authored facial shape changes yielded max 1.3334 mm evaluated vertex displacement, 10 nonzero moving frames. The native source-era action still uses Blender 3.5.1, 480×624/32 samples; actual head rig/gaze changed 4,449 out of 4,596 evaluated base vertices by >0.1 mm, max 13.56 mm, and both approximate pupil axes by ~8.03°. It is not the same shot or resolution as the 12-frame animation, nor an animated native-FK master clip. The actual generated hood/cape includes woven layers and seam corrections. The numerical shell drape checks are not complete cloth simulation.
+
+The source-era rig retains 24 geometry-attribute and 42 driver warnings when scripts are disabled. The action shot does not establish post-pose closed-volume collision freedom. Editorial rating remains a subjective approximately 8/10 prototype, not an independently reviewed 9.5/10 visual. No replacement of deployed Noah scene is authorized; the current production route remains unchanged.

@@ -1,0 +1,116 @@
+"""R9 Garden of Eden landscape study using actual licensed 3D assets.
+Geometry, materials, water and camera are rendered in Blender; HDRI supplies illumination.
+No generative video or pre-rendered landscape plate used as the central scene.
+"""
+import argparse,sys,pathlib,math,random,json,hashlib,time
+import bpy,numpy as np
+from mathutils import Vector,Matrix
+P=argparse.ArgumentParser();P.add_argument('--assets',type=pathlib.Path,required=True);P.add_argument('--out',type=pathlib.Path,required=True);P.add_argument('--width',type=int,default=640);P.add_argument('--height',type=int,default=360);P.add_argument('--samples',type=int,default=24);P.add_argument('--frames',type=int,default=1);P.add_argument('--start',type=int,default=0);P.add_argument('--fps',type=int,default=24);P.add_argument('--quality',choices=['test','hero','motion'],default='test');P.add_argument('--shot',choices=['stream','garden'],default='stream');a=P.parse_args(sys.argv[sys.argv.index('--')+1:]);a.out.mkdir(parents=True,exist_ok=True);A=a.assets.resolve();R=random.Random(926108);rng=np.random.default_rng(108613)
+bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False);s=bpy.context.scene
+# Every source is read from the pinned official manifest. Object instances retain exact shared mesh data.
+prototypes={};counts={};placed={};terrain_range=(-14,14,-10,28)
+def import_model(key):
+ p=next((A/key).glob('*.gltf'));before=set(bpy.data.objects);bpy.ops.import_scene.gltf(filepath=str(p));objects=[x for x in bpy.data.objects if x not in before and x.type=='MESH'];bpy.context.view_layer.update();res=[]
+ for o in objects:
+  box=np.array([tuple(o.matrix_world@Vector(v)) for v in o.bound_box]);mi=box.min(0);ma=box.max(0);anchor=Vector(((mi[0]+ma[0])/2,(mi[1]+ma[1])/2,mi[2]));
+  if key.startswith('island_tree'):anchor=Vector((0,0,float(mi[2])))
+  res.append((o.data,o.matrix_world.copy(),anchor,ma-mi,o.name));counts[key]=counts.get(key,0)+len(o.data.vertices)
+ for o in list(bpy.data.objects):
+  if o not in before:bpy.data.objects.remove(o,do_unlink=True)
+ prototypes[key]=res;print('SOURCE_MESH',key,[x[-1] for x in res],counts[key],flush=True)
+for k in ('island_tree_01','island_tree_02','fern_02','rock_moss_set_01','pine_roots','moss_01'):import_model(k)
+def place(key,loc,scale=1.,angle=None,index=None):
+ p=R.choice(prototypes[key]) if index is None else prototypes[key][index%len(prototypes[key])];mesh,M,anchor,dims,name=p;o=bpy.data.objects.new(key+' instance',mesh);s.collection.objects.link(o);rot=Matrix.Rotation(R.uniform(0,2*math.pi) if angle is None else angle,4,'Z');sc=Matrix.Diagonal((scale,scale,scale,1)) if isinstance(scale,(int,float)) else Matrix.Diagonal((*scale,1));o.matrix_world=Matrix.Translation(Vector(loc))@rot@sc@Matrix.Translation(-anchor)@M;placed[key]=placed.get(key,0)+1;return o
+# A curved water channel, quiet visual lead into a clearing and authentic terraformed banks.
+def center(y):return -.42+1.12*math.sin((y+1.1)*.34)+.18*math.sin(y*.75)
+def width(y):return 1.05+.22*math.sin(.31*y+1.)+.10*math.cos(.85*y)
+def bank(x,y):
+ d=abs(x-center(y))-width(y);v=min(1.,max(0.,(d+.32)/1.10));q=v*v*(3-2*v);n=.095*math.sin(.77*x+.64*y)+.055*math.sin(1.82*x-.95*y)+.027*math.sin(3.2*x+2.25*y);h=-.29+(.61+n)*q
+ return h+max(0,d-1.6)*.035+max(0,y-18)*.025
+water_z=.055
+
+def newmat(name,color,rough):
+ m=bpy.data.materials.new(name);m.use_nodes=True;n=m.node_tree.nodes;l=m.node_tree.links;p=n.get('Principled BSDF');p.inputs['Base Color'].default_value=(*color,1);p.inputs['Roughness'].default_value=rough;return m,n,l,p
+
+def texmat(name,uvscale,shade,sand=False):
+ m,n,l,p=newmat(name,(.12,.10,.055),.8);tc=n.new('ShaderNodeTexCoord');uv=n.new('ShaderNodeVectorMath');uv.operation='SCALE';uv.inputs[3].default_value=uvscale;l.new(tc.outputs['UV'],uv.inputs[0]);
+ def tex(ch,typ):
+  f=next((A/'forest_floor').glob('forest_floor_'+ch+'_*'));q=n.new('ShaderNodeTexImage');q.image=bpy.data.images.load(str(f),check_existing=True);q.image.colorspace_settings.name=typ;l.new(uv.outputs[0],q.inputs['Vector']);return q.outputs['Color']
+ col=tex('diff','sRGB');rough=tex('rough','Non-Color');nor=tex('nor_gl','Non-Color');height=tex('disp','Non-Color');color=n.new('ShaderNodeMixRGB');color.blend_type='MULTIPLY';color.inputs[0].default_value=1;color.inputs[2].default_value=(*shade,1);l.new(col,color.inputs[1]);l.new(color.outputs[0],p.inputs['Base Color']);l.new(rough,p.inputs['Roughness']);nm=n.new('ShaderNodeNormalMap');nm.inputs['Strength'].default_value=.60 if sand else .90;l.new(nor,nm.inputs['Color']);bum=n.new('ShaderNodeBump');bum.inputs['Strength'].default_value=.28;bum.inputs['Distance'].default_value=.034;l.new(height,bum.inputs['Height']);l.new(nm.outputs['Normal'],bum.inputs['Normal']);l.new(bum.outputs[0],p.inputs['Normal']);return m
+soil=texmat('CC0 scanned forest floor',1.0,(.72,.80,.62));riverbed=texmat('Scanned dark pebbled stream bed',1.3,(.71,.78,.70),True)
+
+def mesh(name,V,F,mats,indices=None,uv=False):
+ me=bpy.data.meshes.new(name);me.from_pydata(V,[],F);me.update();o=bpy.data.objects.new(name,me);s.collection.objects.link(o)
+ for m in mats:me.materials.append(m)
+ if indices is not None:me.polygons.foreach_set('material_index',np.array(indices,np.int32))
+ me.polygons.foreach_set('use_smooth',np.ones(len(F),dtype=bool))
+ if uv:
+  u=me.uv_layers.new(name='World metre uv');coords=np.array([v[:2] for v in V],np.float32);ix=np.array([x.vertex_index for x in me.loops]);u.data.foreach_set('uv',coords[ix].ravel())
+ return o
+V=[];F=[];I=[];nx=210;ny=250
+for j in range(ny+1):
+ y=terrain_range[2]+(terrain_range[3]-terrain_range[2])*j/ny
+ for i in range(nx+1):
+  x=terrain_range[0]+(terrain_range[1]-terrain_range[0])*i/nx;V.append((x,y,bank(x,y)))
+for j in range(ny):
+ for i in range(nx):
+  k=j*(nx+1)+i;F.append((k,k+1,k+nx+2,k+nx+1));I.append(1 if sum(V[q][2] for q in F[-1])/4<water_z-.018 else 0)
+ground=mesh('Eden carved stream & bank terrain',V,F,[soil,riverbed],I,uv=True)
+# Actual transparent water surface with spatially animated wave geometry and physical reflections.
+water,n,l,p=newmat('Clear shallow flowing water',(.91,.97,.95),.045);p.inputs['Transmission Weight'].default_value=1.;p.inputs['IOR'].default_value=1.333;p.inputs['Specular IOR Level'].default_value=.5
+# Fine wave normals advect along the current; geometry waves handle larger motion.
+tc=n.new('ShaderNodeTexCoord');map_=n.new('ShaderNodeMapping');map_.inputs['Scale'].default_value=(2.7,.67,1);l.new(tc.outputs['Object'],map_.inputs['Vector']);noi=n.new('ShaderNodeTexNoise');noi.inputs['Scale'].default_value=6.5;noi.inputs['Detail'].default_value=4.5;noi.inputs['Roughness'].default_value=.55;l.new(map_.outputs[0],noi.inputs[0]);bum=n.new('ShaderNodeBump');bum.inputs['Strength'].default_value=.36;bum.inputs['Distance'].default_value=.021;l.new(noi.outputs['Fac'],bum.inputs['Height']);l.new(bum.outputs[0],p.inputs['Normal'])
+wv=[];wf=[];nq=112;ns=270
+for j in range(ns+1):
+ y=-11+39*j/ns;c=center(y);w=width(y)+.32
+ for i in range(nq+1):wv.append((c+w*(2*i/nq-1),y,water_z))
+for j in range(ns):
+ for i in range(nq):k=j*(nq+1)+i;wf.append((k,k+1,k+nq+2,k+nq+1))
+water_o=mesh('Flowing water continuous surface',wv,wf,[water]);wbase=np.array(wv,np.float32);xx,yy=wbase[:,0],wbase[:,1]
+# Art direction: maintain a visible river corridor; place trees around it with real-scale roots, canopy layering, and foreground occlusion.
+# Intentionally position the nearest tree trunks near the left/right frame edges.
+manual=[(-3.6,-1.7,1.15,'island_tree_01'),(3.7,-.8,1.30,'island_tree_01'),(-4.4,3.8,1.12,'island_tree_02'),(4.0,5.1,1.28,'island_tree_01'),(-3.7,8.0,1.32,'island_tree_01'),(3.7,10.4,1.20,'island_tree_02'),(-2.8,13.3,1.30,'island_tree_01'),(3.2,15.2,1.36,'island_tree_01')]
+for x,y,sc,key in manual:place(key,(x,y,bank(x,y)-.05),sc)
+for i in range(18):
+ y=R.uniform(4,26);side=-1 if i%2 else 1;x=center(y)+side*R.uniform(5.1,12.0);sc=R.uniform(.85,1.35);place('island_tree_01' if R.random()>.5 else 'island_tree_02',(x,y,bank(x,y)-.06),sc)
+# Boulder groups ground the water edges. Assets are true surfaces, not planar overlays.
+for side in [-1,1]:
+ for i in range(20):
+  y=-3.0+i*1.1+R.uniform(-.45,.45);x=center(y)+side*(width(y)+R.uniform(-.14,.42));sc=R.uniform(.10,.30)*(1.2 if y<3 else 1.);place('rock_moss_set_01',(x,y,bank(x,y)-sc*.18),sc,index=i)
+# Larger rocks at foreground and hero midground give scale and silhouette.
+for x,y,sc in [(-1.75,-1.9,.45),(1.60,-.4,.40),(-1.42,3.2,.36),(1.85,5.7,.28),(-1.80,9.3,.28)]:place('rock_moss_set_01',(x,y,bank(x,y)-sc*.30),sc)
+for x,y,sc in [(-2.8,-.4,.8),(3.1,-.8,1.0),(-3.8,5.5,.9),(3.6,6.2,.9),(-3.1,9.3,1.)]:place('pine_roots',(x,y,bank(x,y)-.03),sc)
+# Groundcover layering, actual scanned fronds. Dense near camera, naturally sparser at distance.
+ferns=[]
+for side in [-1,1]:
+ for i in range(85):
+  y=R.uniform(-4,19);d=R.uniform(.35,3.6);x=center(y)+side*(width(y)+d);sc=R.uniform(.6,1.55)*(1.1 if y<4 else .9);o=place('fern_02',(x,y,bank(x,y)-.012),sc);ferns.append((o,o.matrix_world.copy(),R.uniform(0,2*math.pi)))
+# Low groundcover only in foreground pockets. Moss scale is actual centimeters; clusters are intentionally compact.
+for side in [-1,1]:
+ for i in range(240):
+  y=R.uniform(-3.6,5.5);x=center(y)+side*(width(y)+R.uniform(.1,2.4));place('moss_01',(x,y,bank(x,y)-.005),R.uniform(2,5))
+# HDRI for physically grounded reflections and soft illumination, not a foreground photo plane.
+world=bpy.data.worlds.new('Real forest HDRI');world.use_nodes=True;nt=world.node_tree;nd=nt.nodes;ll=nt.links;env=nd.new('ShaderNodeTexEnvironment');env.image=bpy.data.images.load(str(next((A/'forest_slope').glob('*.exr'))),check_existing=True);tc=nd.new('ShaderNodeTexCoord');mp=nd.new('ShaderNodeMapping');mp.inputs['Rotation'].default_value.z=.86;ll.new(tc.outputs['Generated'],mp.inputs[0]) if False else ll.new(tc.outputs['Normal'],mp.inputs[0]);ll.new(mp.outputs[0],env.inputs[0]);ll.new(env.outputs[0],nd['Background'].inputs[0]);nd['Background'].inputs[1].default_value=.52;s.world=world
+# Sunlight breaks through from upper left/back, warm but not orange. Reflections maintain cooler forest light.
+d=bpy.data.lights.new('Sunlight filtering through canopy','SUN');d.energy=2.1;d.angle=math.radians(2.5);d.color=(1,.84,.64);o=bpy.data.objects.new(d.name,d);s.collection.objects.link(o);o.rotation_euler=Vector((.44,-.68,-.58)).to_track_quat('-Z','Y').to_euler()
+# Thin participating atmosphere beyond foreground, for believable depth and light shafts.
+bpy.ops.mesh.primitive_cube_add(size=2,location=(0,12,4.0));o=bpy.context.object;o.scale=(13,13,4);o.name='Thin forest atmosphere';m=bpy.data.materials.new('Participating forest atmosphere');m.use_nodes=True;nt=m.node_tree;nt.nodes.clear();vol=nt.nodes.new('ShaderNodeVolumeScatter');vol.inputs['Density'].default_value=.006;vol.inputs['Anisotropy'].default_value=.35;vol.inputs['Color'].default_value=(.82,.88,.90,1);out=nt.nodes.new('ShaderNodeOutputMaterial');nt.links.new(vol.outputs[0],out.inputs['Volume']);o.data.materials.append(m)
+# Cinematic camera with a natural water-leading shot and optical depth.
+camdat=bpy.data.cameras.new('Eden cinematic lens');cam=bpy.data.objects.new('Eden cinematic lens',camdat);s.collection.objects.link(cam);s.camera=cam;camdat.lens=34 if a.shot=='stream' else 42;camdat.sensor_fit='HORIZONTAL';camdat.dof.use_dof=True;camdat.dof.aperture_fstop=8.0
+s.render.engine='CYCLES';s.cycles.samples=a.samples;s.cycles.use_adaptive_sampling=True;s.cycles.adaptive_min_samples=min(16,a.samples);s.cycles.adaptive_threshold=.035 if a.quality=='hero' else .075;s.cycles.max_bounces=6;s.cycles.diffuse_bounces=3;s.cycles.glossy_bounces=4;s.cycles.transmission_bounces=6;s.cycles.transparent_max_bounces=12;s.cycles.volume_bounces=1;s.cycles.use_denoising=False;s.render.resolution_x=a.width;s.render.resolution_y=a.height;s.render.resolution_percentage=100;s.render.threads_mode='FIXED';s.render.threads=5;s.render.fps=a.fps;s.view_settings.view_transform='AgX';s.view_settings.look='AgX - Medium High Contrast';s.view_settings.exposure=.20;s.render.image_settings.file_format='PNG';s.render.use_persistent_data=True
+# Export linear beauty and actual denoising guides, compatible with the verified external CPU denoiser.
+s.view_layers[0].cycles.denoising_store_passes=True;s.use_nodes=True;nt=s.node_tree;nt.nodes.clear();rl=nt.nodes.new('CompositorNodeRLayers');comp=nt.nodes.new('CompositorNodeComposite');nt.links.new(rl.outputs['Image'],comp.inputs['Image']);fo=nt.nodes.new('CompositorNodeOutputFile');fo.base_path=str(a.out.resolve());fo.format.file_format='OPEN_EXR';fo.format.color_mode='RGB';fo.format.color_depth='32';fo.file_slots.clear()
+for passname,filename in [('Image','beauty'),('Denoising Albedo','albedo'),('Denoising Normal','normal')]:
+ slot=fo.file_slots.new(filename+'-');nt.links.new(rl.outputs[passname],fo.inputs[-1])
+records=[]
+for i in range(a.start,a.start+a.frames):
+ t=i/a.fps;u=min(t/3.,1.);s.frame_set(i+1);verts=wbase.copy();verts[:,2]+=.012*np.sin(yy*4.4+xx*3.1-t*3.05)+.0065*np.sin(yy*9.3-xx*4.6-t*5.4);water_o.data.vertices.foreach_set('co',verts.ravel());water_o.data.update();map_.inputs['Location'].default_value.y=-.34*t
+ for o,M,phase in ferns:
+  # A small tilt around each clump's ground origin. Water is geometry-animated; trees remain static.
+  translation=M.translation.copy();T=Matrix.Translation(translation)@Matrix.Rotation(.018*math.sin(t*1.8+phase),4,'X')@Matrix.Translation(-translation);o.matrix_world=T@M
+ if a.shot=='stream':
+  cam.location=(.22-.28*u,-4.65+.65*u,1.27+.12*u);target=Vector((.12+.40*u,7.8,1.1))
+ else:
+  cam.location=(-2.2+.65*u,-2.8+.55*u,1.55);target=Vector((.6,8.3,1.35))
+ cam.rotation_euler=(target-cam.location).to_track_quat('-Z','Y').to_euler();camdat.dof.focus_distance=8.5;bpy.context.view_layer.update();s.render.filepath=str(a.out/f'eden-{i:04d}.png');start=time.time();bpy.ops.render.render(write_still=True);records.append({'frame':i,'camera':list(cam.location),'water_surface_sha256':hashlib.sha256(verts.tobytes()).hexdigest(),'render_seconds':time.time()-start,'png_sha256':hashlib.sha256((a.out/f'eden-{i:04d}.png').read_bytes()).hexdigest()});print('RENDERED',records[-1],flush=True)
+report={'status':'PASS_RENDER','asset_counts':counts,'instance_counts':placed,'actual_terrain_vertices':len(V),'actual_water_vertices':len(wv),'frames':records,'samples':a.samples,'resolution':[a.width,a.height],'fps':a.fps,'shot':a.shot,'limits':['Source trees are shared static geometry; only fern clumps and actual water mesh are time animated.','HDRI contributes real world illumination and distant dome visibility; central scene uses actual meshes.','CC0 official assets, no generative video, no audio.','Offline research render, not integrated in deployed app. No artistic score asserted.']};(a.out/'receipt.json').write_text(json.dumps(report,indent=2)+'\n');print('SCENE_DONE',json.dumps({k:v for k,v in report.items() if k!='frames'}),flush=True)

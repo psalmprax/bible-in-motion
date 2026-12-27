@@ -1,0 +1,24 @@
+{
+  "eyes": {
+    "L": {
+      "vertices": 6240,
+      "faces": 6144,
+      "iris_diameter_m": 0.0118
+    },
+    "R": {
+      "vertices": 6240,
+      "faces": 6144,
+      "iris_diameter_m": 0.0118
+    }
+  },
+  "gaze": {
+    "L": {
+      "error_deg": 0.0,
+      "turn_deg": 21.774405724926993
+    },
+    "R": {
+      "error_deg": 0.0,
+      "turn_deg": 25.123636795766934
+    }
+  }
+}

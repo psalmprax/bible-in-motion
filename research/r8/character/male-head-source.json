@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "license": "CC0",
+  "source_url": "https://mirror.blender.org/demo/asset-bundles/human-base-meshes/human-base-meshes-bundle-v1.4.1.zip",
+  "source_archive_sha256": "811f43accbb31a88266d932f8f5563b2d13586fca0ba2693aad1f5fe582b3515",
+  "derived_asset_sha256": "191e3b26dff0f10abb23c182f88eea375d11ffbf8ba37e6d901d51288d35acb6",
+  "edits": "Level-2 multires evaluated full-body mature male sculpt; cropped at local z=1.38 and renamed interface, retained eye geometry and aligned independent inner iris. Original CC0 source preserved separately.",
+  "objects": [
+    {
+      "name": "GEO-head_animation_realistic.001",
+      "vertices": 61652,
+      "faces": 61500,
+      "sha256": "23b9332bd3772d2a04d4b2f678abe6930fa6953b2c081509c89fc87654c16fbd",
+      "matrix_world": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -2.2643022537231445
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "GEO-head_animation_realistic.001.sclera.L",
+      "vertices": 546,
+      "faces": 544,
+      "sha256": "5ea1775ff8b5f33b2ad91376846ce4d1c77a9744ec3657e5702c71d95c6e77a9",
+      "matrix_world": [
+        [
+          0.8616507053375244,
+          0.0,
+          0.0,
+          -2.2314207553863525
+        ],
+        [
+          0.0,
+          6.505281646695948e-08,
+          -0.8616507053375244,
+          -0.12182286381721497
+        ],
+        [
+          0.0,
+          0.8616507053375244,
+          6.505281646695948e-08,
+          1.5737066268920898
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "GEO-head_animation_realistic.001.sclera.R",
+      "vertices": 546,
+      "faces": 544,
+      "sha256": "62b4a8a5ede8c3f15ccf7b409a3b07a00f6703132a0aa38d3765a638ee070391",
+      "matrix_world": [
+        [
+          0.8616507053375244,
+          0.0,
+          0.0,
+          -2.297226905822754
+        ],
+        [
+          0.0,
+          6.505281646695948e-08,
+          -0.8616507053375244,
+          -0.12182184308767319
+        ],
+        [
+          0.0,
+          0.8616507053375244,
+          6.505281646695948e-08,
+          1.5737066268920898
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "GEO-head_animation_realistic.001.iris.L",
+      "vertices": 400,
+      "faces": 400,
+      "sha256": "c54f99d36fb3151036d803e56012a894be6e5ac215945695e516d35fa8cf397d",
+      "matrix_world": [
+        [
+          0.6379984021186829,
+          0.04461317136883736,
+          0.0,
+          -2.2314207553863525
+        ],
+        [
+          -0.04461317136883736,
+          0.6379984021186829,
+          0.0,
+          -0.12182287871837616
+        ],
+        [
+          0.0,
+          0.0,
+          0.639556348323822,
+          1.5737063884735107
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "name": "GEO-head_animation_realistic.001.iris.R",
+      "vertices": 400,
+      "faces": 400,
+      "sha256": "c54f99d36fb3151036d803e56012a894be6e5ac215945695e516d35fa8cf397d",
+      "matrix_world": [
+        [
+          0.6379706859588623,
+          -0.04500812664628029,
+          0.0,
+          -2.297227382659912
+        ],
+        [
+          0.04500812664628029,
+          0.6379706859588623,
+          0.0,
+          -0.12182185053825378
+        ],
+        [
+          0.0,
+          0.0,
+          0.639556348323822,
+          1.5737066268920898
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ]
+}

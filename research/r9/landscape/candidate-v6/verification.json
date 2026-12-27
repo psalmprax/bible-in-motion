@@ -1,0 +1,23 @@
+{
+  "status": "PASS_ENGINEERING_ONLY",
+  "rendered_frames": 1,
+  "frame_size": [
+    640,
+    360
+  ],
+  "camera_poses_unique": 1,
+  "water_geometries_unique": 1,
+  "image_sha256_unique": 1,
+  "rows": [
+    {
+      "frame": 0,
+      "mean_luma": 0.2669432724497332,
+      "p05_luma": 0.028552157419547437,
+      "p95_luma": 0.6344267256280779,
+      "dark_pixel_fraction": 0.05151041666666667,
+      "bright_pixel_fraction": 0.0015104166666666666
+    }
+  ],
+  "limitations": "Pixel statistics and actual geometry changes do not certify artistic quality or lack of visible temporal artifacts.",
+  "denoised_sha256": "51014670dc95c85079c5744b77b2b55a3afb1d09ac0487d68528ffb88d72ec13"
+}

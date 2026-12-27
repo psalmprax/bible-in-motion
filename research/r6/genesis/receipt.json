@@ -1,0 +1,55 @@
+{
+  "status": "PASS_RENDER_AND_IMAGE_DECODE",
+  "hero": "hero/genesis-0024.png",
+  "resolution": [
+    540,
+    720
+  ],
+  "sampling": 96,
+  "engine": "Blender Cycles CPU",
+  "actual_3D": true,
+  "audio": false,
+  "verified_expression_targets": 8,
+  "actual_environment": "procedural R6 recursive oak and fine grass, fern, bounded volume",
+  "hero_scan_materials": false,
+  "scan_asset_manifest_verified": true,
+  "source_sha256": "094d8aafcccf722e1c7f972c0040084f38835d863da273ef342bf04c09e6531c",
+  "hero_sha256": "3b2c5297de4a0c27e73029d0f6fa4f148feeddd98cbceff46c6e18ff1ac3a57e",
+  "limitations": [
+    "offline rendering only, not web-integrated",
+    "residual CPU render noise",
+    "stylized mannequin face and generic robe",
+    "no cloth physics or lip-sync",
+    "no 9.9 claim"
+  ],
+  "scanned_pbr_trial": {
+    "status": "PASS_RENDER_AND_IMAGE_DECODE",
+    "resolution": [
+      360,
+      480
+    ],
+    "samples": 36,
+    "six_verified_scan_maps_declared_in_builder": true,
+    "explicit_cycles_loading_log_entries": [
+      "forest_floor-Diffuse.jpg",
+      "forest_floor-Rough.jpg",
+      "forest_floor-Displacement.jpg",
+      "jolcham_oak_bark_01-Rough.jpg",
+      "jolcham_oak_bark_01-Displacement.jpg"
+    ],
+    "image_sha256": "7eb390f6fe61f27f1a583fad29de108cc7ef011cdb3e2181d9b0f66a087e0d3c",
+    "visual_verdict": "More detailed ground, but low-sample noisy test and little bark visible at distance; no conclusive overall visual rating gain over hero."
+  },
+  "repository_source_sha256": "bccf29165e329daa66223a86fa0cdbc97db8bd52f173634cdb7cd33e3f013eab",
+  "repository_source_change": "Relative import path only; original workspace source hash above.",
+  "repository_scan_smoke": {
+    "status": "PASS",
+    "resolution": [
+      180,
+      240
+    ],
+    "samples": 4,
+    "sha256": "cb485797e22fc2ffc9e2164e09ef6ddd6624be7e7870d09a830214acc25606df",
+    "scope": "portable source/material asset render smoke; not final image evaluation"
+  }
+}

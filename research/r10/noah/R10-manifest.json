@@ -1,0 +1,54 @@
+{
+  "Noah-R10-production-research-source.zip": {
+    "size_bytes": 8481947,
+    "sha256": "ad20eb0b804f722e5743d90ebfa014953ed15a84a244cdb8eaab04fe9c9f9095"
+  },
+  "Noah-R10-storm-vigil-credited.jpg": {
+    "size_bytes": 151950,
+    "sha256": "9f0c1791fb1ee92ba960590b1a1e328f69bcdc697598571974f2c37d716f5c19"
+  },
+  "Noah-R9-R10-visual-comparison.jpg": {
+    "size_bytes": 184093,
+    "sha256": "a136a75d518345960d2ac27fbc82191ba67974458a2dde1c46cbd3a513791e3b"
+  },
+  "Noah-R10-native-motion-credited.mp4": {
+    "size_bytes": 111452,
+    "sha256": "bd11af34bda36c53cad0179661357c68f23a2d1e89f6e690aad17020308c30b9"
+  },
+  "Noah-R10-native-motion-contact-sheet.jpg": {
+    "size_bytes": 232754,
+    "sha256": "702d7b04af58346ef7d03c3539f148a1cd994f0c206278bbb4ddad8615830d89"
+  },
+  "r10-receipt.json": {
+    "size_bytes": 5100,
+    "sha256": "9bafa0b14e352aabca5f8a90cef0a6a4729ed77f202f1b80be2ad909973fe79a"
+  },
+  "r10-motion-receipt.json": {
+    "size_bytes": 4971,
+    "sha256": "cdd905838890000955de3d596cacf5251f1d13f2c4cf404160c27857fb7dff54"
+  },
+  "noah_r10.py": {
+    "size_bytes": 36123,
+    "sha256": "f426f9b92d4181b2a2ff4be41d2456e9a300421f43a55105fb8d39c3f7147e04"
+  },
+  "noah_r10_motion.py": {
+    "size_bytes": 40440,
+    "sha256": "5ce5afb02bafcbc83cc32f4225f2f86eb95cd245f153475a5db9610eab735c6e"
+  },
+  "r10_motion_gate.py": {
+    "size_bytes": 1938,
+    "sha256": "c546ff42f9be6c6abaec248ecd21ef4f1f1e680429934c1acac4a852ae53e5e6"
+  },
+  "test_r10_motion_gate.py": {
+    "size_bytes": 1377,
+    "sha256": "b00daa24967b0d87453d9f8dfd83276c4439100548043e80bdf50eb5df308883"
+  },
+  "verify_r10.py": {
+    "size_bytes": 3921,
+    "sha256": "fa1390eb28d7847372f10ab64ef365bd31573e418c84dcc95929b4e4d1f06e9b"
+  },
+  "verify_r10_motion.py": {
+    "size_bytes": 6606,
+    "sha256": "711d6568ddf40b81751662edb7e22c856359b95c5e7987d071f5b2ecc7a89dfe"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "resolution": [
+    640,
+    360
+  ],
+  "image_sha256": "827dc6d6d44289852dc806337dc98be35a310ff09789e86ac62ca9d2b2de8fe1",
+  "mean_luma": 0.36761166619349134,
+  "p05_luma": 0.12739372549019606,
+  "p95_luma": 0.6819650196078431,
+  "dark_fraction_below_3percent": 0.007560763888888889,
+  "bright_fraction_above_97percent": 0.000234375,
+  "green_dominance_average": 0.007257761437908498,
+  "engineering_checks": {
+    "actual_render": true,
+    "resolution_matches": true,
+    "uses_verified_3d_asset_groups": true,
+    "terrain_and_water_geometry_recorded": true
+  },
+  "artistic_review": {
+    "independent_score": null,
+    "target_minimum": 9.5,
+    "status": "RESEARCH_NOT_APPROVED",
+    "note": "Rejected for artistic quality: more uneven cascade and foreground plant detail, but near-bank plant cards, flat sand and simplistic lighting remain; no production promotion.",
+    "review_dimensions": [
+      "composition",
+      "light and color",
+      "physically believable surfaces and water",
+      "botanical depth and scale",
+      "story fidelity",
+      "motion and temporal stability",
+      "character performance where present",
+      "device and delivery quality"
+    ]
+  },
+  "production_replacement": false
+}

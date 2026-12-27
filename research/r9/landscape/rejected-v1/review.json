@@ -1,0 +1,36 @@
+{
+  "resolution": [
+    640,
+    360
+  ],
+  "image_sha256": "e44c4dc95d83c7c6b21f5bad6d0976ea0158b5683e7f4b50d08eef2f81a598b7",
+  "mean_luma": 0.14291616222766884,
+  "p05_luma": 0.02573176470588235,
+  "p95_luma": 0.38960627450980384,
+  "dark_fraction_below_3percent": 0.06229600694444445,
+  "bright_fraction_above_97percent": 0.0,
+  "green_dominance_average": 9.155433006535948e-05,
+  "engineering_checks": {
+    "actual_render": true,
+    "resolution_matches": true,
+    "uses_verified_3d_asset_groups": true,
+    "terrain_and_water_geometry_recorded": true
+  },
+  "artistic_review": {
+    "independent_score": null,
+    "target_minimum": 9.5,
+    "status": "RESEARCH_NOT_APPROVED",
+    "note": "Rejected visually: underexposed canopy, muddy water and sparse banks.",
+    "review_dimensions": [
+      "composition",
+      "light and color",
+      "physically believable surfaces and water",
+      "botanical depth and scale",
+      "story fidelity",
+      "motion and temporal stability",
+      "character performance where present",
+      "device and delivery quality"
+    ]
+  },
+  "production_replacement": false
+}

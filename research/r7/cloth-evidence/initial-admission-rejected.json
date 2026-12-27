@@ -1,0 +1,22 @@
+{
+  "status": "REJECT_OR_INVESTIGATE",
+  "checks": {
+    "all_proxy_frames_present": true,
+    "all_transfer_frames_checked": true,
+    "proxy_has_motion": true,
+    "proxy_guides_stable": true,
+    "proxy_avoid_deep_free_body_intersection": true,
+    "highres_avoid_deep_free_body_intersection": false,
+    "upper_no_new_deep_intersections": true,
+    "highres_guides_stable": true,
+    "highres_no_deep_floor_penetration": true,
+    "highres_relative_edge_distortion_bounded": true,
+    "bind_max_distance_m_under_1cm": true,
+    "identity_and_translation_controls": true
+  },
+  "limitations": [
+    "Thresholds chosen for this engineering study, not industry standards.",
+    "Nearest-surface signed distance is a proxy, not exhaustive mesh intersection or self-collision proof.",
+    "Shot-specific simulation, visual inspection, accessibility and performance remain required."
+  ]
+}

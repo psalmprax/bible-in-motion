@@ -1,0 +1,36 @@
+{
+  "resolution": [
+    640,
+    360
+  ],
+  "image_sha256": "51014670dc95c85079c5744b77b2b55a3afb1d09ac0487d68528ffb88d72ec13",
+  "mean_luma": 0.2901198406352124,
+  "p05_luma": 0.07671686274509804,
+  "p95_luma": 0.5737861176470589,
+  "dark_fraction_below_3percent": 0.0144140625,
+  "bright_fraction_above_97percent": 0.0013368055555555555,
+  "green_dominance_average": 0.008850371051198257,
+  "engineering_checks": {
+    "actual_render": true,
+    "resolution_matches": true,
+    "uses_verified_3d_asset_groups": true,
+    "terrain_and_water_geometry_recorded": true
+  },
+  "artistic_review": {
+    "independent_score": null,
+    "target_minimum": 9.5,
+    "status": "RESEARCH_NOT_APPROVED",
+    "note": "Current composition benchmark: the central waterfall is no longer occluded, botanical variety and water reflection improved. Beige steep banks, artificial rock contacts and stylized shading remain; visually about 7/10, not 9.5, not a production replacement. V7 tests better terrain/rock contact and actual motion.",
+    "review_dimensions": [
+      "composition",
+      "light and color",
+      "physically believable surfaces and water",
+      "botanical depth and scale",
+      "story fidelity",
+      "motion and temporal stability",
+      "character performance where present",
+      "device and delivery quality"
+    ]
+  },
+  "production_replacement": false
+}

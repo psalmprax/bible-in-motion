@@ -1,0 +1,36 @@
+{
+  "resolution": [
+    640,
+    360
+  ],
+  "image_sha256": "ac017ade8f482210a49c9a6ea1391df072c8b593526ac48ee298142bd4547ca6",
+  "mean_luma": 0.5781447002961602,
+  "p05_luma": 0.30859137254901964,
+  "p95_luma": 0.8382360784313726,
+  "dark_fraction_below_3percent": 4.340277777777778e-06,
+  "bright_fraction_above_97percent": 0.0037456597222222223,
+  "green_dominance_average": 0.005455048338779955,
+  "engineering_checks": {
+    "actual_render": true,
+    "resolution_matches": true,
+    "uses_verified_3d_asset_groups": true,
+    "terrain_and_water_geometry_recorded": true
+  },
+  "artistic_review": {
+    "independent_score": null,
+    "target_minimum": 9.5,
+    "status": "RESEARCH_NOT_APPROVED",
+    "note": "Rejected visually: over-bright washed-out soil and rectangular-looking cascade; finer lighting and organic water shape needed.",
+    "review_dimensions": [
+      "composition",
+      "light and color",
+      "physically believable surfaces and water",
+      "botanical depth and scale",
+      "story fidelity",
+      "motion and temporal stability",
+      "character performance where present",
+      "device and delivery quality"
+    ]
+  },
+  "production_replacement": false
+}

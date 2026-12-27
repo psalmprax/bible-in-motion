@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "command": "python -m unittest discover -s tests/visual -p 'test_*.py'",
+  "total_tests": 19,
+  "r10_new_tests": 11,
+  "log": "...................\n----------------------------------------------------------------------\nRan 19 tests in 5.559s\n\nOK\n",
+  "source_sha256": {
+    "real-view/moments.json": "3bbddd4558c3a37a59dc21f28c79a4e801e5ed133e1db023ffbbd42b6c1e8bf5",
+    "research/r10/qa/scene-catalog.json": "e48df4324bfd0e9a79d60d47c5ead3b6e26516871c50180311af5ff2d7a05467",
+    "research/r10/qa/scene_gate.py": "ac4d3cec18459babcfe7086f38711a000b01258f0fe3341b78dc28da67da9b3d",
+    "research/r10/qa/study-manifest.json": "bcb45731d826c5fe988fc8756c10db548dbb3735e13ba0b30f30d974cbf45b95",
+    "research/r4/scene-review.csv": "252304a9abad386d71ba17c2b0805475c3d3f7d7fdbc8b8e252e2d599b1ff537",
+    "tests/visual/test_cinematic_production.py": "be463e241af6277901f5c88dd721b7d854cbd3858aec4b534c20643d3e1c9a69",
+    "tests/visual/test_cloth_admission.py": "a8ba88b915f599b95b57d40c71acea043c0b642a363d374560b8b82e3cc5eff8",
+    "tests/visual/test_ground_support.py": "0a18afde8249724377fd7bd2c69bf98fe8e7dc8b91738ffeae8fdbd55b9ddff2",
+    "tests/visual/test_r10_scene_gate.py": "044a15688ac1c62a1ad753bcbc1c967d0bfee71026ea5e3512e2b5f868252d0f",
+    "tests/visual/test_r9_shot_adaptation.py": "54a208f5a910249a85c9d5fe3675b354c58858b493ca3e71050fabd2086672c5",
+    "tests/visual/test_visual_interpolation.py": "22307d96f5accc74c7f20cce309a8eae8563cebd97338b909c80911dac2b9988"
+  },
+  "scope": "metadata, bounded video decode, evidence schema and existing focused visual unit tests; not artist approval"
+}

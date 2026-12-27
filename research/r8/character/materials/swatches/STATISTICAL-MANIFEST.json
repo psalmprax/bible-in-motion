@@ -1,0 +1,97 @@
+{
+  "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "license": "CC-BY 4.0",
+  "source_url": "https://studio.blender.org/characters/einar/v1/",
+  "source_archive_sha256": "3cbb5a1dd9ffd3ca39edab420a83ea7f7db337b435a78ef27a0c87ff3e6977f7",
+  "modified_derivative": true,
+  "method": "Tiny visually inspected forehead/temple regions; discard RGB hue, low frequencies, orientation and spatial phases. Isotropized radial power spectra with independent random phases yield newly synthesized generic microtexture, not facial feature placement or scar maps. Bump amplitude not physically calibrated.",
+  "assets": [
+    {
+      "image": "neutral-albedo-statistical-tile16.png",
+      "sha256": "5b65bcb574bfb199b4c154809abcc869b5a4151b1cd6107cb425a6fd42285d33",
+      "source_relative_path": "face/einar_skin.albedo.tif",
+      "source_sha256": "c0ec5e11fae8e516f3a0dd18e612ab4b9a9ab810bf01f63d098a401fe05af7a4",
+      "source_pixel_crops_4096_top_left": [
+        [
+          1450,
+          220,
+          384,
+          384
+        ],
+        [
+          1120,
+          440,
+          384,
+          384
+        ]
+      ],
+      "source_spatial_phase_retained": false,
+      "source_hue_retained": false,
+      "random_seed": 20261227,
+      "tile_size": [
+        384,
+        384
+      ],
+      "shared_edge_mismatch": 0,
+      "physical_amplitude": "normalized; conservative maps, not calibrated physical values"
+    },
+    {
+      "image": "neutral-roughness-statistical-tile16.png",
+      "sha256": "83e443ef33be9dc1c60e95fa2063dcd43ab2c9fb33117fe4d1a45266227a6992",
+      "source_relative_path": "face/einar_skin.roughness.tif",
+      "source_sha256": "e35cb48cd5b62918682b9f1d8064493b587304a0efc254520991e25efd0766b7",
+      "source_pixel_crops_4096_top_left": [
+        [
+          1450,
+          220,
+          384,
+          384
+        ],
+        [
+          1120,
+          440,
+          384,
+          384
+        ]
+      ],
+      "source_spatial_phase_retained": false,
+      "source_hue_retained": false,
+      "random_seed": 20261227,
+      "tile_size": [
+        384,
+        384
+      ],
+      "shared_edge_mismatch": 0,
+      "physical_amplitude": "normalized; conservative maps, not calibrated physical values"
+    },
+    {
+      "image": "neutral-displacement-statistical-tile16.png",
+      "sha256": "2ada658ef3dd9db1c230b20af2803eedf1f9d7261006341e55d811ddc4534653",
+      "source_relative_path": "displacement/face/disp_default.exr",
+      "source_sha256": "782488ea8f9107c41a93465a0dcdf31894ce18885cc65c0e2e88241a7d6fe116",
+      "source_pixel_crops_4096_top_left": [
+        [
+          1450,
+          220,
+          384,
+          384
+        ],
+        [
+          1120,
+          440,
+          384,
+          384
+        ]
+      ],
+      "source_spatial_phase_retained": false,
+      "source_hue_retained": false,
+      "random_seed": 20261227,
+      "tile_size": [
+        384,
+        384
+      ],
+      "shared_edge_mismatch": 0,
+      "physical_amplitude": "normalized; conservative maps, not calibrated physical values"
+    }
+  ]
+}

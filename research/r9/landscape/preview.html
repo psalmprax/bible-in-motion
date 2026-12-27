@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bible-in-Motion R9 | Eden River</title><style>:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#101511;color:#f1eee3}body{max-width:1080px;margin:0 auto;padding:24px}header{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:#b1c6a9}h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(2rem,4vw,3.8rem);margin:.55rem 0}figure{margin:1rem 0;background:#252b25;border-radius:12px;overflow:hidden}img,video{width:100%;display:block;object-fit:contain;max-height:70vh;background:#000}figcaption{padding:1rem 1.15rem;font:1rem Georgia,serif;line-height:1.55}.badge{display:inline-block;background:#56471d;color:#fff4cd;border-radius:100px;padding:.3rem .8rem;font-size:.8rem}section{line-height:1.5;color:#d0d6ca}.controls{display:flex;gap:.7rem;align-items:center;margin-top:1rem}button{background:#e8e4d4;color:#171c17;padding:.65rem 1rem;border-radius:8px;border:0;cursor:pointer;font-weight:600}button:focus-visible{outline:2px solid gold}[hidden]{display:none!important}</style></head><body><header>Bible-in-Motion · R9 visual development</header><h1>River of Eden</h1><span class="badge">Research preview · not artist-approved</span><figure><img id="hero" alt="Rendered forest stream, a new Genesis environment study"><video id="clip" controls muted playsinline hidden preload="metadata" aria-label="Rendered Genesis scene motion study"></video><figcaption>Genesis 2:10 — a river goes out from Eden. This is a new illustrative establishing shot, not a replacement for the existing character scenes.</figcaption></figure><div class="controls"><button id="play" hidden>Play motion study</button><button id="still" hidden>Return to still</button><span id="status" role="status">Loading verified scene record…</span></div><section><p>This local preview uses the independently verified asset manifest and actual Cycles-rendered scene. No source footage or generated video is represented as a native 3D render. A numerical rendering check does not establish a 9.5/10 artistic score.</p><p>Source assets: Poly Haven · CC0. Statutory source licenses and hashes are retained in the research package. Existing application scenes and audio remain unmodified.</p></section><script>
+(async()=>{
+ const $=id=>document.getElementById(id),status=$('status'),hero=$('hero'),video=$('clip'),play=$('play'),still=$('still');
+ let imageURL=null,videoURL=null;
+ const validPath=p=>typeof p==='string' && /^(?:[a-zA-Z0-9_-]+\/)*[a-zA-Z0-9_.-]+$/.test(p)&&!p.split('/').includes('..')&&!p.split('/').includes('.');
+ async function asset(entry,kind){
+  if(!entry||!validPath(entry.path)||!(/^[a-f0-9]{64}$/).test(entry.sha256||''))throw Error('invalid asset manifest');
+  const url=new URL(entry.path,location.href);
+  if(url.origin!==location.origin)throw Error('external media not allowed');
+  const response=await fetch(url);if(!response.ok)throw Error('asset unavailable');
+  const bytes=await response.arrayBuffer();
+  const actual=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))).map(x=>x.toString(16).padStart(2,'0')).join('');
+  if(actual!==entry.sha256)throw Error('asset integrity check failed');
+  return URL.createObjectURL(new Blob([bytes],{type:kind}));
+ }
+ function toStill(message){
+  video.pause();video.hidden=true;hero.hidden=false;still.hidden=true;play.hidden=!videoURL;
+  status.textContent=message;
+ }
+ try{
+  const r=await fetch('preview-manifest.json').then(r=>{if(!r.ok)throw Error('missing record');return r.json()});
+  if(r.status!=='RESEARCH_NOT_APPROVED'||!Array.isArray(r.image?.resolution)||r.image.resolution.length!==2||!r.image.resolution.every(n=>Number.isSafeInteger(n)&&n>0))throw Error('unapproved or missing scene record');
+  imageURL=await asset(r.image,'image/png');hero.src=imageURL;await hero.decode();
+  if(hero.naturalWidth!==r.image.resolution[0]||hero.naturalHeight!==r.image.resolution[1])throw Error('image dimensions mismatch');
+  status.textContent='Verified still · '+r.image.resolution.join(' × ');
+  if(r.video?.status==='PASS_DECODE'){
+   try{
+    videoURL=await asset(r.video,'video/mp4');
+    play.hidden=false;
+    play.onclick=()=>{video.src=videoURL;video.hidden=false;hero.hidden=true;still.hidden=false;play.hidden=true;video.play().catch(()=>{status.textContent='Use the video controls to play.'});};
+    video.onerror=()=>{videoURL=null;toStill('Video unavailable; verified still preserved.')};
+    still.onclick=()=>toStill('Verified still preserved.');
+   }catch(e){status.textContent='Motion integrity check failed; verified still preserved.';}
+  }
+ }catch(e){
+  hero.removeAttribute('src');hero.hidden=true;play.hidden=true;still.hidden=true;
+  status.textContent='Research preview is unavailable. Existing app scenes remain unchanged.';
+ }
+ addEventListener('pagehide',()=>{if(imageURL)URL.revokeObjectURL(imageURL);if(videoURL)URL.revokeObjectURL(videoURL)});
+})();
+</script></body></html>

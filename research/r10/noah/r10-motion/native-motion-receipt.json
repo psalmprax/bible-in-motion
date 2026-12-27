@@ -1,0 +1,427 @@
+{
+  "frames": [
+    {
+      "frame": 0,
+      "yaw_degrees": -10.0,
+      "pitch_degrees": -1.5,
+      "eye_target_translation_m": [
+        -0.03200000524520874,
+        0.0,
+        0.013000011444091797
+      ],
+      "authored_shape_values": {
+        "A_EyebrowRaise_Inner.L": 0.25,
+        "A_EyebrowRaise_Inner.R": 0.18,
+        "A_UpperEyelid_Up.L": 0.11,
+        "A_UpperEyelid_Up.R": 0.09,
+        "C_LipsSmile.L": 0.018,
+        "C_LipsSmile.R": 0.012
+      },
+      "face_vertices": 4596,
+      "max_from_first_mm": 0.0,
+      "max_previous_mm": 0.0,
+      "previous_vertices_moved_over_0_1mm": 0,
+      "previous_pupil_axis_changes_deg": {
+        "L": 0.0,
+        "R": 0.0
+      },
+      "head_eval_sha256": "7493426a28103ef74305f9752c0be4db2d18b8c7811357d6811631dfa0494137",
+      "post_pose_actual_head_hood_near_vertices": 291,
+      "post_pose_min_signed_near_clearance_mm": 14.97570681385696,
+      "evaluated_thick_subdiv_hood_vertices": 51970,
+      "evaluated_thick_subdiv_hood_near_vertices": 2362,
+      "evaluated_thick_subdiv_hood_min_signed_near_clearance_mm": 13.889158726669848,
+      "camera_position": [
+        0.3700000047683716,
+        -1.0299999713897705,
+        1.6649999618530273
+      ],
+      "rain_position": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    },
+    {
+      "frame": 1,
+      "yaw_degrees": -10.123630127388887,
+      "pitch_degrees": -1.567845801615853,
+      "eye_target_translation_m": [
+        -0.03254276514053345,
+        0.0,
+        0.0136030912399292
+      ],
+      "authored_shape_values": {
+        "A_EyebrowRaise_Inner.L": 0.25180922137642275,
+        "A_EyebrowRaise_Inner.R": 0.18120614758428183,
+        "A_UpperEyelid_Up.L": 0.11135691603231707,
+        "A_UpperEyelid_Up.R": 0.0910553791362466,
+        "C_LipsSmile.L": 0.018,
+        "C_LipsSmile.R": 0.012
+      },
+      "face_vertices": 4596,
+      "max_from_first_mm": 0.321104701182351,
+      "max_previous_mm": 0.321104701182351,
+      "previous_vertices_moved_over_0_1mm": 3739,
+      "previous_pupil_axis_changes_deg": {
+        "L": 0.035558934502303574,
+        "R": 0.034810367082949795
+      },
+      "head_eval_sha256": "1483faad681908cd4a4b75bc4661dcb4b7f0c7c1b468c2f239ec47313db26f5f",
+      "post_pose_actual_head_hood_near_vertices": 291,
+      "post_pose_min_signed_near_clearance_mm": 14.945523580536246,
+      "evaluated_thick_subdiv_hood_vertices": 51970,
+      "evaluated_thick_subdiv_hood_near_vertices": 2363,
+      "evaluated_thick_subdiv_hood_min_signed_near_clearance_mm": 13.875431381165981,
+      "camera_position": [
+        0.36982259154319763,
+        -1.0297831296920776,
+        1.6650551557540894
+      ],
+      "rain_position": [
+        0.0,
+        0.0,
+        -0.012000000104308128
+      ]
+    },
+    {
+      "frame": 2,
+      "yaw_degrees": -10.479608891606095,
+      "pitch_degrees": -1.7632000014911497,
+      "eye_target_translation_m": [
+        -0.03410559892654419,
+        0.0,
+        0.01533961296081543
+      ],
+      "authored_shape_values": {
+        "A_EyebrowRaise_Inner.L": 0.25701866670643064,
+        "A_EyebrowRaise_Inner.R": 0.18467911113762042,
+        "A_UpperEyelid_Up.L": 0.115264000029823,
+        "A_UpperEyelid_Up.R": 0.09409422224541789,
+        "C_LipsSmile.L": 0.018,
+        "C_LipsSmile.R": 0.012
+      },
+      "face_vertices": 4596,
+      "max_from_first_mm": 1.246158174552407,
+      "max_previous_mm": 0.9250582432440018,
+      "previous_vertices_moved_over_0_1mm": 4257,
+      "previous_pupil_axis_changes_deg": {
+        "L": 0.10256713097706648,
+        "R": 0.09999987115812814
+      },
+      "head_eval_sha256": "eaca86f87be70baad91f9a20f469f249e2e041d277c6ae1ce18b92a27368077d",
+      "post_pose_actual_head_hood_near_vertices": 290,
+      "post_pose_min_signed_near_clearance_mm": 14.855150831863284,
+      "evaluated_thick_subdiv_hood_vertices": 51970,
+      "evaluated_thick_subdiv_hood_near_vertices": 2365,
+      "evaluated_thick_subdiv_hood_min_signed_near_clearance_mm": 13.83235992398113,
+      "camera_position": [
+        0.36929312348365784,
+        -1.029136061668396,
+        1.6652199029922485
+      ],
+      "rain_position": [
+        0.0,
+        0.0,
+        -0.024000000208616257
+      ]
+    },
+    {
+      "frame": 3,
+      "yaw_degrees": -11.025,
+      "pitch_degrees": -2.0625,
+      "eye_target_translation_m": [
+        -0.0364999920129776,
+        0.0,
+        0.018000006675720215
+      ],
+      "authored_shape_values": {
+        "A_EyebrowRaise_Inner.L": 0.265,
+        "A_EyebrowRaise_Inner.R": 0.19,
+        "A_UpperEyelid_Up.L": 0.12125,
+        "A_UpperEyelid_Up.R": 0.09874999999999999,
+        "C_LipsSmile.L": 0.018,
+        "C_LipsSmile.R": 0.012
+      },
+      "face_vertices": 4596,
+      "max_from_first_mm": 2.664336151038071,
+      "max_previous_mm": 1.4182369968515136,
+      "previous_vertices_moved_over_0_1mm": 4335,
+      "previous_pupil_axis_changes_deg": {
+        "L": 0.1571833169088656,
+        "R": 0.15315334612073753
+      },
+      "head_eval_sha256": "b9c48bac62dc72c5cfb4ae689e5862bfd989c3429f4245a57d27f98433c3129f",
+      "post_pose_actual_head_hood_near_vertices": 290,
+      "post_pose_min_signed_near_clearance_mm": 14.732514740899205,
+      "evaluated_thick_subdiv_hood_vertices": 51970,
+      "evaluated_thick_subdiv_hood_near_vertices": 2359,
+      "evaluated_thick_subdiv_hood_min_signed_near_clearance_mm": 14.01372643886134,
+      "camera_position": [
+        0.36841997504234314,
+        -1.0280689001083374,
+        1.6654915809631348
+      ],
+      "rain_position": [
+        0.0,
+        0.0,
+        -0.035999998450279236
+      ]
+    },
+    {
+      "frame": 4,
+      "yaw_degrees": -11.694021235782792,
+      "pitch_degrees": -2.429645800124703,
+      "eye_target_translation_m": [
+        -0.03943715989589691,
+        0.0,
+        0.021263480186462402
+      ],
+      "authored_shape_values": {
+        "A_EyebrowRaise_Inner.L": 0.2747905546699921,
+        "A_EyebrowRaise_Inner.R": 0.1965270364466614,
+        "A_UpperEyelid_Up.L": 0.12859291600249406,
+        "A_UpperEyelid_Up.R": 0.10446115689082872,
+        "C_LipsSmile.L": 0.018,
+        "C_LipsSmile.R": 0.012
+      },
+      "face_vertices": 4596,
+      "max_from_first_mm": 4.405465218206239,
+      "max_previous_mm": 1.741383408659576,
+      "previous_vertices_moved_over_0_1mm": 4349,
+      "previous_pupil_axis_changes_deg": {
+        "L": 0.19276235874754566,
+        "R": 0.1879788489864316
+      },
+      "head_eval_sha256": "8bb2c2ccef0b38042cfa12491520491673e7ece7254e00ad5a19f34a55ab7e34",
+      "post_pose_actual_head_hood_near_vertices": 288,
+      "post_pose_min_signed_near_clearance_mm": 14.591745857615024,
+      "evaluated_thick_subdiv_hood_vertices": 51970,
+      "evaluated_thick_subdiv_hood_near_vertices": 2353,
+      "evaluated_thick_subdiv_hood_min_signed_near_clearance_mm": 13.980844058096409,
+      "camera_position": [
+        0.36721691489219666,
+        -1.0265984535217285,
+        1.6658658981323242
+      ],
+      "rain_position": [
+        0.0,
+        0.0,
+        -0.04800000041723251
+      ]
+    },
+    {
+      "frame": 5,
+      "yaw_degrees": -12.405978764217206,
+      "pitch_degrees": -2.820354199875297,
+      "eye_target_translation_m": [
+        -0.042562827467918396,
+        0.0,
+        0.024736523628234863
+      ],
+      "authored_shape_values": {
+        "A_EyebrowRaise_Inner.L": 0.2852094453300079,
+        "A_EyebrowRaise_Inner.R": 0.2034729635533386,
+        "A_UpperEyelid_Up.L": 0.13640708399750592,
+        "A_UpperEyelid_Up.R": 0.11053884310917128,
+        "C_LipsSmile.L": 0.018,
+        "C_LipsSmile.R": 0.012
+      },
+      "face_vertices": 4596,
+      "max_from_first_mm": 6.260033472474395,
+      "max_previous_mm": 1.8552052609493888,
+      "previous_vertices_moved_over_0_1mm": 4360,
+      "previous_pupil_axis_changes_deg": {
+        "L": 0.20527650614690457,
+        "R": 0.1999694737608395
+      },
+      "head_eval_sha256": "68bb84c94d8bfbda0fd7e94df4611f2aadca35bffc3435e5ab17c3446d57e47a",
+      "post_pose_actual_head_hood_near_vertices": 289,
+      "post_pose_min_signed_near_clearance_mm": 14.429652481339872,
+      "evaluated_thick_subdiv_hood_vertices": 51970,
+      "evaluated_thick_subdiv_hood_near_vertices": 2357,
+      "evaluated_thick_subdiv_hood_min_signed_near_clearance_mm": 13.842628453858197,
+      "camera_position": [
+        0.36570286750793457,
+        -1.0247479677200317,
+        1.6663368940353394
+      ],
+      "rain_position": [
+        0.0,
+        0.0,
+        -0.05999999865889549
+      ]
+    },
+    {
+      "frame": 6,
+      "yaw_degrees": -13.075,
+      "pitch_degrees": -3.1875,
+      "eye_target_translation_m": [
+        -0.04549999535083771,
+        0.0,
+        0.02799999713897705
+      ],
+      "authored_shape_values": {
+        "A_EyebrowRaise_Inner.L": 0.295,
+        "A_EyebrowRaise_Inner.R": 0.21,
+        "A_UpperEyelid_Up.L": 0.14375,
+        "A_UpperEyelid_Up.R": 0.11624999999999999,
+        "C_LipsSmile.L": 0.018,
+        "C_LipsSmile.R": 0.012
+      },
+      "face_vertices": 4596,
+      "max_from_first_mm": 8.004356864567029,
+      "max_previous_mm": 1.74540927349724,
+      "previous_vertices_moved_over_0_1mm": 4351,
+      "previous_pupil_axis_changes_deg": {
+        "L": 0.19284354419313704,
+        "R": 0.18793399433536165
+      },
+      "head_eval_sha256": "3994dd1cf37ff7cdea5aea618582f8a82b9f41b57aa68e76bdf81c92e6bf9c15",
+      "post_pose_actual_head_hood_near_vertices": 289,
+      "post_pose_min_signed_near_clearance_mm": 14.55546310171485,
+      "evaluated_thick_subdiv_hood_vertices": 51970,
+      "evaluated_thick_subdiv_hood_near_vertices": 2348,
+      "evaluated_thick_subdiv_hood_min_signed_near_clearance_mm": 13.69109796360135,
+      "camera_position": [
+        0.3639017939567566,
+        -1.022546648979187,
+        1.666897177696228
+      ],
+      "rain_position": [
+        0.0,
+        0.0,
+        -0.07199999690055847
+      ]
+    },
+    {
+      "frame": 7,
+      "yaw_degrees": -13.620391108393903,
+      "pitch_degrees": -3.4867999985088503,
+      "eye_target_translation_m": [
+        -0.04789440333843231,
+        0.0,
+        0.030660390853881836
+      ],
+      "authored_shape_values": {
+        "A_EyebrowRaise_Inner.L": 0.30298133329356935,
+        "A_EyebrowRaise_Inner.R": 0.21532088886237954,
+        "A_UpperEyelid_Up.L": 0.149735999970177,
+        "A_UpperEyelid_Up.R": 0.12090577775458211,
+        "C_LipsSmile.L": 0.018,
+        "C_LipsSmile.R": 0.012
+      },
+      "face_vertices": 4596,
+      "max_from_first_mm": 9.427274708582445,
+      "max_previous_mm": 1.424246998334337,
+      "previous_vertices_moved_over_0_1mm": 4334,
+      "previous_pupil_axis_changes_deg": {
+        "L": 0.15723292907324424,
+        "R": 0.15320611283788588
+      },
+      "head_eval_sha256": "bd742d36f3e099e7879be5f1320a4ba986f8cd348669a177f1706a8a501d8658",
+      "post_pose_actual_head_hood_near_vertices": 291,
+      "post_pose_min_signed_near_clearance_mm": 14.556956943124533,
+      "evaluated_thick_subdiv_hood_vertices": 51970,
+      "evaluated_thick_subdiv_hood_near_vertices": 2350,
+      "evaluated_thick_subdiv_hood_min_signed_near_clearance_mm": 13.86650267522782,
+      "camera_position": [
+        0.3618420362472534,
+        -1.0200291872024536,
+        1.667538046836853
+      ],
+      "rain_position": [
+        0.0,
+        0.0,
+        -0.08399999886751175
+      ]
+    },
+    {
+      "frame": 8,
+      "yaw_degrees": -13.976369872611112,
+      "pitch_degrees": -3.682154198384147,
+      "eye_target_translation_m": [
+        -0.049457237124443054,
+        0.0,
+        0.032396912574768066
+      ],
+      "authored_shape_values": {
+        "A_EyebrowRaise_Inner.L": 0.30819077862357724,
+        "A_EyebrowRaise_Inner.R": 0.21879385241571817,
+        "A_UpperEyelid_Up.L": 0.15364308396768295,
+        "A_UpperEyelid_Up.R": 0.12394462086375341,
+        "C_LipsSmile.L": 0.018,
+        "C_LipsSmile.R": 0.012
+      },
+      "face_vertices": 4596,
+      "max_from_first_mm": 10.356478690946059,
+      "max_previous_mm": 0.9303238337692239,
+      "previous_vertices_moved_over_0_1mm": 4261,
+      "previous_pupil_axis_changes_deg": {
+        "L": 0.10275361028973072,
+        "R": 0.0999767135250129
+      },
+      "head_eval_sha256": "a727507257648abfcf2d31fbe755aa3a4f06b452311aa19acfaa44ad01b5fa26",
+      "post_pose_actual_head_hood_near_vertices": 291,
+      "post_pose_min_signed_near_clearance_mm": 14.551376458257437,
+      "evaluated_thick_subdiv_hood_vertices": 51970,
+      "evaluated_thick_subdiv_hood_near_vertices": 2353,
+      "evaluated_thick_subdiv_hood_min_signed_near_clearance_mm": 13.872819487005472,
+      "camera_position": [
+        0.35955610871315,
+        -1.017235279083252,
+        1.668249249458313
+      ],
+      "rain_position": [
+        0.0,
+        0.0,
+        -0.09600000083446503
+      ]
+    },
+    {
+      "frame": 9,
+      "yaw_degrees": -14.1,
+      "pitch_degrees": -3.75,
+      "eye_target_translation_m": [
+        -0.04999999701976776,
+        0.0,
+        0.03299999237060547
+      ],
+      "authored_shape_values": {
+        "A_EyebrowRaise_Inner.L": 0.31,
+        "A_EyebrowRaise_Inner.R": 0.22,
+        "A_UpperEyelid_Up.L": 0.155,
+        "A_UpperEyelid_Up.R": 0.125,
+        "C_LipsSmile.L": 0.018,
+        "C_LipsSmile.R": 0.012
+      },
+      "face_vertices": 4596,
+      "max_from_first_mm": 10.679302381607013,
+      "max_previous_mm": 0.32326456479292365,
+      "previous_vertices_moved_over_0_1mm": 3736,
+      "previous_pupil_axis_changes_deg": {
+        "L": 0.035613723822803325,
+        "R": 0.03479529965111444
+      },
+      "head_eval_sha256": "72e70aaf318245d3ec2f2c40e41edb1a4452b0f5989263d47e7352a2b02d23e3",
+      "post_pose_actual_head_hood_near_vertices": 291,
+      "post_pose_min_signed_near_clearance_mm": 14.757851604372263,
+      "evaluated_thick_subdiv_hood_vertices": 51970,
+      "evaluated_thick_subdiv_hood_near_vertices": 2357,
+      "evaluated_thick_subdiv_hood_min_signed_near_clearance_mm": 13.873915653675795,
+      "camera_position": [
+        0.35708004236221313,
+        -1.0142089128494263,
+        1.6690195798873901
+      ],
+      "rain_position": [
+        0.0,
+        0.0,
+        -0.1080000028014183
+      ]
+    }
+  ],
+  "fps": 10,
+  "source_scripts_executed": false,
+  "scope": "actual native bone/gaze, authored shapes, evaluated head base and approximate pupil axes; per-frame signed nearest surface head vs base and evaluated thick/subdivided hood. Not full rig/groom or closed-volume proof."
+}

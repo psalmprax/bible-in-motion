@@ -1,0 +1,56 @@
+{
+  "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "license": "CC-BY 4.0",
+  "source_url": "https://studio.blender.org/characters/einar/v1/",
+  "source_archive_sha256": "3cbb5a1dd9ffd3ca39edab420a83ea7f7db337b435a78ef27a0c87ff3e6977f7",
+  "assets": [
+    {
+      "name": "canvas_01.normal.tif",
+      "relative_path": "textures/tileable/canvas_01.normal.tif",
+      "size_bytes": 6269982,
+      "sha256": "aed8ee49f4f6ff77695d263e998733ceb90bc19a775aab85ee3230279f0a8e93"
+    },
+    {
+      "name": "canvas_01.disp.tif",
+      "relative_path": "textures/tileable/canvas_01.disp.tif",
+      "size_bytes": 2060368,
+      "sha256": "50fdd43c7003ef6181cb2d5476ae0d7b25ca671b165633d10134fd72f46eb7e9"
+    },
+    {
+      "name": "textile_01.normal.tif",
+      "relative_path": "textures/tileable/textile_01.normal.tif",
+      "size_bytes": 6269742,
+      "sha256": "4fd5f950c4119b3f8321437a392ab1bd80bfdee4ae1be04159c9959d9cd7ed68"
+    },
+    {
+      "name": "textile_01.disp.tif",
+      "relative_path": "textures/tileable/textile_01.disp.tif",
+      "size_bytes": 2036036,
+      "sha256": "9cc9b50f5041143b29edf65d339e3949a2f0c50d1fb04fb6302f341b71948133"
+    },
+    {
+      "name": "textile_02.normal.tif",
+      "relative_path": "textures/tileable/textile_02.normal.tif",
+      "size_bytes": 6272712,
+      "sha256": "8f1e8e0c595d3c0968530ad8099039a07b9353c61cee5984f2afc3182065588b"
+    },
+    {
+      "name": "textile_02.disp.tif",
+      "relative_path": "textures/tileable/textile_02.disp.tif",
+      "size_bytes": 2020112,
+      "sha256": "ee09aa2625f73ffe98521cf96e0fb11c6680b0a54b91e693de3ff8838c2574db"
+    },
+    {
+      "name": "knit_01.normal.tif",
+      "relative_path": "textures/tileable/knit_01.normal.tif",
+      "size_bytes": 6290060,
+      "sha256": "25de366896c9d04595f2c9ce017834557571606e12d382dded2afb291cd782ed"
+    },
+    {
+      "name": "knit_01.disp.tif",
+      "relative_path": "textures/tileable/knit_01.disp.tif",
+      "size_bytes": 2037980,
+      "sha256": "bd6e6659ca3230d9788864f7b4fdc31040e048bc0d17547afce6cd05c0b5ba5d"
+    }
+  ]
+}

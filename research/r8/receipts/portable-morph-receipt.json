@@ -1,0 +1,75 @@
+{
+  "source_kind": "animation",
+  "vertices": 12950,
+  "faces": 12948,
+  "eye_scale": 0.9076958052898372,
+  "eye_alignment_error_m": 0.0,
+  "surface_map_p50_m": 0.00515033770352602,
+  "surface_map_p95_m": 0.014091025106608868,
+  "surface_map_max_m": 0.048297908157110214,
+  "normalized_weight_sum_max_error": 2.384185791015625e-07,
+  "native_sclera_vertices_each": 546,
+  "native_iris_vertices_each": 400,
+  "outer_eye_optics": "Radial iris approximation on source outer sclera; independent inner iris retained, not full cornea refraction",
+  "identity_morph": "Restrained original jaw, chin and brow shape adjustments; near eyelids protected",
+  "skin": "geometry-aligned procedural zones + CC-BY statistical microtexture; original UV mapping retained for diagnostics, not used as color",
+  "note": "Barycentric rig weight projection; graft tested as bust, not a fully validated facial rig.",
+  "expression_morphs": {
+    "BrowRaise": {
+      "status": "PASS",
+      "source_targets": [
+        "eyebrows-left-up",
+        "eyebrows-right-up",
+        "eyebrows-left-inner-up",
+        "eyebrows-right-inner-up"
+      ],
+      "affected_vertices": 425,
+      "nonlocal_vertices_changed": 0,
+      "max_displacement_m": 0.001690000000000107,
+      "applied_amplitude": 0.42250000000000004,
+      "max_edge_ratio": 1.3391789175455229,
+      "min_edge_ratio": 0.8692566511441906,
+      "p99_edge_ratio": 1.0094196768277464
+    },
+    "SoftLidSlit": {
+      "status": "PASS",
+      "source_targets": [
+        "eye-left-slit",
+        "eye-right-slit"
+      ],
+      "affected_vertices": 176,
+      "nonlocal_vertices_changed": 0,
+      "max_displacement_m": 0.0005838100829853587,
+      "applied_amplitude": 1.0,
+      "max_edge_ratio": 1.2309355451551234,
+      "min_edge_ratio": 0.9335322578362134,
+      "p99_edge_ratio": 1.0
+    },
+    "GentleSmile": {
+      "status": "PASS",
+      "source_targets": [
+        "mouth-corner-puller"
+      ],
+      "affected_vertices": 1955,
+      "nonlocal_vertices_changed": 0,
+      "max_displacement_m": 0.0016900000000001027,
+      "applied_amplitude": 0.42250000000000004,
+      "max_edge_ratio": 1.4999150118046,
+      "min_edge_ratio": 0.5553105814981155,
+      "p99_edge_ratio": 1.0758188022233313
+    },
+    "SmallMouthOpen": {
+      "status": "PASS",
+      "source_targets": [
+        "mouth-open"
+      ],
+      "affected_vertices": 2036,
+      "nonlocal_vertices_changed": 0,
+      "max_displacement_m": 0.0007140250000001043,
+      "applied_amplitude": 0.17850625000000006,
+      "max_edge_ratio": 1.4854065840621355,
+      "min_edge_ratio": 0.7180116434198749,
+      "p99_edge_ratio": 1.0653846966457576
+    }
+  }
+}

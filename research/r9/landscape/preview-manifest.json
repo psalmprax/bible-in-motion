@@ -1,0 +1,22 @@
+{
+  "status": "RESEARCH_NOT_APPROVED",
+  "image": {
+    "path": "candidate-v6/denoised.png",
+    "resolution": [
+      640,
+      360
+    ],
+    "sha256": "51014670dc95c85079c5744b77b2b55a3afb1d09ac0487d68528ffb88d72ec13"
+  },
+  "video": {
+    "status": "PASS_DECODE",
+    "path": "motion-v7/Eden-R9-motion.mp4",
+    "sha256": "607914d81368121bbbc04a9f27c4ba93f939aa2aa5be1696ad8b2594cf76e379",
+    "resolution": [
+      480,
+      270
+    ],
+    "fps": 8,
+    "duration_seconds": 1.5
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "resolution": [
+    640,
+    360
+  ],
+  "image_sha256": "900015fcc76acb475477c4506131fd1483f454134efda707d085319791f11468",
+  "mean_luma": 0.28626260526279956,
+  "p05_luma": 0.09688,
+  "p95_luma": 0.542685568627451,
+  "dark_fraction_below_3percent": 0.0021614583333333334,
+  "bright_fraction_above_97percent": 0.0,
+  "green_dominance_average": 0.031201848447712413,
+  "engineering_checks": {
+    "actual_render": true,
+    "resolution_matches": true,
+    "uses_verified_3d_asset_groups": true,
+    "terrain_and_water_geometry_recorded": true
+  },
+  "artistic_review": {
+    "independent_score": null,
+    "target_minimum": 9.5,
+    "status": "RESEARCH_NOT_APPROVED",
+    "note": "Rejected for camera obstruction: increased botanical diversity and more reflective water, but large badly placed foreground leaves block the central waterfall. V6 applies conservative near-camera clearance and elevates lens. No production promotion.",
+    "review_dimensions": [
+      "composition",
+      "light and color",
+      "physically believable surfaces and water",
+      "botanical depth and scale",
+      "story fidelity",
+      "motion and temporal stability",
+      "character performance where present",
+      "device and delivery quality"
+    ]
+  },
+  "production_replacement": false
+}

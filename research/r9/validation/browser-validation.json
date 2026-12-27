@@ -1,0 +1,16 @@
+{
+  "browser": "Google Chrome for Testing 159.0.8154.112",
+  "browser_source": "https://storage.googleapis.com/chrome-for-testing-public/159.0.8154.112/linux64/chrome-headless-shell-linux64.zip",
+  "archive_sha256": "698e182d4e1144476a76e1453057a7cd8b4a5532270ff8813942df620b02a802",
+  "unit_tests": 8,
+  "actual_ground_support_scene_pairs": 133,
+  "eligible_changed": 128,
+  "noneligible_controls_unchanged": 5,
+  "preview_browser": {
+    "valid_still": true,
+    "wrong_digest_rejected": true,
+    "path_escape_rejected": true,
+    "video_and_invalid_video_checked": true
+  },
+  "limitations": "Browser checks validate opt-in support and research asset loading only, not artistic quality. Public stage and default production route unchanged."
+}

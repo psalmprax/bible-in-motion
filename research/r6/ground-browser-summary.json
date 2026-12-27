@@ -1,0 +1,10 @@
+{
+  "rendered": 133,
+  "eligible": 128,
+  "controls": 5,
+  "changed": 128,
+  "errors": 0,
+  "all_controls_byte_identical_pixels": true,
+  "maximum_changed_fraction": 0.04685956790123457,
+  "scope": "A matched render time per entry, not continuous animation or artistic scoring."
+}

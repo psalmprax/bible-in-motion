@@ -1,0 +1,33 @@
+{
+  "author": "Kent Trammell (CG Cookie)",
+  "source_page": "https://studio.blender.org/training/realistic-human-research/reprojection-sculpt-layers/",
+  "source_zip_url": "https://studio.blender.org/download-source/files/4e/4e17963458fa53d6e05f18302715bf81/4e17963458fa53d6e05f18302715bf81.zip",
+  "zip_sha256": "aaea4b75868e6f2d8fd32cc581bedeb9d6663b9ed261549d9f550d4c8f707a8b",
+  "license": "CC0 1.0 explicitly stated on Blender Studio attachment; bundled PDF labels public domain mark",
+  "assets": [
+    {
+      "source": "CGC_skin-pores-small.png",
+      "source_sha256": "de346d04d798f5a3d6a2ec36ad49c0ddff827f6bc83fe9e33a3158032d668f3f",
+      "tile": "CGC_skin-pores-small-tile16.png",
+      "sha256": "78e70a12da4c173f170ac078f6935ac06ca878d2e304d0b73bc60f029088d8b0",
+      "edge_mismatch": 0,
+      "license": "CC0 per Blender Studio attachment"
+    },
+    {
+      "source": "CGC_skin-pores-big.png",
+      "source_sha256": "577f0acfe4093783cec98f3dc194f65a5b7ac5652ac5e8879aac0a4743b7bf57",
+      "tile": "CGC_skin-pores-big-tile16.png",
+      "sha256": "868bd8d5f7ab192d1d89674f3b4b4ee349dbc9be36611ec50d2a708b981a944f",
+      "edge_mismatch": 0,
+      "license": "CC0 per Blender Studio attachment"
+    },
+    {
+      "source": "CGC_skin-wrinkles-small.png",
+      "source_sha256": "9b17e8ef027d6f2aa1bcae5f91fe949ab21fea4b4b7160676ff6405d17bfffa4",
+      "tile": "CGC_skin-wrinkles-small-tile16.png",
+      "sha256": "435d83e49c89dabfcc1d885696e0fd82689448de712cfc57190cec5a0228e6ba",
+      "edge_mismatch": 0,
+      "license": "CC0 per Blender Studio attachment"
+    }
+  ]
+}

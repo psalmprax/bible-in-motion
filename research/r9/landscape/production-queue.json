@@ -1,0 +1,670 @@
+{
+  "source_scene_count": 557,
+  "reuse_candidates": 73,
+  "garden_or_river_priority": 25,
+  "new_establishing_shot": {
+    "reference": "Genesis 2:10",
+    "existing_cinematic_entry": false,
+    "candidate_status": "research_only"
+  },
+  "scene_reuse_candidates": [
+    {
+      "scene_id": "gen-1-26",
+      "existing_location": "garden_eve",
+      "reference": "And God said, Let us make man in our image, after our likeness \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-1-27",
+      "existing_location": "garden_eve",
+      "reference": "So God created man in his own image, in the image of God created he him; male and female created he them.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-2-7",
+      "existing_location": "garden_eve",
+      "reference": "And the LORD God formed man of the dust of the ground, and breathed into his nostrils the breath of life \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-2-17",
+      "existing_location": "garden_eve",
+      "reference": "But of the tree of the knowledge of good and evil, thou shalt not eat of it \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-2-22",
+      "existing_location": "garden_eve",
+      "reference": "And the rib, which the LORD God had taken from man, made he a woman, and brought her unto the man.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-3-8",
+      "existing_location": "garden_eve",
+      "reference": "And they heard the voice of the LORD God walking in the garden in the cool of the day \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-3-11",
+      "existing_location": "garden_eve",
+      "reference": "And he said, Who told thee that thou wast naked? Hast thou eaten of the tree \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-4-1",
+      "existing_location": "pasture_dawn",
+      "reference": "And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the LORD.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-4-3",
+      "existing_location": "pasture_dawn",
+      "reference": "And in process of time it came to pass, that Cain brought of the fruit of the ground an offering unto the LORD.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-4-4",
+      "existing_location": "pasture_dawn",
+      "reference": "And Abel, he also brought of the firstlings of his flock and of the fat thereof.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-4-5",
+      "existing_location": "pasture_dawn",
+      "reference": "But unto Cain and to his offering he had not respect. And Cain was very wroth, and his countenance fell.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-4-8",
+      "existing_location": "pasture_day",
+      "reference": "And Cain talked with Abel his brother: and it came to pass, when they were in the field \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-4-10",
+      "existing_location": "pasture_dawn",
+      "reference": "And he said, What hast thou done? the voice of thy brother's blood crieth unto me from the ground.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-5-1",
+      "existing_location": "garden_day",
+      "reference": "This is the book of the generations of Adam. In the day that God created man, in the likeness of God made he him;",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-8-20",
+      "existing_location": "field_day",
+      "reference": "And Noah builded an altar unto the LORD; and took of every clean beast, and of every clean fowl \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-9-13",
+      "existing_location": "field_day",
+      "reference": "I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-30-25",
+      "existing_location": "pasture_day",
+      "reference": "And it came to pass, when Rachel had born Joseph, that Jacob said unto Laban, Send me away \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "gen-30-30",
+      "existing_location": "pasture_day",
+      "reference": "For it was little which thou hadst before I came, and it is now increased unto a multitude \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jdg-6-24",
+      "existing_location": "pasture_dawn",
+      "reference": "Then Gideon built an altar there unto the LORD, and called it Jehovah-shalom \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "rut-2-3",
+      "existing_location": "field_day",
+      "reference": "And she went, and came, and gleaned in the field after the reapers \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "rut-2-8",
+      "existing_location": "field_day",
+      "reference": "Then said Boaz unto Ruth, Hearest thou not, my daughter? Go not to glean in another field \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "rut-2-11",
+      "existing_location": "field_eve",
+      "reference": "And Boaz answered and said unto her, It hath fully been shewed me \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "rut-2-15",
+      "existing_location": "field_day",
+      "reference": "And when she was risen up to glean, Boaz commanded his young men, saying, Let her glean even among the sheaves \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "rut-3-9",
+      "existing_location": "field_night",
+      "reference": "And he said, Who art thou? And she answered, I am Ruth thine handmaid \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "1sa-8-14",
+      "existing_location": "field_day",
+      "reference": "And he will take your fields, and your vineyards, and your oliveyards, even the best of them \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "1sa-14-35",
+      "existing_location": "field_eve",
+      "reference": "And Saul built an altar unto the LORD: the same was the first altar that he built unto the LORD.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "1sa-15-22",
+      "existing_location": "field_day",
+      "reference": "And Samuel said, Hath the LORD as great delight in burnt offerings and sacrifices \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "1ki-21-20",
+      "existing_location": "field_eve",
+      "reference": "And Ahab said to Elijah, Hast thou found me, O mine enemy? And he answered, I have found thee \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "isa-7-7",
+      "existing_location": "pasture_day",
+      "reference": "Thus saith the Lord GOD, It shall not stand, neither shall it come to pass.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "isa-30-15",
+      "existing_location": "field_eve",
+      "reference": "For thus saith the Lord GOD, the Holy One of Israel; In returning and rest shall ye be saved \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "isa-42-18",
+      "existing_location": "garden_day",
+      "reference": "Hear, ye deaf; and look, ye blind, that ye may see.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "isa-47-8",
+      "existing_location": "pasture_day",
+      "reference": "Therefore hear now this, thou that art given to pleasures, that dwellest carelessly, that sayest in thine heart \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "isa-52-3",
+      "existing_location": "field_eve",
+      "reference": "For thus saith the LORD, Ye have sold yourselves for nought; and ye shall be redeemed without money.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "isa-58-1",
+      "existing_location": "garden_day",
+      "reference": "Cry aloud, spare not, lift up thy voice like a trumpet, and shew my people their transgression \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jer-13-9",
+      "existing_location": "field_eve",
+      "reference": "Thus saith the LORD, After this manner will I mar the pride of Judah, and the great pride of Jerusalem.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jer-26-2",
+      "existing_location": "field_eve",
+      "reference": "Thus saith the LORD; Stand in the court of the LORD'S house, and speak unto all the cities of Judah \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jer-40-1",
+      "existing_location": "field_eve",
+      "reference": "The word that came to Jeremiah from the LORD \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "ezk-5-5",
+      "existing_location": "river_day",
+      "reference": "Thus saith the Lord GOD; This is Jerusalem \u2026",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "ezk-16-36",
+      "existing_location": "river_day",
+      "reference": "Thus saith the Lord GOD; Because thy filthiness was poured out \u2026",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "ezk-21-24",
+      "existing_location": "shore_eve",
+      "reference": "Therefore thus saith the Lord GOD; Because ye have made your iniquity to be remembered \u2026",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "ezk-24-6",
+      "existing_location": "river_day",
+      "reference": "Wherefore thus saith the Lord GOD; Woe to the bloody city, to the pot whose scum is therein \u2026",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "ezk-32-3",
+      "existing_location": "river_day",
+      "reference": "Thus saith the Lord GOD; I will therefore spread out my net over thee with a company of many people \u2026",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "ezk-35-14",
+      "existing_location": "shore_eve",
+      "reference": "Thus saith the Lord GOD; When the whole earth rejoiceth, I will make thee desolate.",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "ezk-38-10",
+      "existing_location": "river_day",
+      "reference": "Thus saith the Lord GOD; It shall also come to pass, that at the same time shall things come into thy mind \u2026",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "hos-4-1",
+      "existing_location": "field_day",
+      "reference": "Hear the word of the LORD, ye children of Israel \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jol-1-1",
+      "existing_location": "field_eve",
+      "reference": "The word of the LORD that came to Joel the son of Pethuel.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "amo-1-3",
+      "existing_location": "pasture_day",
+      "reference": "Thus saith the LORD; For three transgressions of Damascus, and for four \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "amo-8-4",
+      "existing_location": "pasture_day",
+      "reference": "Hear this, O ye that swallow up the needy, even to make the poor of the land to fail,",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jon-4-6",
+      "existing_location": "field_day",
+      "reference": "And the LORD God prepared a gourd, and made it to come up over Jonah, that it might be a shadow over his head \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "zec-9-12",
+      "existing_location": "field_eve",
+      "reference": "Turn you to the strong hold, ye prisoners of hope: even to day do I declare that I will render double unto thee;",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "zec-11-4",
+      "existing_location": "river_day",
+      "reference": "Thus saith the LORD my God; Feed the flock of the slaughter;",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "mat-14-19",
+      "existing_location": "pasture_dawn",
+      "reference": "And he commanded the multitude to sit down on the grass, and took the five loaves, and the two fishes \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "mat-15-36",
+      "existing_location": "pasture_day",
+      "reference": "And he took the seven loaves and the fishes, and gave thanks, and brake them, and gave to his disciples \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "mat-19-4",
+      "existing_location": "garden_day",
+      "reference": "And he answered and said unto them, Have ye not read \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "mrk-1-22",
+      "existing_location": "river_day",
+      "reference": "And they were astonished at his doctrine: for he taught them as one that had authority, and not as the scribes.",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "mrk-6-41",
+      "existing_location": "pasture_dawn",
+      "reference": "And when he had taken the five loaves and the two fishes, he looked up to heaven, and blessed \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "mrk-8-6",
+      "existing_location": "pasture_day",
+      "reference": "And he commanded the people to sit down on the ground: and he took the seven loaves, and gave thanks, and brake \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "mrk-10-6",
+      "existing_location": "garden_day",
+      "reference": "But from the beginning of the creation God made them male and female.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "luk-5-26",
+      "existing_location": "shore_eve",
+      "reference": "And they were all amazed, and they glorified God, and were filled with fear, saying \u2026",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "luk-9-16",
+      "existing_location": "pasture_day",
+      "reference": "Then he took the five loaves and the two fishes, and looking up to heaven, he blessed them, and brake \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "luk-24-4",
+      "existing_location": "garden_eve",
+      "reference": "And it came to pass, as they were much perplexed thereabout, behold, two men stood by them in shining garments:",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jhn-1-47",
+      "existing_location": "river_day",
+      "reference": "Jesus saw Nathanael coming to him, and saith of him, Behold an Israelite indeed, in whom is no guile!",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jhn-6-11",
+      "existing_location": "shore_day",
+      "reference": "And Jesus took the loaves; and when he had given thanks, he distributed to the disciples \u2026",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jhn-20-11",
+      "existing_location": "field_day",
+      "reference": "But Mary stood without at the sepulchre weeping: and as she wept, she stooped down, and looked into the sepulchre,",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jhn-20-15",
+      "existing_location": "field_day",
+      "reference": "Jesus saith unto her, Woman, why weepest thou? whom seekest thou? She, supposing him to be the gardener \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jhn-21-15",
+      "existing_location": "shore_eve",
+      "reference": "So when they had dined, Jesus saith to Simon Peter, Simon, son of Jonas, lovest thou me more than these?",
+      "proposed_reuse": "water, bank and scan stones",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "rom-5-12",
+      "existing_location": "garden_eve",
+      "reference": "Wherefore, as by one man sin entered into the world, and death by sin; and so death passed upon all men \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "1co-15-22",
+      "existing_location": "garden_eve",
+      "reference": "For as in Adam all die, even so in Christ shall all be made alive.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "eph-5-31",
+      "existing_location": "garden_day",
+      "reference": "For this cause shall a man leave his father and mother, and shall be joined unto his wife \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "1ti-2-13",
+      "existing_location": "garden_eve",
+      "reference": "For Adam was first formed, then Eve.",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "heb-11-4",
+      "existing_location": "pasture_dawn",
+      "reference": "By faith Abel offered unto God a more excellent sacrifice than Cain \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "1jn-3-12",
+      "existing_location": "field_eve",
+      "reference": "Not as Cain, who was of that wicked one, and slew his brother. And wherefore slew he him?",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    },
+    {
+      "scene_id": "jud-1-11",
+      "existing_location": "pasture_dawn",
+      "reference": "Woe unto them! for they have gone in the way of Cain, and ran greedily after the error of Balaam for reward \u2026",
+      "proposed_reuse": "forest foliage and terrain materials",
+      "requires_scene_specific_storyboard": true,
+      "existing_route_preserved": true,
+      "status": "not_rendered"
+    }
+  ],
+  "warning": "Asset families are reusable; individual scenes must still be redesigned and visually qualified; no automatic replacement."
+}

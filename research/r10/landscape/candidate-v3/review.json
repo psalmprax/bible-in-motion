@@ -1,0 +1,36 @@
+{
+  "resolution": [
+    640,
+    360
+  ],
+  "image_sha256": "99c0941dbd8b081ba9538ac959659405ec1c55d381a4f6f845de43dd4c36aa68",
+  "mean_luma": 0.35423868617919385,
+  "p05_luma": 0.13637411764705884,
+  "p95_luma": 0.7329874509803921,
+  "dark_fraction_below_3percent": 0.0014322916666666666,
+  "bright_fraction_above_97percent": 0.0018793402777777777,
+  "green_dominance_average": 0.006043283632897603,
+  "engineering_checks": {
+    "actual_render": true,
+    "resolution_matches": true,
+    "uses_verified_3d_asset_groups": true,
+    "terrain_and_water_geometry_recorded": true
+  },
+  "artistic_review": {
+    "independent_score": null,
+    "target_minimum": 9.5,
+    "status": "RESEARCH_NOT_APPROVED",
+    "note": "R10 V3: waterfall stones now appear embedded rather than suspended; all 229 have sampled terrain contact, 15 lowered. Water occupies a more grounded rock cluster. Pale banks and stylized tree set remain, no 9.5 claim. This is a separate actual 640x360 composition study.",
+    "review_dimensions": [
+      "composition",
+      "light and color",
+      "physically believable surfaces and water",
+      "botanical depth and scale",
+      "story fidelity",
+      "motion and temporal stability",
+      "character performance where present",
+      "device and delivery quality"
+    ]
+  },
+  "production_replacement": false
+}

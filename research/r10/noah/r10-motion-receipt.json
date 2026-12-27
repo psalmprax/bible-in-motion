@@ -1,0 +1,113 @@
+{
+  "status": "PASS_ACTUAL_NATIVE_RENDER_FK_GAZE_HEAD_GEOMETRY_PER_FRAME_LOCAL_HOOD_CLEARANCE_VIDEO_DECODE",
+  "frame_count": 10,
+  "independent_data_admission_gate": {
+    "minimum_base_mm": 14.429652481339872,
+    "minimum_evaluated_mm": 13.69109796360135,
+    "maximum_mm": 10.679302381607013,
+    "axis_deg": {
+      "L": 1.1817920546616012,
+      "R": 1.1518240274584615
+    },
+    "moving_frames": 9
+  },
+  "distinct_raw_frames": 10,
+  "distinct_denoised_frames": 10,
+  "source_resolution": [
+    320,
+    416
+  ],
+  "credited_delivery_size": [
+    640,
+    896
+  ],
+  "fps": 10,
+  "duration_seconds": 1.0,
+  "audio_stream_count": 0,
+  "face_geometry_max_displacement_from_first_mm": 10.679302381607013,
+  "frames_with_over_0_1mm_movement": 9,
+  "min_post_pose_head_base_hood_signed_near_clearance_mm": 14.429652481339872,
+  "per_frame_near_clearance_mm": [
+    14.97570681385696,
+    14.945523580536246,
+    14.855150831863284,
+    14.732514740899205,
+    14.591745857615024,
+    14.429652481339872,
+    14.55546310171485,
+    14.556956943124533,
+    14.551376458257437,
+    14.757851604372263
+  ],
+  "min_evaluated_thick_subdiv_hood_clearance_mm": 13.69109796360135,
+  "per_frame_evaluated_thick_subdiv_hood_clearance_mm": [
+    13.889158726669848,
+    13.875431381165981,
+    13.83235992398113,
+    14.01372643886134,
+    13.980844058096409,
+    13.842628453858197,
+    13.69109796360135,
+    13.86650267522782,
+    13.872819487005472,
+    13.873915653675795
+  ],
+  "approximate_cumulative_pupil_axis_change_deg": {
+    "L": 1.1817920546616012,
+    "R": 1.1518240274584615
+  },
+  "mean_abs_pixel_change_first_last": 8.077606201171875,
+  "adjacent_mean_abs_rgb_deltas_0_255": [
+    1.147874116897583,
+    1.5204877853393555,
+    1.7630058526992798,
+    1.9913636445999146,
+    2.081249952316284,
+    2.2125802040100098,
+    2.344055414199829,
+    2.338223695755005,
+    2.401968240737915
+  ],
+  "native_video_sha256": "7f84e7284df70ce9d92687632ee2dec6b303ed445543d70ebdaa0aef0f78194f",
+  "credited_video_sha256": "bd11af34bda36c53cad0179661357c68f23a2d1e89f6e690aad17020308c30b9",
+  "source_sha256": "5ce5afb02bafcbc83cc32f4225f2f86eb95cd245f153475a5db9610eab735c6e",
+  "native_render_log_sha256": "8ebf2cac5a1629304340131d5ecf539bd437bbd8cb9916c811b05f167fae5fff",
+  "source_generation_migration_warning_occurrences": {
+    "geometry_attribute": 24,
+    "invalid_driver": 42
+  },
+  "peak_cycles_memory_mb": 5827.27,
+  "native_pose_receipt_sha256": "403e7b592545b6357bb8fa681cb2bd1c00275757cacad53326733575f0c95aad",
+  "raw_sha256s": {
+    "raw-0000.png": "28a4884321ffc8658ab3f0642ecc3b25d4b91f16338f1c3125a2caa4ab945264",
+    "raw-0001.png": "b16cb1f41829adeb22be83a9c53c0d6bdbdde5df9789a395880723f4d04e41ac",
+    "raw-0002.png": "32d8e7af01fdfaa997e17b472626046c7102ad7e6545ced06f541f1fe701468f",
+    "raw-0003.png": "95f047d03acb04e11ce868025758eaa3e8e4805ea59b030f66a9765ea3248f18",
+    "raw-0004.png": "10f852d75e18311ef0aadcfbb7adf478a54f8212ed694b75285826e79027e44d",
+    "raw-0005.png": "61fb4b891bb63fa24211f88c064db58063391895398dbef420c8696899ae1f20",
+    "raw-0006.png": "c3f8bb1f31e690d53a79b13d17ebe62a49a1241fe869678115ddb8c6891755c6",
+    "raw-0007.png": "4c9d6495f212e19ae0e78d5630db5bd4e77c2e3b05f703ba1516c0b2f1ab89dc",
+    "raw-0008.png": "568fc9fbd3912c7033a34fe1d0f92150392e7804d62b0ad2370f2c77eb0404f6",
+    "raw-0009.png": "43116abbe0b1eb0d51bab9e74fcda6363aa7d6714be8a4ebe46da07495fa8419"
+  },
+  "denoised_sha256s": {
+    "denoised-0000.png": "2efbfda3144457d96e27773363d18cf6b24d4b99a6cf9b00882b38b0b104ac7d",
+    "denoised-0001.png": "b1579ae361055005f78f16a197840043f846863561c40a3dbdecadd0a97a6943",
+    "denoised-0002.png": "f75a7ff356cc172b9ff0267c5c81e494f4c50ac23c9a8e93328f77366c09827c",
+    "denoised-0003.png": "7fa9bf071f39c2c662e4d89c08e0f25d61ed038fb992dd46c8040be9dbb304be",
+    "denoised-0004.png": "85984e53db0cb561e39e29afd815bd2b8299bc27cbd4c5d45b9107fcbfbb7555",
+    "denoised-0005.png": "2e2ff7b1bce877d127ecdc4850909dcc3c0f6546ed5f027120c640f3a49fd970",
+    "denoised-0006.png": "234dbe9965d20291bf4ecac3f2cf3bb64985ccd59e703d45395e11118113b339",
+    "denoised-0007.png": "b9fd66a7973583af062b5cb31c82c11168bd58b1b7d188486b8b69616b1d7bd1",
+    "denoised-0008.png": "4bbea7ab46ab9874b00566778eee56da5a1d2b3b2f3a623c508205401388fbf2",
+    "denoised-0009.png": "dd1b626aa3ec49856e49e700a4d503cc727d0acb6d8359db21128c7a796e1f19"
+  },
+  "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "limitations": [
+    "bounded 1-second action study, 10 actual native frames, low-resolution CPU render, no interpolated frames",
+    "native source FK/gaze and authored facial shapes, not full upper-body animation",
+    "post-pose local signed nearest surface head vs authored base and evaluated thick/subdivided hood per frame, not full cloth/groom/closed-volume collision proof",
+    "source-era rig migration warnings and source scripts disabled",
+    "offline preview, no production web integration"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "status": "RESEARCH_NOT_APPROVED",
+  "records": [
+    {
+      "title": "Eden river — composition V6",
+      "reference": "Genesis 2:10",
+      "existing_scene_id": null,
+      "kind": "image",
+      "path": "research/r9/landscape/candidate-v6/denoised.png",
+      "resolution": [
+        640,
+        360
+      ],
+      "note": "Establishing environment study, separate render from V7 motion. No matching existing scene.",
+      "study_id": "eden-v6-still",
+      "sha256": "51014670dc95c85079c5744b77b2b55a3afb1d09ac0487d68528ffb88d72ec13",
+      "bytes": 431300,
+      "receipt_media_hash_verified": true,
+      "receipt": {
+        "path": "research/r9/landscape/candidate-v6/review.json",
+        "sha256": "02b28cb946f84840c7e1676f0e3a84e7a6f0b9d617f46b6d85b7984d9e3450cd"
+      },
+      "scene_metadata_sha256": null,
+      "status": "RESEARCH_NOT_APPROVED",
+      "exact_scene_render": false
+    },
+    {
+      "title": "Eden river — motion V7",
+      "reference": "Genesis 2:10",
+      "existing_scene_id": null,
+      "kind": "video",
+      "path": "research/r9/landscape/motion-v7/Eden-R9-motion.mp4",
+      "resolution": [
+        480,
+        270
+      ],
+      "fps": 8,
+      "duration_seconds": 1.5,
+      "frames": 12,
+      "audio_stream_count": 0,
+      "related_still_id": "eden-v6-still",
+      "note": "Silent actual rendered water and camera motion; not a production replacement.",
+      "study_id": "eden-v7-motion",
+      "sha256": "607914d81368121bbbc04a9f27c4ba93f939aa2aa5be1696ad8b2594cf76e379",
+      "bytes": 307688,
+      "receipt_media_hash_verified": true,
+      "receipt": {
+        "path": "research/r9/landscape/motion-v7/motion-receipt.json",
+        "sha256": "04dd5785db26bfd93a895218ed13937ebcc6d309893111ca7b71d97bac710786"
+      },
+      "scene_metadata_sha256": null,
+      "status": "RESEARCH_NOT_APPROVED",
+      "exact_scene_render": false
+    },
+    {
+      "title": "Noah — native action portrait",
+      "reference": "Genesis 7:18 context",
+      "existing_scene_id": "noah",
+      "kind": "image",
+      "path": "research/r9/noah/Noah-R9-action-credited.jpg",
+      "resolution": [
+        480,
+        692
+      ],
+      "note": "Licensed Einar Rig (CC-BY) Blender Foundation | studio.blender.org. Credited portrait, distinct from motion study and exact original ark scene. Prior render receipt documents the uncredited source PNG, not this derivative JPEG.",
+      "study_id": "noah-r9-still",
+      "sha256": "6bbe0460480b332509a7d98217c094cedea7aa2055a975720141c3149d1e6018",
+      "bytes": 99480,
+      "receipt_media_hash_verified": false,
+      "receipt": {
+        "path": "research/r9/noah/action-receipt.json",
+        "sha256": "b8bdba245047d8301d427000eda0d6fb99be6f5e679b4a4a2afbd7681b17f7a0"
+      },
+      "scene_metadata_sha256": "1a24797d3d7fdfadfc531d6188c5001c51075d71d6ebf36499664f8b2a5b73ce",
+      "status": "RESEARCH_NOT_APPROVED",
+      "exact_scene_render": false
+    },
+    {
+      "title": "Noah — facial action study",
+      "reference": "Genesis 7:18 context",
+      "existing_scene_id": "noah",
+      "kind": "video",
+      "path": "research/r9/noah/Noah-R9-motion-credited.mp4",
+      "resolution": [
+        540,
+        780
+      ],
+      "fps": 12,
+      "duration_seconds": 1.0,
+      "frames": 12,
+      "audio_stream_count": 0,
+      "related_still_id": "noah-r9-still",
+      "note": "Licensed Einar Rig (CC-BY) Blender Foundation | studio.blender.org. Silent credited upscale of native 270×360 frames; not exact original ark scene.",
+      "study_id": "noah-r9-motion",
+      "sha256": "9166e12b014cace2caaf94f6b1785f3396bd3648897dc2904dfb8cafa125c270",
+      "bytes": 100687,
+      "receipt_media_hash_verified": true,
+      "receipt": {
+        "path": "research/r9/noah/motion-receipt.json",
+        "sha256": "8e777d711ea8e4419277fee9c41ac9d8b4652e7d652a400e6973d615a24deaf0"
+      },
+      "scene_metadata_sha256": "1a24797d3d7fdfadfc531d6188c5001c51075d71d6ebf36499664f8b2a5b73ce",
+      "status": "RESEARCH_NOT_APPROVED",
+      "exact_scene_render": false
+    },
+    {
+      "title": "Eden river — R10 cascade study",
+      "reference": "Genesis 2:10",
+      "existing_scene_id": null,
+      "kind": "image",
+      "path": "research/r10/landscape/candidate-v1/denoised.png",
+      "resolution": [
+        640,
+        360
+      ],
+      "note": "Actual R10 native layered wet-shore and water geometry; independent artistic approval not established.",
+      "study_id": "eden-r10-still",
+      "sha256": "1b50a1146ac68a29e82da916028db98f2cf5a11320e54df1d6263691708a508a",
+      "bytes": 427924,
+      "receipt_media_hash_verified": true,
+      "receipt": {
+        "path": "research/r10/landscape/candidate-v1/review.json",
+        "sha256": "68bc18ca57ad26e2f1bd780cd5054ca49ca2f42ce2320f8c78e362e797e772f7"
+      },
+      "scene_metadata_sha256": null,
+      "status": "RESEARCH_NOT_APPROVED",
+      "exact_scene_render": false
+    },
+    {
+      "title": "Noah — R10 storm vigil",
+      "reference": "Genesis 7:18 context",
+      "existing_scene_id": "noah",
+      "kind": "image",
+      "path": "research/r10/noah/Noah-R10-storm-vigil-credited.jpg",
+      "resolution": [
+        640,
+        900
+      ],
+      "note": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org. A credited R10 native character still, not original ark footage.",
+      "study_id": "noah-r10-still",
+      "sha256": "9f0c1791fb1ee92ba960590b1a1e328f69bcdc697598571974f2c37d716f5c19",
+      "bytes": 151950,
+      "receipt_media_hash_verified": true,
+      "receipt": {
+        "path": "research/r10/noah/credited-hero-receipt.json",
+        "sha256": "4c94b760df6f2d7a9393fee8c33f5840215666395eb4b4f91260322ce0da8d3e"
+      },
+      "scene_metadata_sha256": "1a24797d3d7fdfadfc531d6188c5001c51075d71d6ebf36499664f8b2a5b73ce",
+      "status": "RESEARCH_NOT_APPROVED",
+      "exact_scene_render": false
+    },
+    {
+      "title": "Noah — R10 native head and gaze action",
+      "reference": "Genesis 7:18 context",
+      "existing_scene_id": "noah",
+      "kind": "video",
+      "path": "research/r10/noah/Noah-R10-native-motion-credited.mp4",
+      "resolution": [
+        640,
+        896
+      ],
+      "fps": 10,
+      "duration_seconds": 1.0,
+      "frames": 10,
+      "audio_stream_count": 0,
+      "related_still_id": "noah-r10-still",
+      "note": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org. Actual 320×416 native FK/gaze frames, credited display upscale, all local post-pose evaluated hood clearance gates passed; not a full scene.",
+      "study_id": "noah-r10-motion",
+      "sha256": "bd11af34bda36c53cad0179661357c68f23a2d1e89f6e690aad17020308c30b9",
+      "bytes": 111452,
+      "receipt_media_hash_verified": true,
+      "receipt": {
+        "path": "research/r10/noah/r10-motion-receipt.json",
+        "sha256": "cdd905838890000955de3d596cacf5251f1d13f2c4cf404160c27857fb7dff54"
+      },
+      "scene_metadata_sha256": "1a24797d3d7fdfadfc531d6188c5001c51075d71d6ebf36499664f8b2a5b73ce",
+      "status": "RESEARCH_NOT_APPROVED",
+      "exact_scene_render": false
+    },
+    {
+      "title": "Eden — R10 grounded cascade",
+      "reference": "Genesis 2:10",
+      "existing_scene_id": null,
+      "kind": "image",
+      "path": "research/r10/landscape/candidate-v3/denoised.png",
+      "resolution": [
+        640,
+        360
+      ],
+      "note": "Grounded waterfall rock study, 229 sampled stones; not independent artistic approval.",
+      "study_id": "eden-r10-cascade-still",
+      "sha256": "99c0941dbd8b081ba9538ac959659405ec1c55d381a4f6f845de43dd4c36aa68",
+      "bytes": 424292,
+      "receipt_media_hash_verified": true,
+      "receipt": {
+        "path": "research/r10/landscape/candidate-v3/review.json",
+        "sha256": "a154cb7b16b6b50d97b5d8f194244e8c7e361b190867c6624d32f0aaa58d7873"
+      },
+      "scene_metadata_sha256": null,
+      "status": "RESEARCH_NOT_APPROVED",
+      "exact_scene_render": false
+    },
+    {
+      "title": "Eden — R10 native cascade motion",
+      "reference": "Genesis 2:10",
+      "existing_scene_id": null,
+      "kind": "video",
+      "path": "research/r10/landscape/cascade-motion/Eden-R10-cascade-motion.mp4",
+      "resolution": [
+        480,
+        270
+      ],
+      "fps": 8,
+      "duration_seconds": 1.0,
+      "frames": 8,
+      "audio_stream_count": 0,
+      "related_still_id": "eden-r10-cascade-still",
+      "note": "Actual distinct water geometry, camera and advected foam fields, re-evaluated sampled rock support; silent test, not fluid simulation.",
+      "study_id": "eden-r10-cascade-motion",
+      "sha256": "d61a7b64b4f731bcc99f8202aec1a10a75146957dc829bfceb46991f9189d950",
+      "bytes": 159577,
+      "receipt_media_hash_verified": true,
+      "receipt": {
+        "path": "research/r10/landscape/cascade-motion/motion-receipt.json",
+        "sha256": "1b02c595fb7c69dcdc448a78219f6709ed28425cf50dada37b14ec952f703c1c"
+      },
+      "scene_metadata_sha256": null,
+      "status": "RESEARCH_NOT_APPROVED",
+      "exact_scene_render": false
+    }
+  ]
+}

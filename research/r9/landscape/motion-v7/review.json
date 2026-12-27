@@ -1,0 +1,36 @@
+{
+  "resolution": [
+    480,
+    270
+  ],
+  "image_sha256": "9503067225b7bb72fa298507782bf9067eb62c52c8e13d50f2429ffcb98b8901",
+  "mean_luma": 0.29318381320503506,
+  "p05_luma": 0.08512627450980391,
+  "p95_luma": 0.5662381960784311,
+  "dark_fraction_below_3percent": 0.0129320987654321,
+  "bright_fraction_above_97percent": 0.0008256172839506173,
+  "green_dominance_average": 0.008884350036310822,
+  "engineering_checks": {
+    "actual_render": true,
+    "resolution_matches": true,
+    "uses_verified_3d_asset_groups": true,
+    "terrain_and_water_geometry_recorded": true
+  },
+  "artistic_review": {
+    "independent_score": null,
+    "target_minimum": 9.5,
+    "status": "RESEARCH_NOT_APPROVED",
+    "note": "First, middle and last actual denoised samples reviewed: unobstructed camera, improved submerged rock contact, distinct reflections and modest vegetation movement; still stylized geology and water texture, no independent 9.5/10 rating. 12 native frames at 8fps; motion preview, not production footage.",
+    "review_dimensions": [
+      "composition",
+      "light and color",
+      "physically believable surfaces and water",
+      "botanical depth and scale",
+      "story fidelity",
+      "motion and temporal stability",
+      "character performance where present",
+      "device and delivery quality"
+    ]
+  },
+  "production_replacement": false
+}

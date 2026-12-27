@@ -1,0 +1,31 @@
+{
+  "status": "PASS_DECODE",
+  "path": "Eden-R9-motion.mp4",
+  "sha256": "607914d81368121bbbc04a9f27c4ba93f939aa2aa5be1696ad8b2594cf76e379",
+  "rendered_frames": 12,
+  "decoded_frames": 12,
+  "resolution": [
+    480,
+    270
+  ],
+  "fps": 8,
+  "duration_seconds": 1.5,
+  "audio_streams": 0,
+  "guide_denoised_frame_hashes": {
+    "denoised-0000.png": "9503067225b7bb72fa298507782bf9067eb62c52c8e13d50f2429ffcb98b8901",
+    "denoised-0001.png": "c649f2e3663be6a0f1bb72be46988ebf4afe9ceedc8ca97bd6ef94f8e8c7751d",
+    "denoised-0002.png": "39e5a8f20aa05da4407649db0245a313ad347a99ddeae3bba1c8556fe94510d8",
+    "denoised-0003.png": "bbb7128c2e9210974c97b4c4e3821b261fb1e60c3d3c3ca6160b701545a86a9e",
+    "denoised-0004.png": "3477d56e29b49aea4a838a33c979c65cc53eb3992fc338157b10a402d9586b95",
+    "denoised-0005.png": "665f6f793860bb8285e1974cb608795d3043e88acf9cfef311cd448b0218e04b",
+    "denoised-0006.png": "9498f6b0fb62d6e2a4819330cd2177032afa63431844e0d2039cdfdaa4898937",
+    "denoised-0007.png": "7188b76f3aaed1c82004148353e57492fb149f191c61ec6eb4d568ac1a410624",
+    "denoised-0008.png": "daf35f6f95b668ae0ec7b16ebf3b7b57ae15fb3fe611878f9bc94d841ce1506f",
+    "denoised-0009.png": "8d658a7116b11d27c1b86b5854d668c136fcc020e319f70ed7c3ca619cb25198",
+    "denoised-0010.png": "24f169716517b6203489dd106a717d185690784ee5d78c933bd3d135442ed27f",
+    "denoised-0011.png": "dfe9d2d607e48e8718508646252bf20c65fcbab97b087d42557fa0175347cf36"
+  },
+  "camera_poses_unique": 12,
+  "water_geometries_unique": 12,
+  "limitations": "Actual native sampled frames, independently denoised, silent; not temporally interpolated. No artistic or temporal flicker guarantee."
+}

@@ -1,0 +1,157 @@
+{
+  "asset_credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "adaptation": "Noah period character study; legally licensed derivative, not original sculpt",
+  "identity_delta_max_m": 0.007980691682401893,
+  "shape_keys_modified": 66,
+  "relief_texture_edits": [
+    {
+      "image": "disp_default",
+      "size": [
+        4096,
+        4096
+      ],
+      "changed_pixels": 1028450
+    },
+    {
+      "image": "shapes-E-F-DEFAULT-DETAIL",
+      "size": [
+        4096,
+        4096
+      ],
+      "changed_pixels": 1028450
+    },
+    {
+      "image": "shapes-A-B-C-D",
+      "size": [
+        4096,
+        4096
+      ],
+      "changed_pixels": 1028450
+    }
+  ],
+  "groom_edits": [
+    {
+      "object": "GEO-einar_beard",
+      "curves": 21970,
+      "method": "root-preserving tip length variation"
+    },
+    {
+      "object": "GEO-einar_beard.messy",
+      "curves": 3889,
+      "method": "root-preserving tip length variation"
+    }
+  ],
+  "period_mantle_vertices": 6960,
+  "period_mantle_faces": 6768,
+  "period_tunic_vertices": 6480,
+  "period_tunic_faces": 6336,
+  "period_hood_vertices": 6497,
+  "period_hood_faces": 6336,
+  "drape_candidate_admitted": true,
+  "woven_uv_normal_height_layers": true,
+  "continuous_extended_hood_cape": true,
+  "source_head_action": {
+    "head_control": "FK-Head",
+    "target_control": "MSTR-TGT-Eyes",
+    "requested_yaw_degrees": -10.0,
+    "requested_pitch_degrees": -1.5,
+    "evaluated_head_vertices": 4596,
+    "max_head_mesh_displacement_mm": 21.81662813911222,
+    "vertices_moved_over_0_1mm": 4459,
+    "approximate_pupil_axis_changes_deg": {
+      "L": 11.983354698319552,
+      "R": 11.951856619278729
+    },
+    "full_rig_validation": false
+  },
+  "post_pose_head_hood_clearance": {
+    "head_mesh_vertices": 4596,
+    "near_vertices": 291,
+    "before_min_mm": 14.97570681385696,
+    "after_predicted_min_mm": 14.97570681385696,
+    "vertex_corrections": 0,
+    "max_shift_mm": 0.0,
+    "max_edge_shift_mm": 0.0,
+    "admitted": true,
+    "method": "post-pose base hood vs evaluated native head triangle nearest-surface clearance (not watertight cloth or full groom collision)"
+  },
+  "r10_artistic_macro_folds": true,
+  "r10_motivated_warm_cool_lighting": true,
+  "chest_pleat_asymmetry": true,
+  "period_rope_and_ark_ribs": true,
+  "scalp_groom_hidden_to_remove_source_specific_forehead_sweep": true,
+  "actual_head_cloth_clearance": {
+    "actual_head_evaluated_vertices": 4596,
+    "tested_near_surface_vertices": 438,
+    "vertices_corrected": 0,
+    "max_projection_mm": 0.0,
+    "minimum_post_projection_near_signed_clearance_mm": 13.859380036592484,
+    "method": "local actual-head mesh nearest triangle + outward normal, not watertight signed volume",
+    "projection_admitted": true
+  },
+  "authored_facial_action_values": {
+    "A_EyebrowRaise_Inner.L": 0.25,
+    "A_EyebrowRaise_Inner.R": 0.18000000715255737,
+    "A_UpperEyelid_Up.L": 0.10999999940395355,
+    "A_UpperEyelid_Up.R": 0.09000000357627869,
+    "C_LipsSmile.L": 0.017999999225139618,
+    "C_LipsSmile.R": 0.012000000104308128
+  },
+  "render": [
+    640,
+    832,
+    48
+  ],
+  "source_scripts_executed": false,
+  "status": "PASS_SOURCE_ERA_R10_RENDER_DENOISE_AGX_RAW_IMAGE_DECODE_AND_HEAD_EYE_RESPONSE",
+  "blender_version": "3.5.1",
+  "source_file_version": [
+    3,
+    5,
+    3
+  ],
+  "official_blender_archive_sha256": "d82ae7ef60eab20b154826c4f21b72ae001eac935646cd2994c5d4a5136f7f1c",
+  "source_era_rig_compatibility_fixed": false,
+  "source_generation_migration_warnings": {
+    "attribute_geometry": 24,
+    "invalid_driver": 42,
+    "generated_wood_weighted_normals_warnings": 0
+  },
+  "source_sha256": "f426f9b92d4181b2a2ff4be41d2456e9a300421f43a55105fb8d39c3f7147e04",
+  "raw_filmic_sha256": "31c9badd32b515c32f9144cef976b30e8aedfde45ecf94c50c6ece1ae2a83877",
+  "same_linear_render_raw_agx_sha256": "64ea34129962244ae5c1fd2e519fb5e635300081fdcb96baf9a71d6f447165ae",
+  "denoised_agx_sha256": "1919f52cc627ef258f8106b2ddb13c2231e3baf7cf0bc0713d62d10dc0f627a9",
+  "oidn_filter_seconds": 0.8859750000000001,
+  "resolution": [
+    640,
+    832
+  ],
+  "maximum_spp": 48,
+  "peak_cycles_memory_mb": 5131.51,
+  "pose_proof_scope": "actual source control response from before/after evaluated head base-level vertex geometry and approximate pupil pole axes; post-pose evaluated local nearest surface check of hood base mesh, not closed-volume, groom or full-rig cloth certification.",
+  "r9_reference_sha256": "11c8ed79d994490beaf05009151148605b39b4547b0c6f2350c66f55d4602254",
+  "display_statistics": {
+    "R9": {
+      "luma_quantiles_01_05_50_95_99": [
+        0.0,
+        0.07531215955540536,
+        0.3874353008270264,
+        0.6748643331050873,
+        0.8933356926321983
+      ],
+      "black_fraction": 0.03746327457264957,
+      "white_fraction": 0.0
+    },
+    "R10": {
+      "luma_quantiles_01_05_50_95_99": [
+        0.0,
+        0.01339607912460342,
+        0.1950658869422972,
+        0.5910948457503308,
+        0.8112502073287964
+      ],
+      "black_fraction": 0.04747032752403846,
+      "white_fraction": 0.0
+    }
+  }
+}

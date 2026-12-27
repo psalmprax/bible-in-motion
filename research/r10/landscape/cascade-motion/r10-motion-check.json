@@ -1,0 +1,21 @@
+{
+  "status": "PASS_R10_NATIVE_FOAM_AND_GEOMETRY",
+  "frames": 8,
+  "fps": 8,
+  "unique_foam_fields": 8,
+  "unique_water_geometry": 8,
+  "unique_camera_poses": 8,
+  "sampled_support": {
+    "status": "PASS_SAMPLED_TERRAIN_SUPPORT",
+    "post_transform_recomputed": true,
+    "rocks_checked": 229,
+    "sampled_lowest_vertices": 21984,
+    "max_final_gap_m": -0.021999973525247296,
+    "max_lowering_m": 0.03281462032640412,
+    "rocks_repositioned": 15,
+    "limitations": "Transform-time sampled low vertex heights against the analytic terrain height function; deterministic downward correction. Not an exact closed mesh collision/structural stability proof."
+  },
+  "scope": "Technical native sampled render, no fluid dynamical or artistic quality proof.",
+  "render_receipt_sha256": "acdbdc8d94d46b1e8f65a1349bf5d2b10524ef0818bf860d826dad94c4bda880",
+  "decode_receipt_sha256": "1b02c595fb7c69dcdc448a78219f6709ed28425cf50dada37b14ec952f703c1c"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS_ACTUAL_RENDER_MOTION_FACE_GEOMETRY_AND_VIDEO_DECODE",
+  "frame_count": 12,
+  "distinct_raw_frames": 12,
+  "distinct_denoised_frames": 12,
+  "source_resolution": [
+    270,
+    360
+  ],
+  "credited_delivery_size": [
+    540,
+    780
+  ],
+  "fps": 12,
+  "duration_seconds": 1.0,
+  "audio_stream_count": 0,
+  "face_geometry_max_displacement_m": 0.0013333918759599328,
+  "nonzero_face_moving_frames": 10,
+  "mean_abs_pixel_change_first_last": 20.61920166015625,
+  "native_video_sha256": "8de167f31efec30e1a36d68f62bfd152948df695216eaf4f59c66b5648a0c645",
+  "credited_video_sha256": "9166e12b014cace2caaf94f6b1785f3396bd3648897dc2904dfb8cafa125c270",
+  "source_sha256": "38fa97cd0dc1ee96328ad06c7ba23763a71acefb27c9610f86e4d7126a7e6300",
+  "face_receipt_sha256": "5bd7d72fd0f41f6aaa54a6763dc3e0fcd03d4eb966cbdff61100e2b48908dbdc",
+  "credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "limitations": [
+    "bounded 1-second action study, 12 actual frames, low-resolution CPU render",
+    "actual authored facial shape change and camera/rain movement, not full upper-body animation",
+    "older-source rig migration warnings and source scripts disabled",
+    "offline preview, no production web integration"
+  ]
+}

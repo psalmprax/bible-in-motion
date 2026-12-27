@@ -1,0 +1,36 @@
+{
+  "resolution": [
+    960,
+    540
+  ],
+  "image_sha256": "1256ea6e8e1d3f88a6e672e34860b17a710f407c19b12796c1d3d5ac74f257b3",
+  "mean_luma": 0.36842634789851125,
+  "p05_luma": 0.1291270588235294,
+  "p95_luma": 0.7096109803921569,
+  "dark_fraction_below_3percent": 0.000615354938271605,
+  "bright_fraction_above_97percent": 2.507716049382716e-05,
+  "green_dominance_average": 0.010399797264584846,
+  "engineering_checks": {
+    "actual_render": true,
+    "resolution_matches": true,
+    "uses_verified_3d_asset_groups": true,
+    "terrain_and_water_geometry_recorded": true
+  },
+  "artistic_review": {
+    "independent_score": null,
+    "target_minimum": 9.5,
+    "status": "RESEARCH_NOT_APPROVED",
+    "note": "Editorial visual estimate 6.7/10, not independently rated: real textured trees, modestly convincing sunlight and flowing river; repeated tree silhouettes, sandy bright banks, weak water reflections, flat uniform lighting and plainly constructed cascade remain below target. V4 prepared for actual rendered comparison.",
+    "review_dimensions": [
+      "composition",
+      "light and color",
+      "physically believable surfaces and water",
+      "botanical depth and scale",
+      "story fidelity",
+      "motion and temporal stability",
+      "character performance where present",
+      "device and delivery quality"
+    ]
+  },
+  "production_replacement": false
+}

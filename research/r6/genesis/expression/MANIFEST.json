@@ -1,0 +1,66 @@
+[
+  {
+    "filename": "eye-left-opened-up.target",
+    "tree_sha": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+    "git_blob_sha": "043487311dd8e1eae98cc8d335585f2185aaf7b6",
+    "sha256": "c379cbc9106315180fc5646ff8fd063268f47d2f564598606559d82a589c1310",
+    "license": "CC0 1.0",
+    "source_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/expression/units/caucasian/eye-left-opened-up.target"
+  },
+  {
+    "filename": "eye-right-opened-up.target",
+    "tree_sha": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+    "git_blob_sha": "bfdefbf44ceaaf5fe929ac9d4803934737bc5cc7",
+    "sha256": "1e342b3b0731d5cdbd5e223817303c0364782f0de52887cc3e414fdb451c184f",
+    "license": "CC0 1.0",
+    "source_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/expression/units/caucasian/eye-right-opened-up.target"
+  },
+  {
+    "filename": "eyebrows-left-inner-up.target",
+    "tree_sha": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+    "git_blob_sha": "4a53c7be25173be8e14692dacb6562340c5b8069",
+    "sha256": "2fa94d522d54bb33078c72ac111da75005b5b2bf495d647c6e9fd5b41245b287",
+    "license": "CC0 1.0",
+    "source_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/expression/units/caucasian/eyebrows-left-inner-up.target"
+  },
+  {
+    "filename": "eyebrows-left-up.target",
+    "tree_sha": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+    "git_blob_sha": "e67c79a77e01ed938b3008eb1d28a1d9e662c2ec",
+    "sha256": "4f770b7281ed9502c2e164850e41265310a445d0534bbc9a8faa949c05677775",
+    "license": "CC0 1.0",
+    "source_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/expression/units/caucasian/eyebrows-left-up.target"
+  },
+  {
+    "filename": "eyebrows-right-inner-up.target",
+    "tree_sha": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+    "git_blob_sha": "e4824f320fced97f03f94e0b67e3f974cd323b7b",
+    "sha256": "c97c24303a308d042f353e00038f35bc15b0d253cbdc9213dbe50fb01809893c",
+    "license": "CC0 1.0",
+    "source_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/expression/units/caucasian/eyebrows-right-inner-up.target"
+  },
+  {
+    "filename": "eyebrows-right-up.target",
+    "tree_sha": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+    "git_blob_sha": "3efb6f0aafab20ef882ee28a1c2980daa93c98a6",
+    "sha256": "496a446cb77aad463dfd952a8a648e758ee0954c64a96a4e4412f9a042391881",
+    "license": "CC0 1.0",
+    "source_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/expression/units/caucasian/eyebrows-right-up.target"
+  },
+  {
+    "filename": "mouth-corner-puller.target",
+    "tree_sha": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+    "git_blob_sha": "d68d7ad1f2b34d63e160a032704fe511279c7f0c",
+    "sha256": "75ec1f2356c381aa44065f2b812daafae85c5a918843b978d04cf6d8bc79dbe4",
+    "license": "CC0 1.0",
+    "source_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/expression/units/caucasian/mouth-corner-puller.target"
+  },
+  {
+    "filename": "mouth-open.target",
+    "tree_sha": "a8bc2d54ff0ac92e78ff71431b1023eda42bf482",
+    "git_blob_sha": "b311ca53b5adc1e1494ab95aafb11b8d9ef76ec5",
+    "sha256": "07377ba3a3eb1b92b00029908f896ea1f8cc50356789f54268d897f2e89c2843",
+    "license": "CC0 1.0",
+    "source_url": "https://raw.githubusercontent.com/makehumancommunity/makehuman/a8bc2d54ff0ac92e78ff71431b1023eda42bf482/makehuman/data/targets/expression/units/caucasian/mouth-open.target"
+  }
+]

@@ -1,0 +1,140 @@
+{
+  "status": "PASS_SOURCE_AND_RENDER_RECEIPTS",
+  "source_archive": "Blender Studio Human Base Meshes 1.4.1 (CC0)",
+  "source_archive_sha256": "811f43accbb31a88266d932f8f5563b2d13586fca0ba2693aad1f5fe582b3515",
+  "professional_reference_credit": "Einar Rig (CC-BY) Blender Foundation | studio.blender.org",
+  "hero_resolution": [
+    540,
+    702
+  ],
+  "hero_max_spp": 48,
+  "hero_raw_sha256": "58937c14bcd3fcfbe22bb45fdb09b5e272d98993593cc814ac55d6400d61e574",
+  "hero_denoised_sha256": "8c36a836f031654474eb96aacf9c0bcc4d78c5f38c3939a2b4bef867c1cb3199",
+  "workspace_hero_renderer_sha256": "7299b1ba5a8352ef420af24972ef9829fcdc4b7f2229b5c935bb8e3e52ff4ac0",
+  "workspace_hero_graft_sha256": "5d0ab6c783ecd5849b36abfd528544dc9e345141abc40745b3eacef6d53a50d5",
+  "portable_hero_renderer_sha256": "705d81e01bc2ff117caa679b84e218b7d1700f7648f507fb588a45bee7b7bcf9",
+  "portable_hero_graft_sha256": "5d0ab6c783ecd5849b36abfd528544dc9e345141abc40745b3eacef6d53a50d5",
+  "portability_note": "Relative asset paths, compact exact selected-source bundle rather than original full archive. Later experimental morph/eye shader variants separate.",
+  "hero_geometry": {
+    "eyes": {
+      "L": {
+        "vertices": 6240,
+        "faces": 6144,
+        "iris_diameter_m": 0.0118
+      },
+      "R": {
+        "vertices": 6240,
+        "faces": 6144,
+        "iris_diameter_m": 0.0118
+      }
+    },
+    "gaze": {
+      "L": {
+        "error_deg": 0.0,
+        "turn_deg": 25.755572727965685
+      },
+      "R": {
+        "error_deg": 0.0,
+        "turn_deg": 21.093178025035552
+      }
+    },
+    "head_graft": {
+      "source_kind": "animation",
+      "vertices": 12950,
+      "faces": 12948,
+      "eye_scale": 0.9076958052898372,
+      "eye_alignment_error_m": 0.0,
+      "surface_map_p50_m": 0.00515033770352602,
+      "surface_map_p95_m": 0.014091025106608868,
+      "surface_map_max_m": 0.048297908157110214,
+      "normalized_weight_sum_max_error": 2.384185791015625e-07,
+      "native_sclera_vertices_each": 546,
+      "native_iris_vertices_each": 400,
+      "outer_eye_optics": "Radial iris approximation on source outer sclera; independent inner iris retained, not full cornea refraction",
+      "identity_morph": "Restrained original jaw, chin and brow shape adjustments; near eyelids protected",
+      "skin": "geometry-aligned procedural zones + CC-BY statistical microtexture; original UV mapping retained for diagnostics, not used as color",
+      "note": "Barycentric rig weight projection; graft tested as bust, not a fully validated facial rig."
+    },
+    "wardrobe": {
+      "status": "PASS",
+      "source_boundary_vertices": 84,
+      "tube_vertices": 672,
+      "tube_faces": 672,
+      "radius_m": 0.0014,
+      "mean_neckline_z_m": 1.4970894072737013,
+      "groups": 15
+    }
+  },
+  "limitations": [
+    "Standalone bust graft, old body hidden in close-up; not a full-body replacement",
+    "Nearest transfer map has up to 48.3 mm deviation; not validated full facial performance",
+    "Radial approximate outer-eye optics, not physical layered refraction",
+    "Released user-facing portrait is still visibly stylized. No 9.9 claim."
+  ],
+  "male_trial": {
+    "status": "PASS_RENDER_DENOISE_AND_IMAGE_DECODE",
+    "resolution": [
+      420,
+      546
+    ],
+    "spp": 24,
+    "raw_sha256": "1ae650c11ddfaf76ce31c69cb98c5f9492199a07b30facd64be3623191d542b5",
+    "denoised_sha256": "a77da65b2bffa86682db4d0aea8a2d6cf27d66f92ece0857f84de6ae4bf77585",
+    "geometry": {
+      "eyes": {
+        "L": {
+          "vertices": 6240,
+          "faces": 6144,
+          "iris_diameter_m": 0.0118
+        },
+        "R": {
+          "vertices": 6240,
+          "faces": 6144,
+          "iris_diameter_m": 0.0118
+        }
+      },
+      "gaze": {
+        "L": {
+          "error_deg": 0.0,
+          "turn_deg": 98.05541832856449
+        },
+        "R": {
+          "error_deg": 0.0,
+          "turn_deg": 152.63567172200064
+        }
+      },
+      "head_graft": {
+        "source_kind": "animation",
+        "vertices": 61652,
+        "faces": 61500,
+        "eye_scale": 0.8907528255214465,
+        "eye_alignment_error_m": 3.5256357768577704e-12,
+        "surface_map_p50_m": 0.0047032395377755165,
+        "surface_map_p95_m": 0.013712083920836449,
+        "surface_map_max_m": 0.023874469101428986,
+        "normalized_weight_sum_max_error": 2.384185791015625e-07,
+        "native_sclera_vertices_each": 546,
+        "native_iris_vertices_each": 400,
+        "outer_eye_optics": "Radial iris approximation on source outer sclera; independent inner iris retained, not full cornea refraction",
+        "identity_morph": "Restrained original jaw, chin and brow shape adjustments; near eyelids protected",
+        "skin": "geometry-aligned procedural zones + CC-BY statistical microtexture; original UV mapping retained for diagnostics, not used as color",
+        "note": "Barycentric rig weight projection; graft tested as bust, not a fully validated facial rig."
+      },
+      "wardrobe": {
+        "status": "PASS",
+        "source_boundary_vertices": 84,
+        "tube_vertices": 672,
+        "tube_faces": 672,
+        "radius_m": 0.0014,
+        "mean_neckline_z_m": 1.4970894072737013,
+        "groups": 15
+      }
+    },
+    "verdict": "Anatomical alternate, not matched resolution or proven visual win; groom is visibly over-smoothed."
+  },
+  "portable_morph_test": {
+    "status": "PASS_GEOMETRIC_SCREEN",
+    "receipt": "../receipts/portable-morph-receipt.json",
+    "limitations": "Four localized shape controls; numerical individual-target tests, not in hero or validated full performance."
+  }
+}

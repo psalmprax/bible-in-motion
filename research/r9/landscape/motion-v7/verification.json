@@ -1,0 +1,110 @@
+{
+  "status": "PASS_ENGINEERING_ONLY",
+  "rendered_frames": 12,
+  "frame_size": [
+    480,
+    270
+  ],
+  "camera_poses_unique": 12,
+  "water_geometries_unique": 12,
+  "image_sha256_unique": 12,
+  "rows": [
+    {
+      "frame": 0,
+      "mean_luma": 0.24961732954871296,
+      "p05_luma": 0.007560000447090715,
+      "p95_luma": 0.6555868832737204,
+      "dark_pixel_fraction": 0.10229938271604938,
+      "bright_pixel_fraction": 0.000787037037037037
+    },
+    {
+      "frame": 1,
+      "mean_luma": 0.25025275705802896,
+      "p05_luma": 0.007560000447090715,
+      "p95_luma": 0.6563283342099188,
+      "dark_pixel_fraction": 0.1008641975308642,
+      "bright_pixel_fraction": 0.0010030864197530865
+    },
+    {
+      "frame": 2,
+      "mean_luma": 0.2506588586877827,
+      "p05_luma": 0.007843137718737125,
+      "p95_luma": 0.656958922407627,
+      "dark_pixel_fraction": 0.09994598765432099,
+      "bright_pixel_fraction": 0.0007175925925925926
+    },
+    {
+      "frame": 3,
+      "mean_luma": 0.25153873941354693,
+      "p05_luma": 0.009247843351121991,
+      "p95_luma": 0.6561006087332963,
+      "dark_pixel_fraction": 0.09617283950617284,
+      "bright_pixel_fraction": 0.0009104938271604938
+    },
+    {
+      "frame": 4,
+      "mean_luma": 0.2522827598373062,
+      "p05_luma": 0.010364706162270157,
+      "p95_luma": 0.6595453536260121,
+      "dark_pixel_fraction": 0.09587191358024691,
+      "bright_pixel_fraction": 0.000779320987654321
+    },
+    {
+      "frame": 5,
+      "mean_luma": 0.253059054856028,
+      "p05_luma": 0.010930980671942233,
+      "p95_luma": 0.6594561379450559,
+      "dark_pixel_fraction": 0.09302469135802469,
+      "bright_pixel_fraction": 0.0005787037037037037
+    },
+    {
+      "frame": 6,
+      "mean_luma": 0.2529383271053048,
+      "p05_luma": 0.010930980671942233,
+      "p95_luma": 0.6578805694115162,
+      "dark_pixel_fraction": 0.09402006172839507,
+      "bright_pixel_fraction": 0.0005015432098765432
+    },
+    {
+      "frame": 7,
+      "mean_luma": 0.25310762274991155,
+      "p05_luma": 0.011481568874418736,
+      "p95_luma": 0.6588742948424815,
+      "dark_pixel_fraction": 0.09183641975308642,
+      "bright_pixel_fraction": 0.0005555555555555556
+    },
+    {
+      "frame": 8,
+      "mean_luma": 0.2535737306197008,
+      "p05_luma": 0.011481568874418736,
+      "p95_luma": 0.6597388438105584,
+      "dark_pixel_fraction": 0.09098765432098765,
+      "bright_pixel_fraction": 0.0004938271604938272
+    },
+    {
+      "frame": 9,
+      "mean_luma": 0.2540087665686278,
+      "p05_luma": 0.011481568874418736,
+      "p95_luma": 0.6597699810636038,
+      "dark_pixel_fraction": 0.09011574074074075,
+      "bright_pixel_fraction": 0.0006018518518518519
+    },
+    {
+      "frame": 10,
+      "mean_luma": 0.25402620863217873,
+      "p05_luma": 0.011481568874418736,
+      "p95_luma": 0.6604187653386578,
+      "dark_pixel_fraction": 0.08998456790123457,
+      "bright_pixel_fraction": 0.0006558641975308642
+    },
+    {
+      "frame": 11,
+      "mean_luma": 0.25500105227122893,
+      "p05_luma": 0.0117647061124444,
+      "p95_luma": 0.6613309221470353,
+      "dark_pixel_fraction": 0.08842592592592592,
+      "bright_pixel_fraction": 0.0006558641975308642
+    }
+  ],
+  "limitations": "Pixel statistics and actual geometry changes do not certify artistic quality or lack of visible temporal artifacts."
+}

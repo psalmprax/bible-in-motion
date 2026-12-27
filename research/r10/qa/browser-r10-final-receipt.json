@@ -1,0 +1,652 @@
+{
+  "status": "PASS",
+  "viewport_studies": [
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "eden-v6-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "eden-v7-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1.5,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "noah-r9-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          480,
+          692
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "noah-r9-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          540,
+          780
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "eden-r10-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "noah-r10-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          900
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "noah-r10-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          640,
+          896
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "eden-r10-cascade-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "study_id": "eden-r10-cascade-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "eden-v6-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "eden-v7-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1.5,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "noah-r9-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          480,
+          692
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "noah-r9-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          540,
+          780
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "eden-r10-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "noah-r10-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          900
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "noah-r10-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          640,
+          896
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "eden-r10-cascade-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        430,
+        800
+      ],
+      "study_id": "eden-r10-cascade-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "eden-v6-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "eden-v7-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1.5,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "noah-r9-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          480,
+          692
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "noah-r9-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          540,
+          780
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "eden-r10-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "noah-r10-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          900
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "noah-r10-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          640,
+          896
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "eden-r10-cascade-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "study_id": "eden-r10-cascade-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "eden-v6-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "eden-v7-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1.5,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "noah-r9-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          480,
+          692
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "noah-r9-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          540,
+          780
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "eden-r10-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "noah-r10-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          900
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "noah-r10-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          640,
+          896
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "eden-r10-cascade-still",
+      "kind": "image",
+      "observed": {
+        "resolution": [
+          640,
+          360
+        ]
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": false
+    },
+    {
+      "viewport": [
+        1366,
+        768
+      ],
+      "study_id": "eden-r10-cascade-motion",
+      "kind": "video",
+      "observed": {
+        "resolution": [
+          480,
+          270
+        ],
+        "duration": 1,
+        "paused": true,
+        "muted": true
+      },
+      "horizontal_overflow": false,
+      "playback_exercised": true
+    }
+  ],
+  "negative_controls": [
+    "return_to_distinct_still_restores_focus",
+    "R10_motion_uses_its_own_still",
+    "R10_cascade_uses_its_own_still",
+    "video_hash_mismatch",
+    "receipt_hash_mismatch",
+    "video_dimensions_mismatch",
+    "video_duration_mismatch",
+    "video_byte_length_mismatch",
+    "video_path_escape",
+    "external_url",
+    "redirect_refused",
+    "rapid_switch_no_stale_media",
+    "cross_scene_related_still_refused"
+  ],
+  "production_changed": false,
+  "source_sha256": {
+    "study-manifest.json": "2a642f6b3ff3ffc24395659d5894bb21caf8f085efc0e382d7d9c1d308fdea45",
+    "preview.html": "ea16d68b6b8b54408fe03b52568ce571485c782efbcb1fa310f05f3139c9dfc2",
+    "preview.js": "32011d686bec669e32c232e2375d786c15a201bc9cb4765ebe993d5f0650bd37"
+  },
+  "browser_version": "159.0.8154.112",
+  "page_errors": []
+}

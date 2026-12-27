@@ -1,0 +1,55 @@
+{
+  "status": "PASS_RENDER",
+  "asset_counts": {
+    "island_tree_01": 1303928,
+    "island_tree_02": 874494,
+    "fern_02": 4337,
+    "rock_moss_set_01": 33988,
+    "pine_roots": 86788,
+    "moss_01": 204,
+    "grass_medium_02": 7031,
+    "shrub_03": 5905,
+    "shrub_04": 18285,
+    "shrub_sorrel_01": 2844
+  },
+  "instance_counts": {
+    "island_tree_01": 8,
+    "island_tree_02": 12,
+    "rock_moss_set_01": 50,
+    "pine_roots": 5,
+    "fern_02": 290,
+    "moss_01": 480,
+    "shrub_03": 130,
+    "grass_medium_02": 283,
+    "shrub_sorrel_01": 41,
+    "shrub_04": 126
+  },
+  "actual_terrain_vertices": 52961,
+  "actual_water_vertices": 30623,
+  "frames": [
+    {
+      "frame": 0,
+      "camera": [
+        0.14000000059604645,
+        -3.950000047683716,
+        1.1200000047683716
+      ],
+      "water_surface_sha256": "862ebfd3616b538ddf5f3ae0f6060509c61cd06da2b940fd76651ddcdfc08f4f",
+      "render_seconds": 139.10477948188782,
+      "png_sha256": "7b5ae9a29cb111c5508d7a3c4db46abf0cab0ee24c7834504a93a5d176f44371"
+    }
+  ],
+  "samples": 48,
+  "resolution": [
+    960,
+    540
+  ],
+  "fps": 24,
+  "shot": "stream",
+  "limits": [
+    "Source trees are shared static geometry; only fern clumps and actual water mesh are time animated.",
+    "HDRI contributes real world illumination and distant dome visibility; central scene uses actual meshes.",
+    "CC0 official assets, no generative video, no audio.",
+    "Offline research render, not integrated in deployed app. No artistic score asserted."
+  ]
+}

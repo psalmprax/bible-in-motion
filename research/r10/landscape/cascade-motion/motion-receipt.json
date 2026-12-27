@@ -1,0 +1,27 @@
+{
+  "status": "PASS_DECODE",
+  "path": "Eden-R10-cascade-motion.mp4",
+  "sha256": "d61a7b64b4f731bcc99f8202aec1a10a75146957dc829bfceb46991f9189d950",
+  "rendered_frames": 8,
+  "decoded_frames": 8,
+  "resolution": [
+    480,
+    270
+  ],
+  "fps": 8,
+  "duration_seconds": 1.0,
+  "audio_streams": 0,
+  "guide_denoised_frame_hashes": {
+    "denoised-0000.png": "d325e54206871c85558122df4019d8ea39f67cb231a7d5c31169abd89c004843",
+    "denoised-0001.png": "7536fd210c78c1efa02667565a8dbeecb42bdecc447e4f4b59b2da5fc0bd5827",
+    "denoised-0002.png": "9444c8f107cdc13d80490f2502e71fc6f3768447f803a500321e6e33c386f976",
+    "denoised-0003.png": "0f24f98295773979851da0fb9b6d9bd3f09fc7ae8bfbb7ce763dfa8a321bd833",
+    "denoised-0004.png": "a02903fa84c27b0afb91959158d59a20a32ef132e1ec24057be34945bb2b4c28",
+    "denoised-0005.png": "517ddd639487fbbad776fdc5e3a5adb8d012abd9876b8c7b2d07bafdfaa767c8",
+    "denoised-0006.png": "395e2e36b9a51f489d1b92d0a03dbb71b07af8a8e06cd6645f6f465a585efd23",
+    "denoised-0007.png": "4c6ed88297c85ed8bc49651eb08242023cbcaa4fa5c04af3453967a2e470d191"
+  },
+  "camera_poses_unique": 8,
+  "water_geometries_unique": 8,
+  "limitations": "Actual native sampled frames, independently denoised, silent; not temporally interpolated. No artistic or temporal flicker guarantee."
+}
