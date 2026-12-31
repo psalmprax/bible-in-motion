@@ -3,7 +3,7 @@ import functools,threading,http.server,pathlib,json,base64,io,hashlib,os
 from playwright.sync_api import sync_playwright
 from PIL import Image,ImageDraw,ImageFont
 import numpy as np
-R=pathlib.Path(__file__).parents[1]/'repo/real-view';O=pathlib.Path(__file__).parent/'final-render';O.mkdir(exist_ok=True)
+P=pathlib.Path(__file__).resolve().parent;R=pathlib.Path(os.environ.get('BIBLE_WEB',str(P.parents[1]/'real-view')));O=pathlib.Path(os.environ.get('BIBLE_R16_OUT',str(P/'r16-ci-output')));O.mkdir(parents=True,exist_ok=True)
 class Q(http.server.SimpleHTTPRequestHandler):
  def log_message(self,*a):pass
 s=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=str(R)));threading.Thread(target=s.serve_forever,daemon=True).start();u=f'http://127.0.0.1:{s.server_port}'

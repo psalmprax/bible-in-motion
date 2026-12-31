@@ -64,3 +64,38 @@ R18 character/prop pilots are deliberately **opt-in**. They coexist in one rende
 - [Android R16 source](android-r16/) is a separately built native preview shell. It applies the Android-specific index/app patches at build time, rather than modifying the ordinary web source. The large APK is not checked into Git. No device validation or production deployment claim.
 
 The optional photographic assets preserve the supplied actor silhouettes/timing but are not new physical 3D rigs or speech-synchronized photoreal animations. Experimental texture-transfer improvements incur additional storage. Published here to stage for review, not production release.
+
+## Preview CI (stage)
+
+The [preview workflow](.github/workflows/ci.yml) runs isolated, non-deploying
+web and Android validation for stage pushes and pull requests targeting stage.
+It validates 565 unique route identities, the 557-row original-scene ledger,
+the R16 artwork hashes, local asset references, and JavaScript syntax. It runs
+the existing combined R16/R18 browser regression (including intentional
+missing-asset fallbacks), the representative Cinema/Classic renderer checks,
+and the existing Android preview build and package verifier with all four
+host-JVM test classes and the packaged desktop browser bridge test.
+Historical visual and Android receipts are retained unchanged; fresh CI
+receipts are uploaded separately, without the APK or its temporary debug key.
+
+Local checks (from this directory):
+
+```sh
+python3 scripts/check_stage_assets.py
+CHROMIUM=/path/to/chrome BIBLE_TEST_OUT="$PWD/.ci-work/r18" \
+  python3 experiments/r18-integration/test_combined_stage.py
+R16_CHROMIUM=/path/to/chrome BIBLE_R16_OUT="$PWD/.ci-work/r16" \
+  python3 experiments/r16-director/test-final.py
+ANDROID_HOME=/path/to/sdk BIBLE_JSON_JAR=/path/to/json-20240303.jar \
+  BIBLE_CHROMIUM=/path/to/chrome bash scripts/verify_android_preview.sh
+```
+
+The Android verifier builds from the live checked-in `real-view/` edition,
+including the existing opt-in R18 assets; it does not regenerate raw film
+frames or overwrite the frozen R16 receipts. Without a local Java compiler,
+set `BIBLE_ECJ_JAR` to the checked ECJ 3.40.0 jar. Without
+`BIBLE_CHROMIUM` the local Android command still builds and verifies the
+APK and runs host-JVM tests, but explicitly skips the desktop bridge test.
+Hosted CI supplies it. The debug preview is not a production release.
+No physical-device launch, Android system TTS, microphone, export/share,
+real GPU/frame pacing, or overall visual-quality rating is established by CI.
