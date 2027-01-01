@@ -2,7 +2,7 @@ from pathlib import Path
 import functools,threading,http.server,json,base64,io,os
 from playwright.sync_api import sync_playwright
 from PIL import Image
-P=Path(__file__).parent;R=Path(os.environ.get('BIBLE_WEB',str(P.parents[1]/'real-view')));O=P/'combined-test';O.mkdir(exist_ok=True)
+P=Path(__file__).parent;R=Path(os.environ.get('BIBLE_WEB',str(P.parents[1]/'real-view')));O=Path(os.environ.get('BIBLE_TEST_OUT',str(P/'combined-test')));O.mkdir(parents=True,exist_ok=True)
 class Q(http.server.SimpleHTTPRequestHandler):
  def log_message(self,*a):pass
 s=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=str(R)));threading.Thread(target=s.serve_forever,daemon=True).start();u=f'http://127.0.0.1:{s.server_port}'

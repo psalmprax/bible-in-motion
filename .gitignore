@@ -9,3 +9,9 @@ node_modules/
 *.blend1
 # raw film frames: rebuilt by source/rv/hq
 source/rv/fr*/
+
+# Local CI/preview evidence; never overwrite frozen research receipts.
+.ci-work/
+android-r16/out/
+experiments/r18-integration/combined-test/
+experiments/r16-director/r16-ci-output/

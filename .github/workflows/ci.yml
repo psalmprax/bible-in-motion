@@ -1,0 +1,244 @@
+name: Bible in Motion preview verification
+
+on:
+  push:
+    branches: [stage]
+  pull_request:
+    branches: [stage]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bible-preview-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    name: Web catalogue, Canvas and WebGL preview
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify catalogue, asset hashes and JavaScript syntax
+        run: |
+          mkdir -p .ci-work
+          set -o pipefail
+          python3 scripts/check_stage_assets.py | tee .ci-work/stage-assets.json
+      - name: Install browser test dependencies
+        run: |
+          python3 -m pip install playwright==1.62.0 Pillow==13.0.0 numpy==2.3.5
+          python3 -m playwright install-deps chromium
+      - name: Download pinned Chrome for Testing
+        run: bash scripts/fetch_ci_browser.sh "${{ runner.temp }}/bible-browser"
+      - name: Combined R16/R18 routes and missing-asset fallbacks
+        env:
+          CHROMIUM: ${{ runner.temp }}/bible-browser/chrome-linux64/chrome
+          BIBLE_TEST_OUT: ${{ github.workspace }}/.ci-work/r18
+        run: python3 experiments/r18-integration/test_combined_stage.py
+      - name: Representative original Cinema and Classic render paths
+        env:
+          R16_CHROMIUM: ${{ runner.temp }}/bible-browser/chrome-linux64/chrome
+          BIBLE_R16_OUT: ${{ github.workspace }}/.ci-work/r16
+        run: python3 experiments/r16-director/test-final.py
+      - name: Retain fresh web receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-preview-receipts
+          path: |
+            .ci-work/stage-assets.json
+            .ci-work/r18/receipt.json
+            .ci-work/r16/runtime-receipt.json
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 7
+
+  android:
+    name: Android preview build, host JVM and web bridge
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install browser and media verification dependencies
+        run: |
+          python3 -m pip install playwright==1.62.0
+          python3 -m playwright install-deps chromium
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg zip unzip
+      - name: Download pinned Chrome for Testing
+        run: bash scripts/fetch_ci_browser.sh "${{ runner.temp }}/bible-browser"
+      - name: Download and verify Android SDK and JVM dependency
+        run: bash scripts/fetch_ci_android.sh "${{ runner.temp }}/bible-android"
+      - name: Build, sign and verify actual Android preview
+        env:
+          ANDROID_HOME: ${{ runner.temp }}/bible-android/sdk
+          BIBLE_JSON_JAR: ${{ runner.temp }}/bible-android/json.jar
+          BIBLE_CHROMIUM: ${{ runner.temp }}/bible-browser/chrome-linux64/chrome
+          BIBLE_CI_OUT: ${{ github.workspace }}/.ci-work/android-evidence
+        run: bash scripts/verify_android_preview.sh
+      - name: Retain fresh Android verification receipts (not APK or key)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-preview-receipts
+          path: |
+            .ci-work/android-evidence/jvm-test-results.txt
+            .ci-work/android-evidence/apk-r16-verification.json
+            .ci-work/android-evidence/apk-r16-asset-inventory.json
+            .ci-work/android-evidence/apk-r16-route-inventory.json
+            .ci-work/android-evidence/signature-r16.txt
+            .ci-work/android-evidence/zipalign-r16.txt
+            .ci-work/android-evidence/apk-badging-r16.txt
+            .ci-work/android-evidence/browser-r16-result.json
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 7
+
+      - name: Retain verified signed debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-debug-preview-apk
+          path: |
+            .ci-work/android-evidence/Bible-in-Motion-R16-Preview.apk
+            .ci-work/android-evidence/apk-r16-verification.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+
+  emulator:
+    name: Android API 35 native offline emulator smoke
+    needs: android
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    # avdmanager and emulator must resolve the same AVD even if runner HOME differs.
+    env:
+      ANDROID_USER_HOME: ${{ github.workspace }}/.ci-work/bible-android-user
+      ANDROID_EMULATOR_HOME: ${{ github.workspace }}/.ci-work/bible-android-user
+      ANDROID_AVD_HOME: ${{ github.workspace }}/.ci-work/bible-android-user/avd
+      ANDROID_SERIAL: emulator-5554
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: android-debug-preview-apk
+          path: .ci-work/emulator-apk
+      - name: Prepare official Android system image and KVM
+        run: |
+          set -euxo pipefail
+          test -e /dev/kvm
+          sudo chmod a+rw /dev/kvm
+          SDK="${ANDROID_HOME:?Expected runner Android SDK}"
+          SDKMANAGER="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          AVDMANAGER="$SDK/cmdline-tools/latest/bin/avdmanager"
+          "$SDKMANAGER" --install "platform-tools" "emulator" "system-images;android-35;google_apis;x86_64"
+          mkdir -p "$ANDROID_AVD_HOME" .ci-work/emulator-evidence
+          printf 'no\n' | "$AVDMANAGER" create avd --force --name bible-ci-api35 --package "system-images;android-35;google_apis;x86_64" --device pixel_6 --path "$ANDROID_AVD_HOME/bible-ci-api35.avd" 2>&1 | tee .ci-work/emulator-evidence/avd-create.log
+          test -s "$ANDROID_AVD_HOME/bible-ci-api35.ini"
+          test -s "$ANDROID_AVD_HOME/bible-ci-api35.avd/config.ini"
+          "$SDK/emulator/emulator" -list-avds | tee .ci-work/emulator-evidence/avd-list.log
+          grep -Fxq bible-ci-api35 .ci-work/emulator-evidence/avd-list.log
+          "$SDK/emulator/emulator" -accel-check
+      - name: Boot emulator and verify installed APK offline
+        run: |
+          set -euxo pipefail
+          mkdir -p .ci-work/emulator-evidence
+          SDK="${ANDROID_HOME:?Expected runner Android SDK}"
+          export PATH="$SDK/platform-tools:$SDK/emulator:$PATH"
+          log=.ci-work/emulator-evidence/emulator.log
+          host_log=.ci-work/emulator-evidence/host-resource.log
+          { date -u; free -m; cat /sys/fs/cgroup/memory.events 2>/dev/null || true; } > "$host_log"
+          "$SDK/emulator/emulator" -avd bible-ci-api35 -port 5554 -no-window -no-snapshot -no-audio -no-boot-anim -gpu swiftshader -feature -Vulkan -camera-back none -camera-front none -no-metrics > "$log" 2>&1 &
+          emulator_pid=$!
+          cleanup() {
+            local status=$?
+            if [[ "$status" != 0 ]]; then
+              echo "::error::Native emulator verification failed (exit $status)"
+              tail -n 100 "$log" || true
+            fi
+            {
+              date -u
+              free -m
+              ps -o pid,ppid,rss,%cpu,stat,comm -p "$emulator_pid" || true
+              cat /sys/fs/cgroup/memory.events 2>/dev/null || true
+              if ! kill -0 "$emulator_pid" 2>/dev/null; then
+                local emulator_status=0
+                wait "$emulator_pid" || emulator_status=$?
+                echo "emulator_exit_status=$emulator_status"
+              fi
+            } >> "$host_log" 2>&1
+            timeout 10 adb emu kill || true
+            kill "$emulator_pid" 2>/dev/null || true
+          }
+          trap cleanup EXIT
+          # Never wait the full timeout when the emulator has already exited.
+          deadline=$((SECONDS + 300))
+          until [[ "$(timeout 5 adb get-state 2>/dev/null || true)" == device ]]; do
+            kill -0 "$emulator_pid" 2>/dev/null || { echo "::error::Emulator exited before adb connected"; exit 1; }
+            (( SECONDS < deadline )) || { echo "::error::Timed out waiting for emulator device"; exit 124; }
+            sleep 3
+          done
+          deadline=$((SECONDS + 300))
+          until [[ "$(timeout 5 adb shell getprop sys.boot_completed 2>/dev/null | tr -d "\r" || true)" == 1 ]]; do
+            kill -0 "$emulator_pid" 2>/dev/null || { echo "::error::Emulator exited before Android boot completed"; exit 1; }
+            (( SECONDS < deadline )) || { echo "::error::Timed out waiting for Android boot"; exit 124; }
+            sleep 3
+          done
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          # Same 411dp layout class as Pixel 6 at 1080/420, fewer software-rendered pixels.
+          adb shell wm size 720x1600
+          adb shell wm density 280
+          adb shell wm size
+          adb shell wm density
+          adb logcat -c
+          python3 scripts/emulator_smoke.py \
+            --apk .ci-work/emulator-apk/Bible-in-Motion-R16-Preview.apk \
+            --verification .ci-work/emulator-apk/apk-r16-verification.json \
+            --out .ci-work/emulator-evidence
+      - name: Retain native emulator receipt and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-emulator-receipts
+          path: |
+            .ci-work/emulator-evidence/emulator-result.json
+            .ci-work/emulator-evidence/emulator.log
+            .ci-work/emulator-evidence/avd-create.log
+            .ci-work/emulator-evidence/avd-list.log
+            .ci-work/emulator-evidence/failure-ui.xml
+            .ci-work/emulator-evidence/failure-screen.png
+            .ci-work/emulator-evidence/failure-logcat.txt
+            .ci-work/emulator-evidence/failure-activity.txt
+            .ci-work/emulator-evidence/offline-web-log.txt
+            .ci-work/emulator-evidence/host-resource.log
+            .ci-work/emulator-evidence/native-reentry-route.txt
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 7

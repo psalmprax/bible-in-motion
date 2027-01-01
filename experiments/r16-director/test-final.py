@@ -3,7 +3,7 @@ import functools,threading,http.server,pathlib,json,base64,io,hashlib,os
 from playwright.sync_api import sync_playwright
 from PIL import Image,ImageDraw,ImageFont
 import numpy as np
-R=pathlib.Path(__file__).parents[1]/'repo/real-view';O=pathlib.Path(__file__).parent/'final-render';O.mkdir(exist_ok=True)
+P=pathlib.Path(__file__).resolve().parent;R=pathlib.Path(os.environ.get('BIBLE_WEB',str(P.parents[1]/'real-view')));O=pathlib.Path(os.environ.get('BIBLE_R16_OUT',str(P/'r16-ci-output')));O.mkdir(parents=True,exist_ok=True)
 class Q(http.server.SimpleHTTPRequestHandler):
  def log_message(self,*a):pass
 s=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(Q,directory=str(R)));threading.Thread(target=s.serve_forever,daemon=True).start();u=f'http://127.0.0.1:{s.server_port}'
@@ -20,6 +20,6 @@ with sync_playwright() as pw:
    rows.append({'viewport':[W,H],'mode':mode,'id':id,'imageSize':list(im.size),**data});print(mode,W,id,'PASS',flush=True)
   p.close()
  # User-visible classic switch: same ID both ways, no scene changes.
- p=b.new_page(viewport={'width':430,'height':800},reduced_motion='reduce');p.add_init_script("sessionStorage.setItem('no3d','1')");p.on('pageerror',lambda e:errs.append(str(e)));p.goto(u+'/moments.html#gen-9-8',wait_until='domcontentloaded');p.wait_for_function("film?.cur?.r16?.id==='gen-9-8'",timeout=90000);p.locator('#classicView').click();p.wait_for_function("location.search.includes('classic=1')&&window.film?.cur&&!film.cur.r16",timeout=90000);assert p.evaluate("location.hash==='#gen-9-8'");p.locator('#classicView').click();p.wait_for_function("!location.search.includes('classic')&&film?.cur?.r16?.id==='gen-9-8'",timeout=90000);p.screenshot(path=str(O/'visible-classic-toggle-restored.png'));p.close();b.close()
+ p=b.new_page(viewport={'width':430,'height':800},reduced_motion='reduce');p.add_init_script("sessionStorage.setItem('no3d','1')");p.on('pageerror',lambda e:errs.append(str(e)));p.goto(u+'/moments.html#gen-9-8',wait_until='domcontentloaded');p.wait_for_function("window.film?.cur?.r16?.id==='gen-9-8'",timeout=90000);p.locator('#classicView').click();p.wait_for_function("location.search.includes('classic=1')&&window.film?.cur&&!window.film.cur.r16",timeout=90000);assert p.evaluate("location.hash==='#gen-9-8'");p.locator('#classicView').click();p.wait_for_function("!location.search.includes('classic')&&window.film?.cur?.r16?.id==='gen-9-8'",timeout=90000);p.screenshot(path=str(O/'visible-classic-toggle-restored.png'));p.close();b.close()
 assert not errs,errs
 (O/'runtime-receipt.json').write_text(json.dumps({'captures':len(rows),'rows':rows,'visible_classic_toggle_roundtrip':'passed same ID','page_errors':errs,'physical_android':'not tested'},indent=2));print('PASS',len(rows),'actual representative captures + visible legacy toggle roundtrip')

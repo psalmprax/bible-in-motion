@@ -22,6 +22,7 @@ import android.view.Gravity;
 import android.view.SurfaceHolder;
 import android.view.SurfaceView;
 import android.view.View;
+import android.util.Log;
 import android.view.ViewGroup;
 import android.view.WindowManager;
 import android.widget.*;
@@ -296,9 +297,9 @@ public class NativeActivity extends Activity {
     private void toggleFilm(){if(filmPlaying)pauseFilm();else startFilm();}
     private void closePlayer(){ui.removeCallbacks(tick);filmReady=false;filmPlaying=false;if(player!=null){try{player.release();}catch(RuntimeException ignored){}player=null;}}
     private void releaseFilm(){saveFilmPosition();filmGeneration++;closePlayer();surface=null;filmSeek=null;filmToggle=null;filmStatus=null;}
-    @Override protected void onResume(){super.onResume();foreground=true;}
-    @Override protected void onPause(){foreground=false;stopVoice();pauseFilm();super.onPause();}
-    @Override protected void onDestroy(){releaseFilm();stopVoice();if(tts!=null){tts.shutdown();tts=null;}worker.shutdownNow();super.onDestroy();}
+    @Override protected void onResume(){Log.i("BibleOfflineWeb","lifecycle_native_resume_begin");super.onResume();foreground=true;Log.i("BibleOfflineWeb","lifecycle_native_resume_end");}
+    @Override protected void onPause(){Log.i("BibleOfflineWeb","lifecycle_native_pause_begin");foreground=false;stopVoice();pauseFilm();super.onPause();Log.i("BibleOfflineWeb","lifecycle_native_pause_end");}
+    @Override protected void onDestroy(){Log.i("BibleOfflineWeb","lifecycle_native_destroy_begin");releaseFilm();stopVoice();if(tts!=null){tts.shutdown();tts=null;}worker.shutdownNow();super.onDestroy();Log.i("BibleOfflineWeb","lifecycle_native_destroy_end");}
     @Override public void onBackPressed(){switch(page){
         case "player":showFilms();break;
         case "reader":showChapters(book);break;

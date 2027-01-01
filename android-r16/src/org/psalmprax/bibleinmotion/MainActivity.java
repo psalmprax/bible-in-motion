@@ -9,6 +9,7 @@ import android.content.pm.PackageManager;
 import android.content.res.AssetFileDescriptor;
 import android.net.Uri;
 import android.view.View;
+import android.util.Log;
 import android.view.WindowManager;
 import android.webkit.*;
 import android.widget.Toast;
@@ -23,6 +24,7 @@ import java.util.Locale;
 public class MainActivity extends Activity {
     private static final String HOST="appassets.androidplatform.net";
     private static final String START="https://"+HOST+"/assets/index.html";
+    private static final String OFFLINE_LOG="BibleOfflineWeb";
     private static final int MIC_CODE=412,OPEN_CODE=413;
     private WebView view;
     private VoiceBridge voice;
@@ -106,8 +108,29 @@ public class MainActivity extends Activity {
             @Override public void onHideCustomView(){hideVideo();}
         });
         view.setWebViewClient(new WebViewClient(){
-            @Override public void onPageFinished(WebView v,String url){if(openCinema&&url!=null&&url.startsWith(START)){openCinema=false;v.evaluateJavascript("window.libOpen&&window.libOpen('cine')",null);}}
-            @Override public WebResourceResponse shouldInterceptRequest(WebView v,WebResourceRequest r){if(!"GET".equals(r.getMethod()))return error(405,"Method not allowed");String range=null;for(Map.Entry<String,String> h:r.getRequestHeaders().entrySet())if("Range".equalsIgnoreCase(h.getKey()))range=h.getValue();return resource(r.getUrl(),range);}
+            @Override public void onPageFinished(WebView v,String url){
+                if(START.equals(url)){
+                    // Evaluate actual in-process DOM and script readiness, not a
+                    // hardcoded success flag. Log a boolean only (no user data).
+                    v.evaluateJavascript("(function(){var e=document.getElementById('more');return document.readyState==='complete'&&!!e&&e.getAttribute('aria-label')==='Settings and sources'&&typeof window.libOpen==='function';})()",
+                        ready->Log.i(OFFLINE_LOG,"index_dom_ready="+ready));
+                    v.evaluateJavascript("(function(){var e=document.getElementById('sky');return !!e&&e.dataset.bimNativeIdle==='change-driven';})()",
+                        idle->Log.i(OFFLINE_LOG,"index_native_idle_policy="+idle));
+                    v.evaluateJavascript("(function(){var e=document.getElementById('sky');return !!e&&e.dataset.bimNativeLanding==='deferred';})()",
+                        deferred->Log.i(OFFLINE_LOG,"index_native_scenic_deferred="+deferred));
+                }
+                if(openCinema&&url!=null&&url.startsWith(START)){openCinema=false;v.evaluateJavascript("window.libOpen&&window.libOpen('cine')",null);}
+            }
+            @Override public void onReceivedError(WebView v,WebResourceRequest r,WebResourceError e){
+                if(r.isForMainFrame())Log.w(OFFLINE_LOG,"main_resource_error="+e.getErrorCode()+",local="+local(r.getUrl()));
+            }
+            @Override public WebResourceResponse shouldInterceptRequest(WebView v,WebResourceRequest r){
+                if(!"GET".equals(r.getMethod()))return error(405,"Method not allowed");
+                String range=null;for(Map.Entry<String,String> h:r.getRequestHeaders().entrySet())if("Range".equalsIgnoreCase(h.getKey()))range=h.getValue();
+                WebResourceResponse response=resource(r.getUrl(),range);
+                if(r.isForMainFrame())Log.i(OFFLINE_LOG,"main_intercept_status="+response.getStatusCode()+",local="+local(r.getUrl()));
+                return response;
+            }
             @Override public boolean shouldOverrideUrlLoading(WebView v,WebResourceRequest r){
                 Uri u=r.getUrl();
                 if(local(u))return false;
@@ -117,7 +140,7 @@ public class MainActivity extends Activity {
             }
         });
         view.setDownloadListener((url,ua,content,mime,len)->notice("Use the in-app Download or Share button."));
-        setContentView(view);view.loadUrl(START);applyWindow();
+        setContentView(view);Log.i(OFFLINE_LOG,"navigate_local_index,block_network="+s.getBlockNetworkLoads());view.loadUrl(START);applyWindow();
     }
     private void hideVideo(){
         if(videoView==null)return;videoView=null;setContentView(view);
@@ -148,21 +171,32 @@ public class MainActivity extends Activity {
         }
     }
     @Override protected void onPause(){
-        foreground=false;super.onPause();
-        if(view!=null){view.evaluateJavascript("window.BIMNativePause&&window.BIMNativePause()",null);view.onPause();view.pauseTimers();}
-        if(voice!=null)voice.stop();applyWindow();
+        Log.i(OFFLINE_LOG,"lifecycle_main_pause_begin");foreground=false;super.onPause();
+        if(view!=null){
+            view.evaluateJavascript("window.BIMNativePause&&window.BIMNativePause()",null);
+            Log.i(OFFLINE_LOG,"lifecycle_main_pause_js_queued");
+            view.onPause();Log.i(OFFLINE_LOG,"lifecycle_main_view_paused");
+            view.pauseTimers();Log.i(OFFLINE_LOG,"lifecycle_main_timers_paused");
+        }
+        if(voice!=null)voice.stop();Log.i(OFFLINE_LOG,"lifecycle_main_voice_stopped");
+        applyWindow();Log.i(OFFLINE_LOG,"lifecycle_main_pause_end");
     }
     @Override protected void onResume(){
-        super.onResume();foreground=true;if(view!=null){view.onResume();view.resumeTimers();js("window.BIMNativeSpeechRefresh&&window.BIMNativeSpeechRefresh()");}applyWindow();
+        Log.i(OFFLINE_LOG,"lifecycle_main_resume_begin");super.onResume();foreground=true;
+        if(view!=null){view.onResume();Log.i(OFFLINE_LOG,"lifecycle_main_view_resumed");view.resumeTimers();Log.i(OFFLINE_LOG,"lifecycle_main_timers_resumed");js("window.BIMNativeSpeechRefresh&&window.BIMNativeSpeechRefresh()");}
+        applyWindow();Log.i(OFFLINE_LOG,"lifecycle_main_resume_end");
     }
     @Override public void onBackPressed(){
+        Log.i(OFFLINE_LOG,"lifecycle_main_back");
         if(videoView!=null){hideVideo();return;}
         if(view==null){super.onBackPressed();return;}
-        view.evaluateJavascript("Boolean(window.BIMNativeBack&&window.BIMNativeBack())",s->{if(!"true".equals(s)&&!isFinishing())finish();});
+        view.evaluateJavascript("Boolean(window.BIMNativeBack&&window.BIMNativeBack())",s->{Log.i(OFFLINE_LOG,"lifecycle_main_back_js="+s);if(!"true".equals(s)&&!isFinishing())finish();});
     }
     @Override protected void onDestroy(){
+        Log.i(OFFLINE_LOG,"lifecycle_main_destroy_begin");
         exiting=true;if(mic!=null){mic.deny();mic=null;}if(chooser!=null){chooser.onReceiveValue(null);chooser=null;}
-        if(voice!=null)voice.destroy();if(files!=null)files.abort();
-        if(view!=null){view.removeJavascriptInterface("AndroidVoice");view.removeJavascriptInterface("AndroidFiles");view.removeJavascriptInterface("AndroidHost");view.stopLoading();view.destroy();view=null;}super.onDestroy();
+        if(voice!=null)voice.destroy();if(files!=null)files.abort();Log.i(OFFLINE_LOG,"lifecycle_main_bridges_destroyed");
+        if(view!=null){view.removeJavascriptInterface("AndroidVoice");view.removeJavascriptInterface("AndroidFiles");view.removeJavascriptInterface("AndroidHost");view.stopLoading();Log.i(OFFLINE_LOG,"lifecycle_main_loading_stopped");view.destroy();view=null;Log.i(OFFLINE_LOG,"lifecycle_main_view_destroyed");}
+        super.onDestroy();Log.i(OFFLINE_LOG,"lifecycle_main_destroy_end");
     }
 }
