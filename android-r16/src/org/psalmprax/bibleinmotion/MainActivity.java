@@ -114,6 +114,8 @@ public class MainActivity extends Activity {
                     // hardcoded success flag. Log a boolean only (no user data).
                     v.evaluateJavascript("(function(){var e=document.getElementById('more');return document.readyState==='complete'&&!!e&&e.getAttribute('aria-label')==='Settings and sources'&&typeof window.libOpen==='function';})()",
                         ready->Log.i(OFFLINE_LOG,"index_dom_ready="+ready));
+                    v.evaluateJavascript("(function(){var e=document.getElementById('sky');return e&&e.dataset.bimNativeRenderer==='canvas-fallback'?'canvas-fallback':'webgl2-or-unknown';})()",
+                        renderer->Log.i(OFFLINE_LOG,"index_native_renderer="+renderer));
                 }
                 if(openCinema&&url!=null&&url.startsWith(START)){openCinema=false;v.evaluateJavascript("window.libOpen&&window.libOpen('cine')",null);}
             }

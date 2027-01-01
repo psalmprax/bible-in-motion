@@ -197,7 +197,13 @@ void main(){vec2 p=gl_FragCoord.xy/R.y;p.x-=.5*R.x/R.y;vec2 sp=p;p=(p-vec2(cx,hz
  {float d=length((p-s)*vec2(1.,1.15));c+=sqrt(clamp(Su,0.,1.))*glow*disk*(1.-storm)*(1.-room)*(1.-under)*exp(-d*5.5)*.16;}
  c=clamp(c,0.,1.);c=mix(c,c*c*(3.-2.*c),.30);c=mix(vec3(dot(c,vec3(.3,.59,.11))),c,1.10);c+=(h1(gl_FragCoord.xy+fract(T)*61.)-.5)*.026;o=vec4(c,1);}`;
 /* ---------- Renderer ---------- */
-const gl=cv.getContext('webgl2',{antialias:false,alpha:false,powerPreference:'low-power'});
+/* Android WebView software GPUs can block lifecycle transitions during shader
+ * setup. Refuse a major performance caveat only in the native wrapper;
+ * accelerated Android and standalone browser renderer selection is unchanged.
+ * The existing Canvas renderer remains available on constrained devices. */
+const nativeWebView=typeof self.AndroidHost!=='undefined';
+const gl=cv.getContext('webgl2',{antialias:false,alpha:false,powerPreference:'low-power',...(nativeWebView?{failIfMajorPerformanceCaveat:true}:{})});
+if(nativeWebView)cv.dataset.bimNativeRenderer=gl?'webgl2':'canvas-fallback';
 const K=Object.keys(base).filter(k=>k!='s'),COL=new Set(['skyT','skyH','sunC','sea','land','mt','amb']);
 const flat=s=>{const o={};for(const k of K)o[k]=COL.has(k)?(s[k].length<7?H('#'+[...s[k].slice(1)].map(c=>c+c).join('')):H(s[k])):s[k];o.F={};for(const n in s.s){const q=s.s[n];if(q)o.F[n]=[q[0],q[1],q[2],1,q[4]||0,q[3]||0]}return o};
 let mx_=0,px_=0,cam_=0;addEventListener('pointermove',e=>{mx_=(e.clientX/innerWidth-.5)*.045},{passive:true});
@@ -387,7 +393,9 @@ function draw(){if(fl2)return draw2();gl.viewport(0,0,cv.width,cv.height);gl.uni
  gl.uniform1iv(U.KD,Q);gl.uniform1iv(U.OR,new Int32Array([6,7,8,9,10,11,12,13].sort((a,b)=>(S[b*4+1]-(goal.front==slots[b].n?1:0))-(S[a*4+1]-(goal.front==slots[a].n?1:0)))));gl.uniform4fv(U.LT,LT);gl.uniform3fv(U.LC,LC);
  gl.uniform4fv(U.S,S);gl.uniform4fv(U.W,WW);gl.uniform4fv(U.AF,AF);gl.uniform4fv(U.HA,HU);gl.uniform4fv(U.HB,HV);{let d=0;for(const n in goal.F)if(ACT[n]?.[4])d=1;dofc+=(d-dofc)*(calm.matches||fixed?1:.12);gl.uniform1f(U.dof,dofc)}gl.uniform4fv(U.AR,AR);gl.uniform2fv(U.M,M);gl.drawArrays(gl.TRIANGLES,0,3)}
 function frame(n){requestAnimationFrame(frame);if(document.hidden||frame.off)return;const dt=n-last;if(dt<30&&!bn)return;last=n;if(bn)bn.push(dt);else if(dt<400)fps+=(1000/dt-fps)*.02;
- if(calm.matches){if(!dirty&&!after)return;dirty=0;step(1);draw();after?.();return}
+ // Decorative home/reader scenery on native software fallback redraws on change,
+ // not continuously. Explicit cinematic playback remains animated.
+ if(calm.matches||(nativeWebView&&(!gl||fl2)&&!story)){if(!dirty&&!after)return;dirty=0;step(1);draw();after?.();return}
  const s=Math.min(dt,100)/1000;T+=s;step(1-Math.exp(-s*1.9));camera(s);draw();after?.();
  if(fixed)return;if(dt>46&&dt<400){if(++slow>24){if(q>.62)q*=.82;else if(!lite)lite=1;else if(q>.40)q*=.85;else slow=-1e9;slow=Math.min(slow,0);size()}}else slow=Math.max(0,slow-1)}
 addEventListener('resize',size);
