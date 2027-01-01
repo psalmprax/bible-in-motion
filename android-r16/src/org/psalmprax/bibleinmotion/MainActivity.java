@@ -114,8 +114,6 @@ public class MainActivity extends Activity {
                     // hardcoded success flag. Log a boolean only (no user data).
                     v.evaluateJavascript("(function(){var e=document.getElementById('more');return document.readyState==='complete'&&!!e&&e.getAttribute('aria-label')==='Settings and sources'&&typeof window.libOpen==='function';})()",
                         ready->Log.i(OFFLINE_LOG,"index_dom_ready="+ready));
-                    v.evaluateJavascript("(function(){var e=document.getElementById('sky');return e&&e.dataset.bimNativeRenderer==='canvas-fallback'?'canvas-fallback':e&&e.dataset.bimNativeRenderer==='webgl2'?'webgl2':'unknown';})()",
-                        renderer->Log.i(OFFLINE_LOG,"index_native_renderer="+renderer));
                 }
                 if(openCinema&&url!=null&&url.startsWith(START)){openCinema=false;v.evaluateJavascript("window.libOpen&&window.libOpen('cine')",null);}
             }
@@ -150,13 +148,6 @@ public class MainActivity extends Activity {
         if(foreground&&(keepScreen||videoView!=null))getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);else getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
     }
     public final class HostBridge {
-        @JavascriptInterface public boolean preferLowPowerRenderer(){
-            // Android emulator virtual GPUs can expose WebGL as supported even
-            // when shaders run entirely in software. Select the existing
-            // bounded Canvas renderer before context creation on these devices.
-            String hw=android.os.Build.HARDWARE;
-            return "ranchu".equalsIgnoreCase(hw)||"goldfish".equalsIgnoreCase(hw);
-        }
         @JavascriptInterface public void screen(boolean full,boolean awake){runOnUiThread(()->{cinema=full;keepScreen=awake;applyWindow();});}
     }
     @Override public void onWindowFocusChanged(boolean focused){super.onWindowFocusChanged(focused);if(focused)applyWindow();}
