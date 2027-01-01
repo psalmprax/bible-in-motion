@@ -35,8 +35,11 @@ def tree():
     path = "/sdcard/bible-smoke.xml"
     shell("rm", "-f", path)
     result = shell("uiautomator", "dump", path)
-    if "dumped to" not in result:
+    # Some SDK builds omit the success message. The deleted previous path
+    # plus a nonempty new file/valid XML is the fresh-evidence condition.
+    if "ERROR" in result:
         raise RuntimeError("fresh UI hierarchy unavailable: "+result.strip())
+    shell("test", "-s", path)
     return ET.fromstring(cmd("exec-out", "cat", path))
 
 def find(root, text=None, cls=None, starts=None, desc=None):
@@ -209,6 +212,7 @@ def smoke(apk, verification, out):
     expect("exact verified APK SHA-256", digest == meta["sha256"] and apk.stat().st_size == meta["size_bytes"])
     expect("emulator boot completed", shell("getprop", "sys.boot_completed").strip() == "1")
     expect("emulator API 35", shell("getprop", "ro.build.version.sdk").strip() == "35")
+    expect("reduced CI pixel workload, unchanged layout ratio", "Override size: 720x1600" in shell("wm", "size") and "Override density: 280" in shell("wm", "density"))
     cmd("install", "-r", str(apk), deadline=120)
     shell("pm", "clear", PKG)
     shell("settings", "put", "global", "window_animation_scale", "0")
@@ -260,7 +264,9 @@ def smoke(apk, verification, out):
     expect("saved verse persists across process restart", True)
     open_explore_from_reader()
     expect("Explore resumed actual MainActivity", resumed_activity() == "MainActivity")
-    wait_node(cls="android.webkit.WebView", seconds=60)
+    # The Android accessibility provider can be temporarily unavailable while
+    # a real WebView is active. The in-process WebView callback proves the
+    # real local page; do not make that proof depend on UIAutomator.
     # A WebView node alone is insufficient. Verify the served index and
     # JavaScript-evaluated DOM predicate inside the real resumed WebView.
     wait_real_dom(out)
@@ -268,6 +274,7 @@ def smoke(apk, verification, out):
     # Accessibility is a separate capability: report it honestly without
     # conflating the accessibility provider with actual DOM/script readiness.
     try:
+        wait_node(cls="android.webkit.WebView", seconds=10)
         wait_node(desc="Settings and sources", seconds=10)
         accessibility_dom = True
     except AssertionError:

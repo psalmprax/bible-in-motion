@@ -199,6 +199,11 @@ jobs:
           done
           adb shell input keyevent KEYCODE_WAKEUP
           adb shell wm dismiss-keyguard
+          # Same 411dp layout class as Pixel 6 at 1080/420, fewer software-rendered pixels.
+          adb shell wm size 720x1600
+          adb shell wm density 280
+          adb shell wm size
+          adb shell wm density
           adb logcat -c
           python3 scripts/emulator_smoke.py \
             --apk .ci-work/emulator-apk/Bible-in-Motion-R16-Preview.apk \
