@@ -134,9 +134,9 @@ jobs:
     timeout-minutes: 30
     # avdmanager and emulator must resolve the same AVD even if runner HOME differs.
     env:
-      ANDROID_USER_HOME: ${{ runner.temp }}/bible-android-user
-      ANDROID_EMULATOR_HOME: ${{ runner.temp }}/bible-android-user
-      ANDROID_AVD_HOME: ${{ runner.temp }}/bible-android-user/avd
+      ANDROID_USER_HOME: ${{ github.workspace }}/.ci-work/bible-android-user
+      ANDROID_EMULATOR_HOME: ${{ github.workspace }}/.ci-work/bible-android-user
+      ANDROID_AVD_HOME: ${{ github.workspace }}/.ci-work/bible-android-user/avd
       ANDROID_SERIAL: emulator-5554
     steps:
       - uses: actions/checkout@v4
