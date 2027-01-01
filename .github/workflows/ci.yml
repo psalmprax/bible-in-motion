@@ -115,3 +115,70 @@ jobs:
           include-hidden-files: true
           if-no-files-found: warn
           retention-days: 7
+
+      - name: Retain verified signed debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-debug-preview-apk
+          path: |
+            .ci-work/android-evidence/Bible-in-Motion-R16-Preview.apk
+            .ci-work/android-evidence/apk-r16-verification.json
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
+
+  emulator:
+    name: Android API 35 native offline emulator smoke
+    needs: android
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: android-debug-preview-apk
+          path: .ci-work/emulator-apk
+      - name: Prepare official Android system image and KVM
+        run: |
+          set -euxo pipefail
+          test -e /dev/kvm
+          sudo chmod a+rw /dev/kvm
+          SDK="${ANDROID_HOME:?Expected runner Android SDK}"
+          SDKMANAGER="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          AVDMANAGER="$SDK/cmdline-tools/latest/bin/avdmanager"
+          "$SDKMANAGER" --install "platform-tools" "emulator" "system-images;android-35;google_apis;x86_64"
+          printf 'no\n' | "$AVDMANAGER" create avd --force --name bible-ci-api35 --package "system-images;android-35;google_apis;x86_64" --device pixel_6
+          "$SDK/emulator/emulator" -accel-check
+      - name: Boot emulator and verify installed APK offline
+        run: |
+          set -euxo pipefail
+          mkdir -p .ci-work/emulator-evidence
+          SDK="${ANDROID_HOME:?Expected runner Android SDK}"
+          export PATH="$SDK/platform-tools:$SDK/emulator:$PATH"
+          "$SDK/emulator/emulator" -avd bible-ci-api35 -no-window -no-snapshot -no-audio -no-boot-anim -gpu swiftshader_indirect -camera-back none -camera-front none -no-metrics > .ci-work/emulator-evidence/emulator.log 2>&1 &
+          trap 'adb emu kill || true' EXIT
+          timeout 300 adb wait-for-device
+          timeout 300 bash -c 'until [[ "$(adb shell getprop sys.boot_completed | tr -d "\r")" == 1 ]]; do sleep 3; done'
+          adb shell input keyevent KEYCODE_WAKEUP
+          adb shell wm dismiss-keyguard
+          adb logcat -c
+          python3 scripts/emulator_smoke.py \
+            --apk .ci-work/emulator-apk/Bible-in-Motion-R16-Preview.apk \
+            --verification .ci-work/emulator-apk/apk-r16-verification.json \
+            --out .ci-work/emulator-evidence
+      - name: Retain native emulator receipt and diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-emulator-receipts
+          path: |
+            .ci-work/emulator-evidence/emulator-result.json
+            .ci-work/emulator-evidence/emulator.log
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 7

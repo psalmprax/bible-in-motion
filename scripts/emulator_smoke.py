@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""Native Android smoke on a disposable emulator; no physical-device claim."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+import time
+import xml.etree.ElementTree as ET
+
+PKG = "org.psalmprax.bibleinmotion.r16"
+ACTIVITY = PKG + "/org.psalmprax.bibleinmotion.NativeActivity"
+APP = "org.psalmprax.bibleinmotion"
+checks = []
+
+def cmd(*args, deadline=45):
+    p = subprocess.run(["adb", *args], capture_output=True, text=True, timeout=deadline)
+    if p.returncode:
+        raise RuntimeError(f"adb {' '.join(args)}: {p.stderr.strip()} {p.stdout.strip()}")
+    return p.stdout
+
+def shell(*args):
+    return cmd("shell", *args)
+
+def expect(label, predicate):
+    if not predicate:
+        raise AssertionError(label)
+    checks.append(label)
+    print("PASS", label, flush=True)
+
+def tree():
+    shell("uiautomator", "dump", "/sdcard/bible-smoke.xml")
+    return ET.fromstring(cmd("exec-out", "cat", "/sdcard/bible-smoke.xml"))
+
+def find(root, text=None, cls=None, starts=None, desc=None):
+    for node in root.iter("node"):
+        if text is not None and node.get("text") != text:
+            continue
+        if starts is not None and not node.get("text", "").startswith(starts):
+            continue
+        if cls is not None and node.get("class") != cls:
+            continue
+        if desc is not None and node.get("content-desc") != desc and node.get("text") != desc:
+            continue
+        if not (text or cls or starts or desc):
+            continue
+        if node.get("bounds") != "[0,0][0,0]":
+            return node
+    return None
+
+def wait_node(seconds=40, **criteria):
+    end = time.monotonic() + seconds
+    last = ""
+    while time.monotonic() < end:
+        try:
+            root = tree()
+            out = find(root, **criteria)
+            if out is not None:
+                return out
+            last = " | ".join(x.get("text", "") for x in root.iter("node") if x.get("text"))[:1200]
+        except (RuntimeError, ET.ParseError, subprocess.TimeoutExpired) as e:
+            last = str(e)
+        time.sleep(1)
+    raise AssertionError(f"View not found: {criteria}; last={last}")
+
+def center(node):
+    vals = [int(x) for x in re.findall(r"\d+", node.get("bounds", ""))]
+    if len(vals) != 4 or vals[2] <= vals[0] or vals[3] <= vals[1]:
+        raise AssertionError(f"Invalid bounds: {vals}")
+    return (vals[0]+vals[2])//2, (vals[1]+vals[3])//2
+
+def tap(**criteria):
+    x, y = center(wait_node(**criteria))
+    shell("input", "tap", str(x), str(y))
+
+def long_press(**criteria):
+    x, y = center(wait_node(**criteria))
+    shell("input", "swipe", str(x), str(y), str(x), str(y), "1000")
+
+def top():
+    return shell("dumpsys", "activity", "activities")
+
+def launch():
+    result = shell("am", "start", "-W", "-n", ACTIVITY)
+    if "Error" in result or "Status: ok" not in result:
+        raise AssertionError(result)
+    wait_node(text="Scripture, alive.")
+
+def smoke(apk, verification, out):
+    meta = json.loads(verification.read_text())
+    with apk.open("rb") as f:
+        digest = hashlib.file_digest(f, "sha256").hexdigest()
+    expect("exact verified APK SHA-256", digest == meta["sha256"] and apk.stat().st_size == meta["size_bytes"])
+    expect("emulator boot completed", shell("getprop", "sys.boot_completed").strip() == "1")
+    expect("emulator API 35", shell("getprop", "ro.build.version.sdk").strip() == "35")
+    cmd("install", "-r", str(apk), deadline=120)
+    shell("pm", "clear", PKG)
+    shell("settings", "put", "global", "window_animation_scale", "0")
+    shell("settings", "put", "global", "transition_animation_scale", "0")
+    shell("settings", "put", "global", "animator_duration_scale", "0")
+    shell("cmd", "connectivity", "airplane-mode", "enable")
+    shell("svc", "wifi", "disable")
+    shell("svc", "data", "disable")
+    expect("offline airplane mode and Wi-Fi disabled", shell("settings", "get", "global", "airplane_mode_on").strip() == "1" and shell("settings", "get", "global", "wifi_on").strip() == "0")
+    launch()
+    expect("native Home opened offline", APP+".NativeActivity" in top())
+    expect("no microphone permission on fresh launch", "android.permission.RECORD_AUDIO: granted=true" not in shell("dumpsys", "package", PKG))
+    tap(text="Read")
+    wait_node(text="Choose a book")
+    tap(starts="Genesis  ·")
+    tap(text="1")
+    wait_node(text="Genesis 1:1")
+    wait_node(starts="1   In the beginning")
+    expect("native Genesis 1 reader and verse displayed offline", True)
+    long_press(starts="1   In the beginning")
+    tap(text="Save verse")
+    wait_node(starts="★ 1   In the beginning")
+    expect("save verse through native UI", True)
+    long_press(starts="★ 1   In the beginning")
+    tap(text="Share verse")
+    end = time.monotonic()+15
+    while time.monotonic() < end and "ChooserActivity" not in top() and "ResolverActivity" not in top():
+        time.sleep(1)
+    expect("native share chooser opens (no recipient, cancelled)", "ChooserActivity" in top() or "ResolverActivity" in top())
+    shell("input", "keyevent", "KEYCODE_BACK")
+    wait_node(text="Genesis 1:1")
+    tap(text="Read aloud")
+    time.sleep(3)
+    # AOSP images may have no offline voice. This checks only safe UI
+    # behavior, not audio output, speech fidelity or engine installation.
+    roots = tree()
+    voice = find(roots, text="Stop")
+    if voice is None:
+        voice = find(roots, text="Read aloud")
+    expect("TTS action returns reader controls (audio not asserted)", voice is not None)
+    if find(roots, text="Stop") is not None:
+        tap(text="Stop")
+    shell("am", "force-stop", PKG)
+    launch()
+    tap(text="Read")
+    tap(starts="Genesis  ·")
+    tap(text="1")
+    wait_node(starts="★ 1   In the beginning")
+    expect("saved verse persists across process restart", True)
+    tap(text="Explore")
+    wait_node(cls="android.webkit.WebView", seconds=60)
+    # Verify actual DOM content reached native accessibility, not just an empty WebView.
+    wait_node(desc="Settings and sources", seconds=45)
+    expect("Android WebView offline real application DOM", APP+".MainActivity" in top())
+    shell("input", "keyevent", "KEYCODE_HOME")
+    shell("am", "start", "-W", "--activity-clear-top", "-n", ACTIVITY)
+    wait_node(text="Read")
+    expect("app returns to native navigation after backgrounding", APP+".NativeActivity" in top())
+    expect("navigation did not grant microphone permission", "android.permission.RECORD_AUDIO: granted=true" not in shell("dumpsys", "package", PKG))
+    return {"passed": True, "checks": checks, "apk_sha256": digest, "api": 35, "webview": shell("dumpsys", "webviewupdate").strip(), "scope": "disposable Android emulator offline, native reader/save/share cancellation, TTS UI only, WebView and background/re-entry; no microphone capture, audible TTS, external sharing, physical device, performance or visual-quality claim"}
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--apk", type=Path, required=True)
+    p.add_argument("--verification", type=Path, required=True)
+    p.add_argument("--out", type=Path, required=True)
+    a = p.parse_args()
+    a.out.mkdir(parents=True, exist_ok=True)
+    try:
+        result = smoke(a.apk, a.verification, a.out)
+    except Exception as exc:
+        result = {"passed": False, "checks": checks, "error": str(exc)}
+        (a.out/"emulator-result.json").write_text(json.dumps(result, indent=2)+"\n")
+        raise
+    (a.out/"emulator-result.json").write_text(json.dumps(result, indent=2)+"\n")
+    print(json.dumps(result, indent=2))
+if __name__ == "__main__":
+    main()

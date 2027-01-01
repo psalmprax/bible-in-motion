@@ -76,7 +76,7 @@ missing-asset fallbacks), the representative Cinema/Classic renderer checks,
 and the existing Android preview build and package verifier with all four
 host-JVM test classes and the packaged desktop browser bridge test.
 Historical visual and Android receipts are retained unchanged; fresh CI
-receipts are uploaded separately, without the APK or its temporary debug key.
+receipts are uploaded separately. The successful Android job retains the exact verified debug APK and its SHA-256 receipt as the `android-debug-preview-apk` Actions artifact for seven days; the temporary signing key is never uploaded. The procedure is repeatable but debug signatures and APK bytes may differ per build. A fresh key prevents in-place upgrades over a differently signed preview.
 
 Local checks (from this directory):
 
@@ -97,5 +97,4 @@ set `BIBLE_ECJ_JAR` to the checked ECJ 3.40.0 jar. Without
 `BIBLE_CHROMIUM` the local Android command still builds and verifies the
 APK and runs host-JVM tests, but explicitly skips the desktop bridge test.
 Hosted CI supplies it. The debug preview is not a production release.
-No physical-device launch, Android system TTS, microphone, export/share,
-real GPU/frame pacing, or overall visual-quality rating is established by CI.
+The dependent API 35 emulator smoke job installs the exact retained APK after matching its hash, requires hardware-assisted emulator boot, disables networking, and exercises native reader/save/share cancellation, TTS UI, persistent save, actual WebView DOM and foreground re-entry. Only a passing exact-head `emulator-result.json` demonstrates these checks; a queued or failed test is not a pass. Audible speech, microphone capture, completed external export/share, physical-device launch, real GPU/frame pacing, and overall visual quality remain separately unverified. Emulator image and WebView versions are recorded, not claimed bit-identical between runs.
