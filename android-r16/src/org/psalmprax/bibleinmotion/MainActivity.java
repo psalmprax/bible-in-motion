@@ -167,21 +167,32 @@ public class MainActivity extends Activity {
         }
     }
     @Override protected void onPause(){
-        foreground=false;super.onPause();
-        if(view!=null){view.evaluateJavascript("window.BIMNativePause&&window.BIMNativePause()",null);view.onPause();view.pauseTimers();}
-        if(voice!=null)voice.stop();applyWindow();
+        Log.i(OFFLINE_LOG,"lifecycle_main_pause_begin");foreground=false;super.onPause();
+        if(view!=null){
+            view.evaluateJavascript("window.BIMNativePause&&window.BIMNativePause()",null);
+            Log.i(OFFLINE_LOG,"lifecycle_main_pause_js_queued");
+            view.onPause();Log.i(OFFLINE_LOG,"lifecycle_main_view_paused");
+            view.pauseTimers();Log.i(OFFLINE_LOG,"lifecycle_main_timers_paused");
+        }
+        if(voice!=null)voice.stop();Log.i(OFFLINE_LOG,"lifecycle_main_voice_stopped");
+        applyWindow();Log.i(OFFLINE_LOG,"lifecycle_main_pause_end");
     }
     @Override protected void onResume(){
-        super.onResume();foreground=true;if(view!=null){view.onResume();view.resumeTimers();js("window.BIMNativeSpeechRefresh&&window.BIMNativeSpeechRefresh()");}applyWindow();
+        Log.i(OFFLINE_LOG,"lifecycle_main_resume_begin");super.onResume();foreground=true;
+        if(view!=null){view.onResume();Log.i(OFFLINE_LOG,"lifecycle_main_view_resumed");view.resumeTimers();Log.i(OFFLINE_LOG,"lifecycle_main_timers_resumed");js("window.BIMNativeSpeechRefresh&&window.BIMNativeSpeechRefresh()");}
+        applyWindow();Log.i(OFFLINE_LOG,"lifecycle_main_resume_end");
     }
     @Override public void onBackPressed(){
+        Log.i(OFFLINE_LOG,"lifecycle_main_back");
         if(videoView!=null){hideVideo();return;}
         if(view==null){super.onBackPressed();return;}
-        view.evaluateJavascript("Boolean(window.BIMNativeBack&&window.BIMNativeBack())",s->{if(!"true".equals(s)&&!isFinishing())finish();});
+        view.evaluateJavascript("Boolean(window.BIMNativeBack&&window.BIMNativeBack())",s->{Log.i(OFFLINE_LOG,"lifecycle_main_back_js="+s);if(!"true".equals(s)&&!isFinishing())finish();});
     }
     @Override protected void onDestroy(){
+        Log.i(OFFLINE_LOG,"lifecycle_main_destroy_begin");
         exiting=true;if(mic!=null){mic.deny();mic=null;}if(chooser!=null){chooser.onReceiveValue(null);chooser=null;}
-        if(voice!=null)voice.destroy();if(files!=null)files.abort();
-        if(view!=null){view.removeJavascriptInterface("AndroidVoice");view.removeJavascriptInterface("AndroidFiles");view.removeJavascriptInterface("AndroidHost");view.stopLoading();view.destroy();view=null;}super.onDestroy();
+        if(voice!=null)voice.destroy();if(files!=null)files.abort();Log.i(OFFLINE_LOG,"lifecycle_main_bridges_destroyed");
+        if(view!=null){view.removeJavascriptInterface("AndroidVoice");view.removeJavascriptInterface("AndroidFiles");view.removeJavascriptInterface("AndroidHost");view.stopLoading();Log.i(OFFLINE_LOG,"lifecycle_main_loading_stopped");view.destroy();view=null;Log.i(OFFLINE_LOG,"lifecycle_main_view_destroyed");}
+        super.onDestroy();Log.i(OFFLINE_LOG,"lifecycle_main_destroy_end");
     }
 }

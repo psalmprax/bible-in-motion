@@ -199,8 +199,68 @@ def collect_failure_diagnostics(out):
     except Exception as exc:
         print(f"Activity diagnostic unavailable: {exc}", flush=True)
 
+def launcher_reentry(out):
+    # A launcher-icon tap resumes the existing task. It is not equivalent to
+    # force-finishing activities with CLEAR_TOP; use real user navigation.
+    shell("input", "keyevent", "KEYCODE_HOME")
+    end = time.monotonic() + 30
+    component = resumed_component()
+    while time.monotonic() < end and (not component or component.startswith(PKG+"/")):
+        time.sleep(1)
+        component = resumed_component()
+    expect("system Home actually backgrounds app", bool(component and not component.startswith(PKG+"/")))
+    print("Background foreground component:", component, flush=True)
+    label = "Bible in Motion R16"
+    icon = None
+    # The disposable Pixel launcher begins at Home with no app pinned. Swipe
+    # into all apps if no matching accessibility node is already available.
+    for attempt in range(4):
+        try:
+            root = tree()
+            icon = find(root, text=label)
+            if icon is None:
+                icon = find(root, desc=label)
+        except (RuntimeError, ET.ParseError, subprocess.TimeoutExpired):
+            icon = None
+        if icon is not None:
+            break
+        if resumed_component() != component:
+            raise AssertionError("Unexpected foreground while finding launcher icon")
+        shell("input", "swipe", "360", "1470" if attempt == 0 else "1350", "360", "400", "500")
+        time.sleep(2)
+    if icon is None:
+        raise AssertionError("Application icon not found in actual launcher")
+    x, y = center(icon)
+    print(f"TAP launcher icon bounds={icon.get('bounds')} center=({x},{y})", flush=True)
+    shell("input", "tap", str(x), str(y))
+    expect("launcher icon resumes existing WebView task", wait_foreground("MainActivity", seconds=60))
+    # Verify app lifecycle did complete, not only ActivityTaskManager's
+    # nominal resumed state. Then exercise native system Back to saved reader.
+    deadline = time.monotonic()+60
+    receipt = ""
+    while time.monotonic() < deadline:
+        try:
+            receipt = offline_web_log()
+            (out/"offline-web-log.txt").write_text(receipt)
+            if receipt.count("lifecycle_main_resume_end") >= 2 and "lifecycle_main_pause_end" in receipt:
+                break
+        except (RuntimeError, subprocess.TimeoutExpired):
+            pass
+        time.sleep(1)
+    expect("WebView completed actual pause and resume callbacks", receipt.count("lifecycle_main_resume_end") >= 2 and "lifecycle_main_pause_end" in receipt)
+    for attempt in range(3):
+        shell("input", "keyevent", "KEYCODE_BACK")
+        if wait_foreground("NativeActivity", seconds=20):
+            break
+        if resumed_activity() != "MainActivity":
+            raise AssertionError("Back led to unexpected foreground component")
+    expect("system Back returns from Explorer to NativeActivity", resumed_activity() == "NativeActivity")
+    wait_node(text="Genesis 1:1", seconds=60)
+    wait_node(starts="★ 1   In the beginning", seconds=30)
+    expect("fresh saved native reader remains usable after launcher re-entry and Back", resumed_activity() == "NativeActivity")
+
 def launch():
-    result = shell("am", "start", "-W", "-n", ACTIVITY)
+    result = shell("am", "start", "-W", "-a", "android.intent.action.MAIN", "-c", "android.intent.category.LAUNCHER", "-n", ACTIVITY)
     if "Error" in result or "Status: ok" not in result:
         raise AssertionError(result)
     wait_node(text="Scripture, alive.")
@@ -279,27 +339,9 @@ def smoke(apk, verification, out):
         accessibility_dom = True
     except AssertionError:
         accessibility_dom = False
-    # Explicitly verify we left the app before launching its native entry
-    # Activity. The previous test only sent HOME and an unchecked start.
-    shell("input", "keyevent", "KEYCODE_HOME")
-    end = time.monotonic() + 25
-    background_component = resumed_component()
-    while time.monotonic() < end and (not background_component or background_component.startswith(PKG+"/")):
-        time.sleep(1)
-        background_component = resumed_component()
-    print("Background foreground component:", background_component, flush=True)
-    expect("system Home actually backgrounds app", bool(background_component and not background_component.startswith(PKG+"/")))
-    result = shell("am", "start", "-W", "-a", "android.intent.action.MAIN",
-                   "-c", "android.intent.category.LAUNCHER", "--activity-clear-top",
-                   "-n", ACTIVITY)
-    print("Native re-entry start:", result.strip(), flush=True)
-    expect("native re-entry launch returns Status: ok", "Status: ok" in result and "Error" not in result)
-    expect("native re-entry resumed NativeActivity", wait_foreground("NativeActivity", seconds=60))
-    wait_node(text="Read", seconds=60)
-    # Access real native page content after re-entry, not a stale hierarchy.
-    expect("app returns to native navigation after backgrounding", resumed_activity() == "NativeActivity")
+    launcher_reentry(out)
     expect("navigation did not grant microphone permission", "android.permission.RECORD_AUDIO: granted=true" not in shell("dumpsys", "package", PKG))
-    return {"passed": True, "checks": checks, "apk_sha256": digest, "api": 35, "webview": shell("dumpsys", "webviewupdate").strip(), "webview_accessibility_sentinel": accessibility_dom, "scope": "disposable Android emulator offline, native reader/save/share cancellation, TTS UI only, actual local WebView DOM and JS, accessibility status separately recorded, background/re-entry; no microphone capture, audible TTS, external sharing, physical device, performance or visual-quality claim"}
+    return {"passed": True, "checks": checks, "apk_sha256": digest, "api": 35, "webview": shell("dumpsys", "webviewupdate").strip(), "webview_accessibility_sentinel": accessibility_dom, "scope": "disposable Android emulator offline, native reader/save/share cancellation, TTS UI only, actual local WebView DOM and JS, accessibility status separately recorded, Home and real launcher icon task resume then system Back to saved native reader; forced CLEAR_TOP stress is separately unresolved; no microphone capture, audible TTS, external sharing, physical device, performance or visual-quality claim"}
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
