@@ -202,7 +202,8 @@ void main(){vec2 p=gl_FragCoord.xy/R.y;p.x-=.5*R.x/R.y;vec2 sp=p;p=(p-vec2(cx,hz
  * accelerated Android and standalone browser renderer selection is unchanged.
  * The existing Canvas renderer remains available on constrained devices. */
 const nativeWebView=typeof self.AndroidHost!=='undefined';
-const gl=cv.getContext('webgl2',{antialias:false,alpha:false,powerPreference:'low-power',...(nativeWebView?{failIfMajorPerformanceCaveat:true}:{})});
+const nativeConstrained=nativeWebView&&typeof self.AndroidHost.preferLowPowerRenderer==='function'&&self.AndroidHost.preferLowPowerRenderer()===true;
+const gl=nativeConstrained?null:cv.getContext('webgl2',{antialias:false,alpha:false,powerPreference:'low-power',...(nativeWebView?{failIfMajorPerformanceCaveat:true}:{})});
 if(nativeWebView)cv.dataset.bimNativeRenderer=gl?'webgl2':'canvas-fallback';
 const K=Object.keys(base).filter(k=>k!='s'),COL=new Set(['skyT','skyH','sunC','sea','land','mt','amb']);
 const flat=s=>{const o={};for(const k of K)o[k]=COL.has(k)?(s[k].length<7?H('#'+[...s[k].slice(1)].map(c=>c+c).join('')):H(s[k])):s[k];o.F={};for(const n in s.s){const q=s.s[n];if(q)o.F[n]=[q[0],q[1],q[2],1,q[4]||0,q[3]||0]}return o};

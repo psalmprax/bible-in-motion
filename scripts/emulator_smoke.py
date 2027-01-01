@@ -156,7 +156,7 @@ def wait_real_dom(out, seconds=100):
             (out/"offline-web-log.txt").write_text(last)
             if "main_resource_error=" in last:
                 raise AssertionError("Actual WebView main-frame failure: "+last[-1000:])
-            if "main_intercept_status=200,local=true" in last and "index_dom_ready=true" in last:
+            if "main_intercept_status=200,local=true" in last and "index_dom_ready=true" in last and 'index_native_renderer="canvas-fallback"' in last:
                 return
         except (RuntimeError, subprocess.TimeoutExpired) as exc:
             last = str(exc)
@@ -272,6 +272,7 @@ def smoke(apk, verification, out):
     expect("exact verified APK SHA-256", digest == meta["sha256"] and apk.stat().st_size == meta["size_bytes"])
     expect("emulator boot completed", shell("getprop", "sys.boot_completed").strip() == "1")
     expect("emulator API 35", shell("getprop", "ro.build.version.sdk").strip() == "35")
+    expect("verified virtual-device hardware capability", shell("getprop", "ro.hardware").strip() in {"ranchu", "goldfish"})
     expect("reduced CI pixel workload, unchanged layout ratio", "Override size: 720x1600" in shell("wm", "size") and "Override density: 280" in shell("wm", "density"))
     cmd("install", "-r", str(apk), deadline=120)
     shell("pm", "clear", PKG)
@@ -331,6 +332,7 @@ def smoke(apk, verification, out):
     # JavaScript-evaluated DOM predicate inside the real resumed WebView.
     wait_real_dom(out)
     expect("Android WebView served offline index and verified real DOM plus application JS", resumed_activity() == "MainActivity")
+    expect("native virtual-device renderer actually selected Canvas fallback", 'index_native_renderer="canvas-fallback"' in (out/"offline-web-log.txt").read_text())
     # Accessibility is a separate capability: report it honestly without
     # conflating the accessibility provider with actual DOM/script readiness.
     try:
