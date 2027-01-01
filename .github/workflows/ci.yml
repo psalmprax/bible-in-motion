@@ -132,6 +132,12 @@ jobs:
     needs: android
     runs-on: ubuntu-24.04
     timeout-minutes: 30
+    # avdmanager and emulator must resolve the same AVD even if runner HOME differs.
+    env:
+      ANDROID_USER_HOME: ${{ runner.temp }}/bible-android-user
+      ANDROID_EMULATOR_HOME: ${{ runner.temp }}/bible-android-user
+      ANDROID_AVD_HOME: ${{ runner.temp }}/bible-android-user/avd
+      ANDROID_SERIAL: emulator-5554
     steps:
       - uses: actions/checkout@v4
         with:
@@ -152,7 +158,12 @@ jobs:
           SDKMANAGER="$SDK/cmdline-tools/latest/bin/sdkmanager"
           AVDMANAGER="$SDK/cmdline-tools/latest/bin/avdmanager"
           "$SDKMANAGER" --install "platform-tools" "emulator" "system-images;android-35;google_apis;x86_64"
-          printf 'no\n' | "$AVDMANAGER" create avd --force --name bible-ci-api35 --package "system-images;android-35;google_apis;x86_64" --device pixel_6
+          mkdir -p "$ANDROID_AVD_HOME" .ci-work/emulator-evidence
+          printf 'no\n' | "$AVDMANAGER" create avd --force --name bible-ci-api35 --package "system-images;android-35;google_apis;x86_64" --device pixel_6 --path "$ANDROID_AVD_HOME/bible-ci-api35.avd" 2>&1 | tee .ci-work/emulator-evidence/avd-create.log
+          test -s "$ANDROID_AVD_HOME/bible-ci-api35.ini"
+          test -s "$ANDROID_AVD_HOME/bible-ci-api35.avd/config.ini"
+          "$SDK/emulator/emulator" -list-avds | tee .ci-work/emulator-evidence/avd-list.log
+          grep -Fxq bible-ci-api35 .ci-work/emulator-evidence/avd-list.log
           "$SDK/emulator/emulator" -accel-check
       - name: Boot emulator and verify installed APK offline
         run: |
@@ -160,10 +171,32 @@ jobs:
           mkdir -p .ci-work/emulator-evidence
           SDK="${ANDROID_HOME:?Expected runner Android SDK}"
           export PATH="$SDK/platform-tools:$SDK/emulator:$PATH"
-          "$SDK/emulator/emulator" -avd bible-ci-api35 -no-window -no-snapshot -no-audio -no-boot-anim -gpu swiftshader_indirect -camera-back none -camera-front none -no-metrics > .ci-work/emulator-evidence/emulator.log 2>&1 &
-          trap 'adb emu kill || true' EXIT
-          timeout 300 adb wait-for-device
-          timeout 300 bash -c 'until [[ "$(adb shell getprop sys.boot_completed | tr -d "\r")" == 1 ]]; do sleep 3; done'
+          log=.ci-work/emulator-evidence/emulator.log
+          "$SDK/emulator/emulator" -avd bible-ci-api35 -port 5554 -no-window -no-snapshot -no-audio -no-boot-anim -gpu swiftshader_indirect -camera-back none -camera-front none -no-metrics > "$log" 2>&1 &
+          emulator_pid=$!
+          cleanup() {
+            local status=$?
+            if [[ "$status" != 0 ]]; then
+              echo "::error::Native emulator verification failed (exit $status)"
+              tail -n 100 "$log" || true
+            fi
+            timeout 10 adb emu kill || true
+            kill "$emulator_pid" 2>/dev/null || true
+          }
+          trap cleanup EXIT
+          # Never wait the full timeout when the emulator has already exited.
+          deadline=$((SECONDS + 300))
+          until [[ "$(timeout 5 adb get-state 2>/dev/null || true)" == device ]]; do
+            kill -0 "$emulator_pid" 2>/dev/null || { echo "::error::Emulator exited before adb connected"; exit 1; }
+            (( SECONDS < deadline )) || { echo "::error::Timed out waiting for emulator device"; exit 124; }
+            sleep 3
+          done
+          deadline=$((SECONDS + 300))
+          until [[ "$(timeout 5 adb shell getprop sys.boot_completed 2>/dev/null | tr -d "\r" || true)" == 1 ]]; do
+            kill -0 "$emulator_pid" 2>/dev/null || { echo "::error::Emulator exited before Android boot completed"; exit 1; }
+            (( SECONDS < deadline )) || { echo "::error::Timed out waiting for Android boot"; exit 124; }
+            sleep 3
+          done
           adb shell input keyevent KEYCODE_WAKEUP
           adb shell wm dismiss-keyguard
           adb logcat -c
@@ -179,6 +212,8 @@ jobs:
           path: |
             .ci-work/emulator-evidence/emulator-result.json
             .ci-work/emulator-evidence/emulator.log
+            .ci-work/emulator-evidence/avd-create.log
+            .ci-work/emulator-evidence/avd-list.log
           include-hidden-files: true
           if-no-files-found: warn
           retention-days: 7
