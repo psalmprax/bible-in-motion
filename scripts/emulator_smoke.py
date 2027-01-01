@@ -81,6 +81,79 @@ def long_press(**criteria):
 def top():
     return shell("dumpsys", "activity", "activities")
 
+def resumed_activity():
+    # A previous Activity can remain in dumpsys's back stack. Only resumed
+    # entries establish actual foreground navigation.
+    for line in top().splitlines():
+        if "mResumedActivity:" in line or "topResumedActivity=" in line:
+            match = re.search(r"org\.psalmprax\.bibleinmotion\.r16/org\.psalmprax\.bibleinmotion\.(NativeActivity|MainActivity)", line)
+            if match:
+                return match.group(1)
+    return None
+
+def click_button(label):
+    nodes = [node for node in tree().iter("node")
+             if node.get("text") == label
+             and node.get("class") == "android.widget.Button"
+             and node.get("clickable") == "true"
+             and node.get("enabled") == "true"
+             and node.get("bounds") != "[0,0][0,0]"]
+    if len(nodes) != 1:
+        raise AssertionError(f"Expected one enabled clickable button {label!r}, found {len(nodes)}")
+    x, y = center(nodes[0])
+    print(f"TAP {label!r} bounds={nodes[0].get('bounds')} center=({x},{y})", flush=True)
+    shell("input", "tap", str(x), str(y))
+
+def wait_foreground(activity, seconds=15):
+    end = time.monotonic() + seconds
+    while time.monotonic() < end:
+        if resumed_activity() == activity:
+            return True
+        time.sleep(1)
+    return False
+
+def open_explore_from_reader():
+    # The reader is established by the persistence check immediately before
+    # this step. Retry only when the exact expected source remains foreground.
+    # A crash or navigation to an unexpected component cannot become a pass.
+    for attempt in range(2):
+        if resumed_activity() != "NativeActivity":
+            raise AssertionError("Reader is not the resumed source Activity")
+        click_button("Explore")
+        if wait_foreground("MainActivity"):
+            return
+        print(f"Explore attempt {attempt+1}: resumed={resumed_activity()}", flush=True)
+    raise AssertionError("Explore did not resume MainActivity after two verified reader-button clicks")
+
+def collect_failure_diagnostics(out):
+    # This disposable emulator contains only CI fixture state (no account,
+    # credentials or user device). Limit logcat to navigation/runtime tags.
+    # Diagnostic collection never masks the original smoke-test failure.
+    try:
+        (out/"failure-ui.xml").write_text(ET.tostring(tree(), encoding="unicode")+"\n")
+    except Exception as exc:
+        print(f"UI diagnostic unavailable: {exc}", flush=True)
+    try:
+        p = subprocess.run(["adb", "exec-out", "screencap", "-p"], capture_output=True, timeout=15, check=True)
+        if p.stdout.startswith(b"\x89PNG\r\n\x1a\n"):
+            (out/"failure-screen.png").write_bytes(p.stdout)
+    except Exception as exc:
+        print(f"Screenshot unavailable: {exc}", flush=True)
+    try:
+        raw = cmd("logcat", "-d", "-t", "1000", "-s", "ActivityTaskManager", "AndroidRuntime", "chromium", "WebViewFactory", deadline=15)
+        # Keep relevant app/navigation lines, strip URL query strings and
+        # email-like identifiers before retaining in the CI artifact.
+        lines = [line for line in raw.splitlines() if re.search(r"org\.psalmprax\.bibleinmotion|FATAL EXCEPTION|AndroidRuntime|chromium|WebViewFactory", line)]
+        sanitized = re.sub(r"(https?://[^\s?]+)\?[^\s]+", r"\1?[redacted]", "\n".join(lines))
+        sanitized = re.sub(r"[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", "[redacted-email]", sanitized)
+        (out/"failure-logcat.txt").write_text(sanitized+"\n")
+    except Exception as exc:
+        print(f"Logcat diagnostic unavailable: {exc}", flush=True)
+    try:
+        (out/"failure-activity.txt").write_text("\n".join(line for line in top().splitlines() if "ResumedActivity" in line or APP in line)+"\n")
+    except Exception as exc:
+        print(f"Activity diagnostic unavailable: {exc}", flush=True)
+
 def launch():
     result = shell("am", "start", "-W", "-n", ACTIVITY)
     if "Error" in result or "Status: ok" not in result:
@@ -143,11 +216,12 @@ def smoke(apk, verification, out):
     tap(text="1")
     wait_node(starts="★ 1   In the beginning")
     expect("saved verse persists across process restart", True)
-    tap(text="Explore")
+    open_explore_from_reader()
+    expect("Explore resumed actual MainActivity", resumed_activity() == "MainActivity")
     wait_node(cls="android.webkit.WebView", seconds=60)
     # Verify actual DOM content reached native accessibility, not just an empty WebView.
     wait_node(desc="Settings and sources", seconds=45)
-    expect("Android WebView offline real application DOM", APP+".MainActivity" in top())
+    expect("Android WebView offline real application DOM", resumed_activity() == "MainActivity")
     shell("input", "keyevent", "KEYCODE_HOME")
     shell("am", "start", "-W", "--activity-clear-top", "-n", ACTIVITY)
     wait_node(text="Read")
@@ -165,6 +239,7 @@ def main():
     try:
         result = smoke(a.apk, a.verification, a.out)
     except Exception as exc:
+        collect_failure_diagnostics(a.out)
         result = {"passed": False, "checks": checks, "error": str(exc)}
         (a.out/"emulator-result.json").write_text(json.dumps(result, indent=2)+"\n")
         raise
