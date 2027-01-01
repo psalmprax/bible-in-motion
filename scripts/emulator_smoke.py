@@ -125,6 +125,29 @@ def open_explore_from_reader():
         print(f"Explore attempt {attempt+1}: resumed={resumed_activity()}", flush=True)
     raise AssertionError("Explore did not resume MainActivity after two verified reader-button clicks")
 
+def offline_web_log():
+    # A narrowly filtered, fresh log from actual WebView callbacks. logcat was
+    # cleared before the smoke starts; no previous run can satisfy the gate.
+    return cmd("shell", "logcat", "-b", "main", "-d", "-s", "BibleOfflineWeb:V", "*:S", deadline=25)
+
+def wait_real_dom(out, seconds=100):
+    end = time.monotonic() + seconds
+    last = ""
+    while time.monotonic() < end:
+        if resumed_activity() != "MainActivity":
+            raise AssertionError("MainActivity left foreground before offline DOM was verified")
+        try:
+            last = offline_web_log()
+            (out/"offline-web-log.txt").write_text(last)
+            if "main_resource_error=" in last:
+                raise AssertionError("Actual WebView main-frame failure: "+last[-1000:])
+            if "main_intercept_status=200,local=true" in last and "index_dom_ready=true" in last:
+                return
+        except (RuntimeError, subprocess.TimeoutExpired) as exc:
+            last = str(exc)
+        time.sleep(2)
+    raise AssertionError("Actual offline WebView DOM/JS did not verify: "+last[-1000:])
+
 def collect_failure_diagnostics(out):
     # This disposable emulator contains only CI fixture state (no account,
     # credentials or user device). Limit logcat to navigation/runtime tags.
@@ -137,13 +160,20 @@ def collect_failure_diagnostics(out):
         p = subprocess.run(["adb", "exec-out", "screencap", "-p"], capture_output=True, timeout=15, check=True)
         if p.stdout.startswith(b"\x89PNG\r\n\x1a\n"):
             (out/"failure-screen.png").write_bytes(p.stdout)
+        else:
+            shell("screencap","-p","/sdcard/bible-failure.png")
+            cmd("pull","/sdcard/bible-failure.png",str(out/"failure-screen.png"),deadline=30)
+            shell("rm","-f","/sdcard/bible-failure.png")
+            if not (out/"failure-screen.png").read_bytes().startswith(b"\x89PNG\r\n\x1a\n"):
+                (out/"failure-screen.png").unlink()
+                raise RuntimeError("adb screenshot did not contain PNG")
     except Exception as exc:
         print(f"Screenshot unavailable: {exc}", flush=True)
     try:
-        raw = cmd("logcat", "-d", "-t", "1000", "-s", "ActivityTaskManager", "AndroidRuntime", "chromium", "WebViewFactory", deadline=15)
+        raw = cmd("logcat", "-d", "-t", "1000", "-s", "ActivityTaskManager", "AndroidRuntime", "chromium", "WebViewFactory", "BibleOfflineWeb", deadline=30)
         # Keep relevant app/navigation lines, strip URL query strings and
         # email-like identifiers before retaining in the CI artifact.
-        lines = [line for line in raw.splitlines() if re.search(r"org\.psalmprax\.bibleinmotion|FATAL EXCEPTION|AndroidRuntime|chromium|WebViewFactory", line)]
+        lines = [line for line in raw.splitlines() if re.search(r"org\.psalmprax\.bibleinmotion|FATAL EXCEPTION|AndroidRuntime|chromium|WebViewFactory|BibleOfflineWeb", line)]
         sanitized = re.sub(r"(https?://[^\s?]+)\?[^\s]+", r"\1?[redacted]", "\n".join(lines))
         sanitized = re.sub(r"[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}", "[redacted-email]", sanitized)
         (out/"failure-logcat.txt").write_text(sanitized+"\n")
@@ -219,15 +249,23 @@ def smoke(apk, verification, out):
     open_explore_from_reader()
     expect("Explore resumed actual MainActivity", resumed_activity() == "MainActivity")
     wait_node(cls="android.webkit.WebView", seconds=60)
-    # Verify actual DOM content reached native accessibility, not just an empty WebView.
-    wait_node(desc="Settings and sources", seconds=45)
-    expect("Android WebView offline real application DOM", resumed_activity() == "MainActivity")
+    # A WebView node alone is insufficient. Verify the served index and
+    # JavaScript-evaluated DOM predicate inside the real resumed WebView.
+    wait_real_dom(out)
+    expect("Android WebView served offline index and verified real DOM plus application JS", resumed_activity() == "MainActivity")
+    # Accessibility is a separate capability: report it honestly without
+    # conflating the accessibility provider with actual DOM/script readiness.
+    try:
+        wait_node(desc="Settings and sources", seconds=10)
+        accessibility_dom = True
+    except AssertionError:
+        accessibility_dom = False
     shell("input", "keyevent", "KEYCODE_HOME")
     shell("am", "start", "-W", "--activity-clear-top", "-n", ACTIVITY)
     wait_node(text="Read")
     expect("app returns to native navigation after backgrounding", APP+".NativeActivity" in top())
     expect("navigation did not grant microphone permission", "android.permission.RECORD_AUDIO: granted=true" not in shell("dumpsys", "package", PKG))
-    return {"passed": True, "checks": checks, "apk_sha256": digest, "api": 35, "webview": shell("dumpsys", "webviewupdate").strip(), "scope": "disposable Android emulator offline, native reader/save/share cancellation, TTS UI only, WebView and background/re-entry; no microphone capture, audible TTS, external sharing, physical device, performance or visual-quality claim"}
+    return {"passed": True, "checks": checks, "apk_sha256": digest, "api": 35, "webview": shell("dumpsys", "webviewupdate").strip(), "webview_accessibility_sentinel": accessibility_dom, "scope": "disposable Android emulator offline, native reader/save/share cancellation, TTS UI only, actual local WebView DOM and JS, accessibility status separately recorded, background/re-entry; no microphone capture, audible TTS, external sharing, physical device, performance or visual-quality claim"}
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)

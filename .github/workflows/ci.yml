@@ -218,6 +218,7 @@ jobs:
             .ci-work/emulator-evidence/failure-screen.png
             .ci-work/emulator-evidence/failure-logcat.txt
             .ci-work/emulator-evidence/failure-activity.txt
+            .ci-work/emulator-evidence/offline-web-log.txt
           include-hidden-files: true
           if-no-files-found: warn
           retention-days: 7
