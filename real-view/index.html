@@ -122,7 +122,7 @@ async function load(p){const[en,tr,kj]=await Promise.all([stage(p.b),text(p.b,tl
  return{l,z}}
 let turn=0;async function open_(p,mode,at){const k=++turn;let r;const wt=setTimeout(()=>{if(k==turn)$('wait').hidden=false},350);try{r=await load(p)}catch{clearTimeout(wt);$('wait').hidden=true;if(k==turn){$('ref').textContent=tr('fail')}return}
  clearTimeout(wt);if(k==turn)$('wait').hidden=true;if(k!=turn||!r.l.length)return;P=p;L=r.l;Z=r.z;v=at?.v?Math.max(0,L.findIndex(x=>x.c==at.c&&x.v>=at.v)):Math.min(at||0,L.length-1);st.set('at',[p,v]);if(mode)history.replaceState(null,'','#'+p.b+'-'+p.c);if(mode=='play')play();else if(mode=='read')reading();return true}
-let bk=0,beat=0;const look=(i,f=0,snap)=>{const B=Z[i];let k=0;while(k+1<B.length&&f>=B[k+1][0])k++;clearTimeout(beat);bk=k;E.show(B[k][1],snap);
+let bk=0,beat=0;const look=(i,f=0,snap)=>{const B=Z[i];let k=0;while(k+1<B.length&&f>=B[k+1][0])k++;clearTimeout(beat);bk=k;showScenic(B[k][1],snap);
  /* while reading there is no voice to follow, so the beats play one after another */
  if(view=='read'){const go=()=>{if(view!='read'||v!=i||bk+1>=B.length)return;bk++;E.show(B[bk][1]);beat=setTimeout(go,3600)};if(B.length>1)beat=setTimeout(go,3600)}
  for(const x of B)E.soon(x[1]);for(let j=i+1;j<Math.min(i+4,Z.length);j++)for(const x of Z[j])E.soon(x[1])};
@@ -131,7 +131,7 @@ function only(...s){if(!s.includes('story'))cine();for(const x of['home','top','
 const dayNo=()=>{const d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)};
 const today=()=>ALL[(dayNo()*37+11)%ALL.length];
 async function home(snap){X?.panel(false);view='home';halt();E.sound(false);only('home','top');E.cinema(false);const p=today();$('ttl').textContent=stitle(p);$('ttl').lang=lang;$('ref').textContent=label(p)+(opening(p)?' · '+p.title:'');$('lgn').textContent=LANGS[lang][0];$('lgn').lang=lang;
- const k=++turn;try{const en=await stage(p.b);if(k!=turn)return;const D=direct(p.b,p.c,en[p.c-1],E.FIG),n=(p.C>p.c||!p.V?D.length:p.V),s=D.slice(p.v-1,n),best=s.reduce((a,x)=>Object.keys(x[0][1].s).length>Object.keys(a[0][1].s).length?x:a,s[0]);E.show(best[0][1],snap);
+ const k=++turn;try{if(!nativeLanding||scenicStarted){const en=await stage(p.b);if(k!=turn)return;const D=direct(p.b,p.c,en[p.c-1],E.FIG),n=(p.C>p.c||!p.V?D.length:p.V),s=D.slice(p.v-1,n),best=s.reduce((a,x)=>Object.keys(x[0][1].s).length>Object.keys(a[0][1].s).length?x:a,s[0]);E.show(best[0][1],snap);}
   /* fetch today's words before they are asked for, so Play starts at once */
   text(p.b,tl()).catch(()=>{});if(under())text(p.b,'kj').catch(()=>{})}catch{$('ref').textContent=tr('fail')}}
 $('play1').onclick=()=>open_(today(),'play');$('read1').onclick=()=>open_(today(),'read');
@@ -253,7 +253,12 @@ X=Plus({$,E,st,tr,bn,label,btn,box,ALL,BOOKS,LANGS,chap,name,open_,today,reading
 /* ---- start: a link to a chapter opens it, otherwise home ---- */
 const OLD={'psalm-23':'psa-23','genesis-1':'gen-1','jonah-1':'jon-1'};
 const route=()=>{const h=location.hash.slice(1),m=/^([a-z0-9]{3})-(\d+)$/.exec(OLD[h]||h);return m&&BN[m[1]]&&+m[2]>=1&&+m[2]<=BOOKS.find(b=>b[0]==m[1])[2]?chap(m[1],+m[2]):null};
-E.show({m:'dawn',x:{mtn:.9,ground:1,bloom:.7}},true);const up_=E.start();if(!up_)$('sky').setAttribute('aria-label','A plain sunset background');
+// The native Explore landing already has the designed sunset CSS backdrop.
+// Defer costly decorative shader/texture startup until a reader/play route
+// actually requests a scene. Standalone web and selected scenes are unchanged.
+const nativeLanding=typeof window.AndroidHost!=='undefined';let scenicStarted=false;
+function showScenic(z,snap){E.show(z,snap);if(!scenicStarted){scenicStarted=true;const up=E.start();if(!up)$('sky').setAttribute('aria-label','A plain sunset background');else $('sky').setAttribute('aria-label','A painted scene that follows the passage');$('sky').dataset.bimNativeLanding='started'}}
+if(nativeLanding){$('sky').dataset.bimNativeLanding='deferred';$('sky').setAttribute('aria-label','Sunset background; scenic rendering starts when reading or playing')}else showScenic({m:'dawn',x:{mtn:.9,ground:1,bloom:.7}},true);
 const r0=route();words().then(()=>home(true)).then(()=>{if(r0)open_(r0,'read')});addEventListener('hashchange',()=>{const p=route();if(p&&(view=='home'||P?.b!=p.b||P?.c!=p.c))open_(p,'read')});
 }
 {const g=document.getElementById('gm'),o=k=>{const f=document.createElement('iframe');f.src='moments.html'+(typeof k=='string'?'#'+k:'');f.title='Great moments';g.append(f);g.hidden=false;document.getElementById('gmx').focus()},x=()=>{g.querySelector('iframe')?.remove();g.hidden=true;document.getElementById('great').focus()};document.getElementById('great').onclick=()=>self.libOpen('cine');self.filmOpen=o;document.getElementById('gmx').onclick=x;addEventListener('keydown',e=>{if(e.key=='Escape'&&!g.hidden)x()})}

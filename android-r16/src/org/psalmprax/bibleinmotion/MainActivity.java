@@ -116,6 +116,8 @@ public class MainActivity extends Activity {
                         ready->Log.i(OFFLINE_LOG,"index_dom_ready="+ready));
                     v.evaluateJavascript("(function(){var e=document.getElementById('sky');return !!e&&e.dataset.bimNativeIdle==='change-driven';})()",
                         idle->Log.i(OFFLINE_LOG,"index_native_idle_policy="+idle));
+                    v.evaluateJavascript("(function(){var e=document.getElementById('sky');return !!e&&e.dataset.bimNativeLanding==='deferred';})()",
+                        deferred->Log.i(OFFLINE_LOG,"index_native_scenic_deferred="+deferred));
                 }
                 if(openCinema&&url!=null&&url.startsWith(START)){openCinema=false;v.evaluateJavascript("window.libOpen&&window.libOpen('cine')",null);}
             }

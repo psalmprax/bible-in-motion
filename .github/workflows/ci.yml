@@ -238,6 +238,7 @@ jobs:
             .ci-work/emulator-evidence/failure-activity.txt
             .ci-work/emulator-evidence/offline-web-log.txt
             .ci-work/emulator-evidence/host-resource.log
+            .ci-work/emulator-evidence/native-reentry-route.txt
           include-hidden-files: true
           if-no-files-found: warn
           retention-days: 7
