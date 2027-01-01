@@ -156,7 +156,7 @@ def wait_real_dom(out, seconds=100):
             (out/"offline-web-log.txt").write_text(last)
             if "main_resource_error=" in last:
                 raise AssertionError("Actual WebView main-frame failure: "+last[-1000:])
-            if "main_intercept_status=200,local=true" in last and "index_dom_ready=true" in last:
+            if "main_intercept_status=200,local=true" in last and "index_dom_ready=true" in last and "index_native_idle_policy=true" in last:
                 return
         except (RuntimeError, subprocess.TimeoutExpired) as exc:
             last = str(exc)
@@ -210,6 +210,22 @@ def launcher_reentry(out):
         component = resumed_component()
     expect("system Home actually backgrounds app", bool(component and not component.startswith(PKG+"/")))
     print("Background foreground component:", component, flush=True)
+    # ActivityTaskManager may report Home before the application's pause
+    # transaction completes. Wait for the real callback before any fresh
+    # launcher UI query; retained timestamps expose any latency.
+    started = time.monotonic()
+    pause_receipt = ""
+    while time.monotonic()-started < 120:
+        try:
+            pause_receipt = offline_web_log()
+            (out/"offline-web-log.txt").write_text(pause_receipt)
+            if "lifecycle_main_pause_end" in pause_receipt:
+                break
+        except (RuntimeError, subprocess.TimeoutExpired):
+            pass
+        time.sleep(2)
+    print(f"Observed app pause callback after {time.monotonic()-started:.2f}s", flush=True)
+    expect("WebView completed actual background pause", "lifecycle_main_pause_end" in pause_receipt)
     label = "Bible in Motion R16"
     icon = None
     # The disposable Pixel launcher begins at Home with no app pinned. Swipe
@@ -224,8 +240,14 @@ def launcher_reentry(out):
             icon = None
         if icon is not None:
             break
-        if resumed_component() != component:
-            raise AssertionError("Unexpected foreground while finding launcher icon")
+        observed = resumed_component()
+        if observed is not None and observed != component:
+            raise AssertionError(f"Unexpected foreground while finding launcher icon: {observed}")
+        if observed is None:
+            # No positive identity is not evidence that the launcher was left.
+            # Refuse the swipe until foreground is positively observed again.
+            time.sleep(2)
+            continue
         shell("input", "swipe", "360", "1470" if attempt == 0 else "1350", "360", "400", "500")
         time.sleep(2)
     if icon is None:
