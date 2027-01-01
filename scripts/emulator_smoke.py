@@ -30,8 +30,14 @@ def expect(label, predicate):
     print("PASS", label, flush=True)
 
 def tree():
-    shell("uiautomator", "dump", "/sdcard/bible-smoke.xml")
-    return ET.fromstring(cmd("exec-out", "cat", "/sdcard/bible-smoke.xml"))
+    # uiautomator may exit zero when it cannot acquire an idle window. Never
+    # read a stale XML file from an earlier screen if the new dump failed.
+    path = "/sdcard/bible-smoke.xml"
+    shell("rm", "-f", path)
+    result = shell("uiautomator", "dump", path)
+    if "dumped to" not in result:
+        raise RuntimeError("fresh UI hierarchy unavailable: "+result.strip())
+    return ET.fromstring(cmd("exec-out", "cat", path))
 
 def find(root, text=None, cls=None, starts=None, desc=None):
     for node in root.iter("node"):
@@ -81,14 +87,20 @@ def long_press(**criteria):
 def top():
     return shell("dumpsys", "activity", "activities")
 
-def resumed_activity():
+def resumed_component():
     # A previous Activity can remain in dumpsys's back stack. Only resumed
     # entries establish actual foreground navigation.
     for line in top().splitlines():
         if "mResumedActivity:" in line or "topResumedActivity=" in line:
-            match = re.search(r"org\.psalmprax\.bibleinmotion\.r16/org\.psalmprax\.bibleinmotion\.(NativeActivity|MainActivity)", line)
+            match = re.search(r"\bu\d+\s+([A-Za-z0-9._]+/[A-Za-z0-9._]+)", line)
             if match:
                 return match.group(1)
+    return None
+
+def resumed_activity():
+    component = resumed_component()
+    if component and component.startswith(PKG+"/"+APP+"."):
+        return component.rsplit(".",1)[-1]
     return None
 
 def click_button(label):
@@ -260,10 +272,25 @@ def smoke(apk, verification, out):
         accessibility_dom = True
     except AssertionError:
         accessibility_dom = False
+    # Explicitly verify we left the app before launching its native entry
+    # Activity. The previous test only sent HOME and an unchecked start.
     shell("input", "keyevent", "KEYCODE_HOME")
-    shell("am", "start", "-W", "--activity-clear-top", "-n", ACTIVITY)
-    wait_node(text="Read")
-    expect("app returns to native navigation after backgrounding", APP+".NativeActivity" in top())
+    end = time.monotonic() + 25
+    background_component = resumed_component()
+    while time.monotonic() < end and (not background_component or background_component.startswith(PKG+"/")):
+        time.sleep(1)
+        background_component = resumed_component()
+    print("Background foreground component:", background_component, flush=True)
+    expect("system Home actually backgrounds app", bool(background_component and not background_component.startswith(PKG+"/")))
+    result = shell("am", "start", "-W", "-a", "android.intent.action.MAIN",
+                   "-c", "android.intent.category.LAUNCHER", "--activity-clear-top",
+                   "-n", ACTIVITY)
+    print("Native re-entry start:", result.strip(), flush=True)
+    expect("native re-entry launch returns Status: ok", "Status: ok" in result and "Error" not in result)
+    expect("native re-entry resumed NativeActivity", wait_foreground("NativeActivity", seconds=60))
+    wait_node(text="Read", seconds=60)
+    # Access real native page content after re-entry, not a stale hierarchy.
+    expect("app returns to native navigation after backgrounding", resumed_activity() == "NativeActivity")
     expect("navigation did not grant microphone permission", "android.permission.RECORD_AUDIO: granted=true" not in shell("dumpsys", "package", PKG))
     return {"passed": True, "checks": checks, "apk_sha256": digest, "api": 35, "webview": shell("dumpsys", "webviewupdate").strip(), "webview_accessibility_sentinel": accessibility_dom, "scope": "disposable Android emulator offline, native reader/save/share cancellation, TTS UI only, actual local WebView DOM and JS, accessibility status separately recorded, background/re-entry; no microphone capture, audible TTS, external sharing, physical device, performance or visual-quality claim"}
 
