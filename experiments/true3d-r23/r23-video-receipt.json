@@ -1,0 +1,10 @@
+{
+  "video_sha256": "5432951365af9fc30bd88b6f80c97b9b95de113cbb2a8a27ff5e06750526ce07",
+  "frames": 48,
+  "unique_decoded_frames": 48,
+  "width": 720,
+  "height": 404,
+  "fps": "24/1",
+  "duration": "2.000000",
+  "audio": false
+}
