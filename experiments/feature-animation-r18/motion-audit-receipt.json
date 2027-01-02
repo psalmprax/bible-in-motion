@@ -1,0 +1,261 @@
+{
+  "baseline_source": "3a03597b51fa25cbd0f2c53a98f649b682b26b54d1906895d369755bc8ed24da",
+  "results": [
+    {
+      "id": "noah",
+      "group": "bespoke",
+      "mirror": false,
+      "bands": 46,
+      "prior": {
+        "staticPixels": 116416,
+        "staticChanged": 0,
+        "waterPixels": 101008,
+        "waterChanged": 27629,
+        "allChanged": 64214,
+        "moving": 27629
+      },
+      "next": {
+        "staticPixels": 116416,
+        "staticChanged": 0,
+        "waterPixels": 101008,
+        "waterChanged": 25736,
+        "allChanged": 61926,
+        "moving": 25736
+      }
+    },
+    {
+      "id": "redsea",
+      "group": "bespoke",
+      "mirror": false,
+      "bands": 87,
+      "prior": {
+        "staticPixels": 178857,
+        "staticChanged": 40,
+        "waterPixels": 41287,
+        "waterChanged": 4759,
+        "allChanged": 22441,
+        "moving": 4769
+      },
+      "next": {
+        "staticPixels": 178857,
+        "staticChanged": 0,
+        "waterPixels": 41287,
+        "waterChanged": 13959,
+        "allChanged": 29906,
+        "moving": 13959
+      }
+    },
+    {
+      "id": "jonah",
+      "group": "bespoke",
+      "mirror": false,
+      "bands": 46,
+      "prior": {
+        "staticPixels": 93041,
+        "staticChanged": 0,
+        "waterPixels": 56962,
+        "waterChanged": 15017,
+        "allChanged": 38112,
+        "moving": 15019
+      },
+      "next": {
+        "staticPixels": 93041,
+        "staticChanged": 0,
+        "waterPixels": 56962,
+        "waterChanged": 13615,
+        "allChanged": 35623,
+        "moving": 13615
+      }
+    },
+    {
+      "id": "calm",
+      "group": "bespoke",
+      "mirror": false,
+      "bands": 48,
+      "prior": {
+        "staticPixels": 218986,
+        "staticChanged": 11309,
+        "waterPixels": 14845,
+        "waterChanged": 3405,
+        "allChanged": 20350,
+        "moving": 12029
+      },
+      "next": {
+        "staticPixels": 218986,
+        "staticChanged": 0,
+        "waterPixels": 14845,
+        "waterChanged": 4041,
+        "allChanged": 9723,
+        "moving": 4041
+      }
+    },
+    {
+      "id": "walk",
+      "group": "bespoke",
+      "mirror": false,
+      "bands": 46,
+      "prior": {
+        "staticPixels": 164500,
+        "staticChanged": 0,
+        "waterPixels": 65056,
+        "waterChanged": 8625,
+        "allChanged": 34167,
+        "moving": 8625
+      },
+      "next": {
+        "staticPixels": 164500,
+        "staticChanged": 0,
+        "waterPixels": 65056,
+        "waterChanged": 7776,
+        "allChanged": 32413,
+        "moving": 7776
+      }
+    },
+    {
+      "id": "river_day",
+      "group": "plate",
+      "mirror": false,
+      "bands": 24,
+      "prior": {
+        "staticPixels": 154940,
+        "staticChanged": 47638,
+        "waterPixels": 92113,
+        "waterChanged": 365,
+        "allChanged": 63768,
+        "moving": 12887
+      },
+      "next": {
+        "staticPixels": 154940,
+        "staticChanged": 0,
+        "waterPixels": 92113,
+        "waterChanged": 10678,
+        "allChanged": 53056,
+        "moving": 10678
+      }
+    },
+    {
+      "id": "river_day",
+      "group": "plate",
+      "mirror": true,
+      "bands": 24,
+      "prior": {
+        "staticPixels": 154940,
+        "staticChanged": 47639,
+        "waterPixels": 92113,
+        "waterChanged": 364,
+        "allChanged": 63768,
+        "moving": 12851
+      },
+      "next": {
+        "staticPixels": 154940,
+        "staticChanged": 0,
+        "waterPixels": 92113,
+        "waterChanged": 10677,
+        "allChanged": 53056,
+        "moving": 10677
+      }
+    },
+    {
+      "id": "shore_day",
+      "group": "plate",
+      "mirror": false,
+      "bands": 42,
+      "prior": {
+        "staticPixels": 628076,
+        "staticChanged": 7223,
+        "waterPixels": 198751,
+        "waterChanged": 3291,
+        "allChanged": 79629,
+        "moving": 3593
+      },
+      "next": {
+        "staticPixels": 628076,
+        "staticChanged": 0,
+        "waterPixels": 198751,
+        "waterChanged": 53223,
+        "allChanged": 138007,
+        "moving": 53223
+      }
+    },
+    {
+      "id": "shore_day",
+      "group": "plate",
+      "mirror": true,
+      "bands": 42,
+      "prior": {
+        "staticPixels": 628076,
+        "staticChanged": 7223,
+        "waterPixels": 198751,
+        "waterChanged": 3291,
+        "allChanged": 79629,
+        "moving": 3592
+      },
+      "next": {
+        "staticPixels": 628076,
+        "staticChanged": 0,
+        "waterPixels": 198751,
+        "waterChanged": 53222,
+        "allChanged": 138007,
+        "moving": 53222
+      }
+    },
+    {
+      "id": "shore_eve",
+      "group": "plate",
+      "mirror": false,
+      "bands": 44,
+      "prior": {
+        "staticPixels": 573800,
+        "staticChanged": 2423,
+        "waterPixels": 221878,
+        "waterChanged": 843,
+        "allChanged": 66255,
+        "moving": 1201
+      },
+      "next": {
+        "staticPixels": 573800,
+        "staticChanged": 0,
+        "waterPixels": 221878,
+        "waterChanged": 34453,
+        "allChanged": 140029,
+        "moving": 34453
+      }
+    },
+    {
+      "id": "shore_eve",
+      "group": "plate",
+      "mirror": true,
+      "bands": 44,
+      "prior": {
+        "staticPixels": 573800,
+        "staticChanged": 2423,
+        "waterPixels": 221878,
+        "waterChanged": 843,
+        "allChanged": 66254,
+        "moving": 1201
+      },
+      "next": {
+        "staticPixels": 573800,
+        "staticChanged": 0,
+        "waterPixels": 221878,
+        "waterChanged": 34454,
+        "allChanged": 140030,
+        "moving": 34454
+      }
+    }
+  ],
+  "controls": 16,
+  "reduced_motion_bespoke": 5,
+  "catalogue": {
+    "composite": 544,
+    "bespoke": 13,
+    "actorMotion": {
+      "P": 491,
+      "O": 49,
+      "L": 4
+    },
+    "waterComposite": 13,
+    "waterBespoke": 5
+  },
+  "scope": "water-layer fixed-camera real Skia pixels; calm and non-water full bespoke renderer controls"
+}

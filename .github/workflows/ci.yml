@@ -55,6 +55,13 @@ jobs:
           CHROMIUM: ${{ runner.temp }}/bible-browser/chrome-linux64/chrome
           BIBLE_FIRE_OUT: ${{ github.workspace }}/.ci-work/fire-projection
         run: python3 tests/visual/test_bespoke_fire_projection.py
+      - name: Verify rigid-scene motion masks and actual Day 5 preview
+        env:
+          CHROMIUM: ${{ runner.temp }}/bible-browser/chrome-linux64/chrome
+          BIBLE_FEATURE_OUT: ${{ github.workspace }}/.ci-work/feature-motion
+        run: |
+          python3 -m pip install scipy==1.17.0
+          python3 experiments/feature-animation-r18/test_feature_motion.py
       - name: Retain fresh web receipts
         if: always()
         uses: actions/upload-artifact@v4
@@ -66,6 +73,7 @@ jobs:
             .ci-work/r16/runtime-receipt.json
             .ci-work/fire-projection/receipt.json
             .ci-work/fire-projection/*.png
+            .ci-work/feature-motion/*
           include-hidden-files: true
           if-no-files-found: warn
           retention-days: 7

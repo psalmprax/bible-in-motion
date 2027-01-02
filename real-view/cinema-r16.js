@@ -68,8 +68,55 @@ const CinemaR16=(()=>{
   for(const [u,bw] of groups){const x=actorX+(flip?1-u:u)*w,y=fy,rx=Math.max(3,Math.min(w*.20,w*bw*.57)),ry=Math.max(2,h*.021);g.save();g.translate(x,y);g.scale(rx,ry);const z=g.createRadialGradient(0,0,0,0,0,1);z.addColorStop(0,'rgba(0,0,0,.57)');z.addColorStop(.36,'rgba(0,0,0,.36)');z.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=z;g.beginPath();g.arc(0,0,1,0,Math.PI*2);g.fill();g.restore()}
  }
  const rand=(i,k)=>{const a=Math.sin(i*127.1+k*311.7)*43758.5453123;return a-Math.floor(a)};
- // Move only actual photographed water sub-regions. Empty masks mean no guessed water warp.
- function water(g,r,B,t,polys,amp=1){if(!polys?.length||!amp)return;g.save();if(B.mirror){g.translate(g.canvas.width,0);g.scale(-1,1)}optionalClip(g,polys,B.X,B.Y);const im=r.im,top=Math.max(0,Math.min(...polys.flatMap(p=>p.map(x=>x[1])))),n=48;for(let k=0;k<n;k++){const v=top+(1-top)*k/n,dv=(1-top)/n,depth=(v-top)/Math.max(.01,1-top),dx=(Math.sin(t*1.35+v*75)*.8+Math.sin(t*.91-v*43)*.6)*Math.pow(depth,1.3)*amp*B.h/650;g.drawImage(im,0,v*im.height,im.width,dv*im.height+1,B.x+dx,B.Y(v),B.w,dv*B.h+1)}g.restore()}
+ // Separate camera projection from local deformation. Reviewed masks below
+ // cover rigid structures, people and shoreline intrusions inside or near
+ // the older water polygons. They are conservative source-space bounds,
+ // not automatic instance segmentation or independent character animation.
+ const rigidWaterGuards={
+  noah:[[0,.26,1,.62]], // ark
+  redsea:[[0,.34,.30,1],[.33,.23,.43,.70],[.45,.43,1,1]], // Moses, staff, travelers
+  calm:[[0,.19,.81,.94],[.79,.57,1,.91]], // boat, passengers, rope and rigging
+  walk:[[.20,.06,.86,.75],[0,.20,.32,.45]], // Jesus and boat
+  jonah:[[0,.46,.31,.77],[.44,.22,1,.56],[0,.17,.22,.38]], // Jonah, fish, ship
+  river_day:[[0,.55,1,.67]], // foreground reeds and bank
+  shore_day:[[0,.27,.21,.45],[0,.56,1,1]], // boat and shoreline rocks
+  shore_eve:[[0,.30,.15,.48],[0,.59,1,1]] // boat and shoreline
+ };
+ const bounds=poly=>[Math.min(...poly.map(q=>q[0])),Math.min(...poly.map(q=>q[1])),Math.max(...poly.map(q=>q[0])),Math.max(...poly.map(q=>q[1]))];
+ function waterGuards(r){return [...(rigidWaterGuards[r.id]||rigidWaterGuards[r.plateId]||(r.profile?.protect||[]).map(bounds)),...(r.meta.foreground||[]).map(bounds)]}
+ function convex(poly){let sign=0;for(let i=0;i<poly.length;i++){const a=poly[i],b=poly[(i+1)%poly.length],c=poly[(i+2)%poly.length],k=(b[0]-a[0])*(c[1]-b[1])-(b[1]-a[1])*(c[0]-b[0]);if(Math.abs(k)<1e-10)continue;const s=Math.sign(k);if(sign&&s!==sign)return false;sign=s}return !!sign}
+ function section(poly,v){const hits=[];for(let i=0;i<poly.length;i++){const a=poly[i],b=poly[(i+1)%poly.length];if((a[1]<=v&&v<b[1])||(b[1]<=v&&v<a[1]))hits.push(a[0]+(b[0]-a[0])*(v-a[1])/(b[1]-a[1]))}return hits.length===2?[Math.min(...hits),Math.max(...hits)]:null}
+ function subtract(runs,a,b){const out=[];for(const [l,h]of runs){if(b<=l||a>=h)out.push([l,h]);else{if(a>l)out.push([l,a]);if(b<h)out.push([b,h])}}return out}
+ // Convex authored water polygons have linear strip boundaries. Intersect
+ // both strip edges and leave source-pixel filtering guard bands. Subtract
+ // rigid bounds for the whole strip, not merely its centre. Unknown or
+ // unsupported masks receive no deformation (fail closed).
+ function waterPlan(r,polys){
+  const im=r.im,marginX=2/im.width,marginY=2/im.height,guards=waterGuards(r),bands=[];
+  for(const poly of polys||[]){if(!convex(poly))continue;const [,top,,bottom]=bounds(poly),n=48,dv=(bottom-top)/n;
+   if(dv<=0)continue;
+   for(let k=0;k<n;k++){const v=top+k*dv,lo=v-marginY,hi=v+dv+marginY;if(lo<=top||hi>=bottom)continue;
+    const a=section(poly,lo),b=section(poly,hi);if(!a||!b)continue;
+    let runs=[[Math.max(a[0],b[0])+marginX,Math.min(a[1],b[1])-marginX]];
+    for(const [x0,y0,x1,y1]of guards)if(lo<=y1&&hi>=y0)runs=subtract(runs,x0-marginX,x1+marginX);
+    for(const [l,h]of runs)if(h-l>4*marginX)bands.push({v,dv,l,h,depth:(v-top)/(bottom-top)});
+   }
+  }return bands
+ }
+ function water(g,r,B,t,polys,amp=1){
+  if(!polys?.length||!amp)return;
+  // Cached source geometry depends only on immutable metadata and plate size.
+  const bands=r.waterBands??=waterPlan(r,polys),im=r.im;
+  g.save();if(B.mirror){g.translate(g.canvas.width,0);g.scale(-1,1)}
+  for(const {v,dv,l,h,depth}of bands){
+   const raw=(Math.sin(t*1.35+v*75)*.8+Math.sin(t*.91-v*43)*.6)*Math.pow(depth,1.3)*amp*im.height/im.width/650;
+   const taper=Math.min((h-l)/3,Math.max(.015,Math.abs(raw)*4)),dx=clamp(-taper*.45,taper*.45,raw);
+   // Piecewise-affine source sampling: both edges stay anchored, middle
+   // water moves, and all samples stay inside the same admitted strip.
+   const D=[l,l+taper,h-taper,h],S=[l,l+taper-dx,h-taper-dx,h];
+   for(let q=0;q<3;q++)if(D[q+1]>D[q])g.drawImage(im,S[q]*im.width,v*im.height,(S[q+1]-S[q])*im.width,dv*im.height,B.X(D[q]),B.Y(v),(D[q+1]-D[q])*B.w,dv*B.h)
+  }g.restore()
+ }
  function foreground(g,r,B){if(!r.meta.foreground.length)return;if(!r.fg){const im=r.im,c=cv(im.width,im.height),x=c.getContext('2d'),m=cv(im.width,im.height),k=m.getContext('2d');x.drawImage(im,0,0);if('filter'in k)k.filter='blur(2px)';k.fillStyle='#fff';for(const p of r.meta.foreground){pathPoly(k,p,u=>u*m.width,v=>v*m.height);k.fill()}x.globalCompositeOperation='destination-in';x.drawImage(m,0,0);x.globalCompositeOperation='source-over';r.fg=c}g.save();if(B.mirror){g.translate(g.canvas.width,0);g.scale(-1,1)}g.drawImage(r.fg,B.x,B.y,B.w,B.h);g.restore()}
  function particles(g,W,H,t,type,count=30,strength=.3){if(!strength)return;g.save();if(type==='rain'){g.strokeStyle=`rgba(190,207,222,${strength*.24})`;g.lineWidth=Math.max(.6,H*.00125);g.beginPath();for(let i=0;i<count*3;i++){const y=((rand(i,2)+t*(.33+.12*rand(i,3)))%1+1)%1,x=((rand(i,1)-t*.07)%1+1)%1;g.moveTo(x*W,y*H);g.lineTo(x*W-H*.012,y*H+H*(.024+.027*rand(i,4)))}g.stroke()}else{for(let i=0;i<count;i++){const speed=(.008+rand(i,2)*.026)*(type==='bubbles'?2.8:type==='embers'?1.6:1),v=((rand(i,1)-t*speed)%1+1)%1,u=((rand(i,0)+.012*Math.sin(t*.45+i))%1+1)%1;let y=type==='embers'?.3+v*.63:v,x=u*W,rad=H*(.0007+.0018*rand(i,4));const fade=(.3+.7*Math.sin(t*.8+i)*Math.sin(t*.8+i))*strength;g.globalAlpha=fade;g.fillStyle=type==='embers'?'#ffbc5f':type==='bubbles'?'#c3edf1':type==='dust'?'#d8bb9b':'#f2dfb6';g.beginPath();g.arc(x,y*H,rad*(type==='bubbles'?2:1),0,Math.PI*2);g.fill()}}g.restore()}
  function glow(g,W,H,t,points,type,alpha=.12){if(!points.length)return;g.save();g.globalCompositeOperation='screen';for(const [x,y,size]of points){const r=Math.max(H*.03,size*H),f=alpha*(.74+.26*Math.sin(t*4.4+x*12)*Math.sin(t*7.7));const a=g.createRadialGradient(W*x,H*y,0,W*x,H*y,r);a.addColorStop(0,type==='fire'?`rgba(255,143,50,${f})`:`rgba(255,221,158,${f})`);a.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=a;g.fillRect(W*x-r,H*y-r,r*2,r*2)}g.restore()}
@@ -79,13 +126,27 @@ const CinemaR16=(()=>{
  function finish(g,W,H,level=.18){const v=g.createRadialGradient(W*.5,H*.43,H*.27,W*.5,H*.43,Math.hypot(W,H)*.59);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,`rgba(0,0,0,${level})`);g.fillStyle=v;g.fillRect(0,0,W,H)}
  function drawComposite({g,W,H,c,t,bare,calm,sampleMotion,blendPose,mouthNow}){
   const r=c.r16,s=c.shot,A=c.A,p=profiles[r.profileId]||profiles.narrative,meta=r.meta,[l,b,rr,tt]=A.box,wd=rr-l,ht=tt-b,flip=!!s.f;
-  const elapsed=calm?0:Math.max(0,t),e=ease(clamp(0,1,elapsed/p.duration)),zoom=1+p.zoom*(s.z?.5-e:e-.5),targetHeight=(A.close?p.close:p.body),K=Math.min(H*targetHeight/Math.max(.01,ht),W*p.width/Math.max(.01,wd))*zoom;
+  const elapsed=calm?0:Math.max(0,t),e=ease(clamp(0,1,elapsed/p.duration)),zoom=1+p.zoom*(s.z?.5-e:e-.5),targetHeight=(A.close?p.close:p.body),baseK=Math.min(H*targetHeight/Math.max(.01,ht),W*p.width/Math.max(.01,wd));let K=baseK*zoom;
+  const cropFrame=A.close&&s.s==='sayyoung'&&new URLSearchParams(location.search).get('framing')==='1';
+  const legacyBottom=H*(bare?.90:.85),frameBottom=H+Math.max(1,H*.004);
+  // Close atlas subjects are authored with a cut waist. An internal horizontal
+  // cut makes them float above the plate. Extend the shot to the frame edge
+  // only when the whole subject still fits and its head stays in the upper half.
+  // Very wide groups retain their original framing; avoid cropping their faces.
+  let edgeClose=false;
+  if(A.close&&!cropFrame&&!A.photoBread&&b>=.22&&ht>0&&wd>0){
+    const lower=baseK*(1-p.zoom/2),upper=baseK*(1+p.zoom/2),limit=W*.97/wd;
+    const shifted=k=>Math.min(k+(frameBottom-legacyBottom)/ht,limit);
+    // Evaluate the complete authored zoom range, preventing mid-shot mode jumps.
+    const maxTop=frameBottom-ht*shifted(lower),maxShift=frameBottom-ht*shifted(upper)-(legacyBottom-ht*upper);
+    if(limit>=upper&&maxTop<=H*.51&&maxShift<=H*.12){K=shifted(K);edgeClose=true}
+  }
   // Actor framing preserves the original atlas aspect and direction. Lead room
   // follows dialogue orientation; travel gets wider lateral movement.
   const aDir=flip?-1:1,room=p.name==='dialogue'?.042:p.name==='travel'?.059:0,offset=clamp(-.10,.10,(s.o||0)*.021)+aDir*room,drift=calm?0:p.drift*(e-.5)*(flip?-1:1),cx=W*(.5+offset+drift),w=wd*K,h=ht*K,x=clamp(.015*W,W-w-.015*W,cx-w/2),floor=clamp(.75,.91,p.foot+(bare?.035:0)),[i0,i1,f]=sampleMotion(A,elapsed),im0=A.get(i0),im1=A.get(i1),im=blendPose(im0,im1,f,'actor',w,h);
   let foot=1,groups=[[.5,.18]];if(A.SH){const a=feet(A,i0),b1=feet(A,i1);if(a||b1){foot=lerp(a?.bottom??b1.bottom,b1?.bottom??a.bottom,f);groups=(f<.5?a||b1:b1||a).groups}}
   const precise=new URLSearchParams(location.search).get('grounding')==='1'&&s.s==='sayold'&&!A.close;let soles=null;if(precise){const a=preciseSoles(A,i0),b1=preciseSoles(A,i1);if(a&&b1&&a.groups.length===b1.groups.length&&a.groups.length===2){foot=lerp(a.bottom,b1.bottom,f);soles=a.groups.map((q,i)=>({u:lerp(q.u,b1.groups[i].u,f),width:lerp(q.width,b1.groups[i].width,f),bottom:lerp(q.bottom,b1.groups[i].bottom,f)}))}}
-  const cropFrame=A.close&&s.s==='sayyoung'&&new URLSearchParams(location.search).get('framing')==='1';const y=A.close?((cropFrame||A.photoBread)?H+Math.max(1,H*.004):H*(bare?.90:.85))-h:floor*H-h*foot;
+  const y=A.close?((cropFrame||A.photoBread||edgeClose)?frameBottom:legacyBottom)-h:floor*H-h*foot;
   // Use normalized old ground geometry as the plate's default anchor; metadata can refine individual assets.
   const B=projection(r,W,H,1.024+p.zoom*.44*e,floor,drift*.25,cx,!!s.m,W>H);g.globalAlpha=1;g.globalCompositeOperation='source-over';g.imageSmoothingQuality='high';g.fillStyle='#080b10';g.fillRect(0,0,W,H);drawPlate(g,r,B,A.close);ambient(g,r,B,W,H,elapsed,p,calm);if(s.s==='noahrainbow')rainbow(g,W,H,B,r,elapsed);const light=B.mirror&&meta.light!=='b'?(meta.light==='l'?'r':'l'):meta.light;
   if(A.SH&&meta.environment!=='vision'){const sh=blendPose(A.SH[i0],A.SH[i1],f,'shadow',w,h);(soles&&groundedShadow(g,sh,x,y,w,h,foot,soles,flip,light,meta.tone,p.shadow))||drawFootShadow(g,sh,x,y,w,h,foot,groups,flip,light,meta.tone,p.shadow)}
@@ -93,11 +154,11 @@ const CinemaR16=(()=>{
   if(lit){g.save();if(flip){g.translate(x+w,y);g.scale(-1,1);g.drawImage(lit,0,0,w,h)}else g.drawImage(lit,x,y,w,h);g.restore()}
   // Preserve the original language-independent mouth overlay at exactly the actor transform.
   if(A.M&&!calm){const open=mouthNow(),j=f>.5?i1:i0,P=A.M[j]||A.M[i0];for(const pp of P||[])for(let z=0;z<2;z++){const a=z?open:1;if(a<.03)continue;const q=pp[z],X=flip?x+w-(q.x+q.w)*w:x+q.x*w,Y=y+q.y*h;g.globalAlpha=a;g.save();if(flip){g.translate(X+q.w*w,Y);g.scale(-1,1);g.drawImage(q.c,0,0,q.w*w,q.h*h)}else g.drawImage(q.c,X,Y,q.w*w,q.h*h);g.restore()}g.globalAlpha=1}
-  foreground(g,r,B);finish(g,W,H,A.close?.16:.13);c.r16.lastFrame={actorRect:[Math.round(x),Math.round(y),Math.round(w),Math.round(h)],foot:Math.round(y+h*foot),ground:Math.round(floor*H),profile:p.name,cropFraming:cropFrame?'waist-exits-frame':null,grounding:soles?{mode:'exact-sole',groups:soles.map(q=>({x:x+(flip?1-q.u:q.u)*w,y:y+q.bottom*h,width:q.width*w}))}:null,semanticEffects:s.s==='noahrainbow'?['covenant-rainbow']:[]};
+  foreground(g,r,B);finish(g,W,H,A.close?.16:.13);c.r16.lastFrame={actorRect:[Math.round(x),Math.round(y),Math.round(w),Math.round(h)],foot:Math.round(y+h*foot),ground:Math.round(floor*H),profile:p.name,cropFraming:cropFrame?'waist-exits-frame':null,edgeCloseFraming:edgeClose?'waist-exits-frame':null,grounding:soles?{mode:'exact-sole',groups:soles.map(q=>({x:x+(flip?1-q.u:q.u)*w,y:y+q.bottom*h,width:q.width*w}))}:null,semanticEffects:s.s==='noahrainbow'?['covenant-rainbow']:[]};
  }
  function drawBespoke({g,W,H,c,t,calm}){const r=c.r16,p=r.profile,m=r.meta,elapsed=calm?0:Math.max(0,t),e=ease(clamp(0,1,elapsed/(p.duration||12))),im=r.im,q=Math.max(W/im.width,H/im.height)*(1.025+(p.zoom||.035)*e),w=im.width*q,h=im.height*q,x=clamp(W-w,0,(W-w)*.5+(p.drift||.02)*(e-.5)*W),y=(H-h)*.5,B={w,h,x,y,q,mirror:false,X:u=>x+u*w,Y:v=>y+v*h};g.globalAlpha=1;g.globalCompositeOperation='source-over';g.imageSmoothingQuality='high';g.fillStyle='#080b10';g.fillRect(0,0,W,H);drawPlate(g,r,B,false);
   // For full scene matte only reviewed water masks warp. Default protected masks keep all subjects intact.
   if(!calm){const calmPower=p.calm?1-.87*e:1;const ws=m.water.length?m.water:[];if(ws.length&&!(p.protect?.length&&!m.water.length))water(g,r,B,elapsed,ws,calmPower*1.3);if(p.rain)particles(g,W,H,elapsed,'rain',38,p.rain*calmPower);if(p.fire){const fp=m.fire.length?m.fire:[];if(fp.length)glow(g,W,H,elapsed,fp.map(([x,y,a])=>[B.X(x)/W,B.Y(y)/H,a]),'fire',.24);particles(g,W,H,elapsed,'embers',21,.30)}if(p.dust)particles(g,W,H,elapsed,'dust',30,p.dust);if(p.motes)particles(g,W,H,elapsed,'motes',17,p.motes);if(p.bubbles)particles(g,W,H,elapsed,'bubbles',20,p.bubbles);if(p.warm)glow(g,W,H,elapsed,m.fire.length?m.fire.map(([x,y,a])=>[B.X(x)/W,B.Y(y)/H,a]):[[.5,.27,.68]],m.fire.length?'fire':'warm',m.fire.length?.12:.065);if(p.mist){const z=g.createLinearGradient(0,H*.52,0,H*.85);z.addColorStop(0,'rgba(205,222,228,0)');z.addColorStop(.54,`rgba(205,222,228,${p.mist*.13*(.8+.2*Math.sin(elapsed*.31))})`);z.addColorStop(1,'rgba(205,222,228,0)');g.fillStyle=z;g.fillRect(0,H*.52,W,H*.33)}}finish(g,W,H,.14);r.lastFrame={profile:p.motion,zoom:q,asset:[im.width,im.height]}
  }
- return {enabled,root,IDS,profiles,bespokeProfiles,classify,environment,composite,bespoke,actorFlow,drawComposite,drawBespoke};
+ return {enabled,root,IDS,profiles,bespokeProfiles,classify,environment,composite,bespoke,actorFlow,waterPlan,drawComposite,drawBespoke};
 })();
