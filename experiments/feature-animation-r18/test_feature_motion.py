@@ -57,6 +57,20 @@ with sync_playwright() as pw:
  page.get_by_role('link',name='Back to the complete Genesis film').click()
  page.wait_for_function("window.film?.cur?.filmAsset==='genesis-creation-r15'",timeout=60000)
  assert page.evaluate('film.SC.length')==565
+ assert page.locator('#feature3d').is_visible()
+ page.locator('#feature3d').click()
+ page.wait_for_url('**/film-preview-r21-3d.html')
+ page.wait_for_function("document.querySelector('video').readyState>=2",timeout=30000)
+ native3d=page.locator('video').evaluate("v=>({width:v.videoWidth,height:v.videoHeight,duration:v.duration,muted:v.muted})")
+ assert native3d['width']==360 and native3d['height']==640 and abs(native3d['duration']-2)<.05 and native3d['muted']
+ page.locator('video').evaluate('v=>v.play()')
+ page.wait_for_function("document.querySelector('video').currentTime>.2",timeout=15000)
+ page.locator('video').evaluate('v=>v.pause()')
+ page.screenshot(path=str(out/'actual-native-3d-preview.png'))
+ page.get_by_role('link',name='Back to the complete Genesis film').click()
+ page.wait_for_function("window.film?.cur?.filmAsset==='genesis-creation-r15'",timeout=60000)
+ assert page.evaluate('film.SC.length')==565
+ report['native_3d_preview']={'metadata':native3d,'actual_playback':True,'back_link':True}
  b.close()
 assert not errors,errors
 report['browser']={'metadata':metadata,'original_route_count':565,'actual_playback':True,'back_link':True,'page_errors':errors}

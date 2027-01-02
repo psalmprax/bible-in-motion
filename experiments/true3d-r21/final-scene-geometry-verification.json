@@ -1,0 +1,150 @@
+{
+  "actual_blender_scene": true,
+  "rigid_object_transforms_unchanged": 119,
+  "rooted_foliage_positions_unchanged": 670,
+  "evaluated_water_mesh_displacements": {
+    "Animated 3D water surface": [
+      0.14432212804824124,
+      0.04600525155391655,
+      0.14350801474713612
+    ],
+    "Upper articulated cascade ribbon": [
+      0.02437543913326473,
+      0.02836322821299705,
+      0.025865554739245535
+    ],
+    "Upper articulated cascade ribbon.001": [
+      0.02378749906675036,
+      0.027679443359375,
+      0.02524232885547824
+    ],
+    "Upper articulated cascade ribbon.002": [
+      0.024372578185000146,
+      0.0283598900763314,
+      0.02586269433169841
+    ],
+    "Upper articulated cascade ribbon.003": [
+      0.02417230594321138,
+      0.028127193737901457,
+      0.02565050096313103
+    ],
+    "Upper articulated cascade ribbon.004": [
+      0.02437543913326473,
+      0.02836322821299705,
+      0.025865554739245535
+    ],
+    "Upper articulated cascade ribbon.005": [
+      0.02437448512314514,
+      0.028362273913385406,
+      0.025864601680291026
+    ],
+    "Upper articulated cascade ribbon.006": [
+      0.02417850462411304,
+      0.02813434586282997,
+      0.025657177392380125
+    ],
+    "Upper articulated cascade ribbon.007": [
+      0.02417898128730773,
+      0.0281348227444393,
+      0.025657177392380125
+    ],
+    "Upper articulated cascade ribbon.008": [
+      0.024157047455268605,
+      0.028109550330475085,
+      0.025634288783406844
+    ],
+    "Upper articulated cascade ribbon.009": [
+      0.024373054634999065,
+      0.028360843429957948,
+      0.0258636474609375
+    ],
+    "Upper articulated cascade ribbon.010": [
+      0.024374961535869717,
+      0.028362751067204803,
+      0.02586507765154939
+    ],
+    "Upper articulated cascade ribbon.011": [
+      0.02415084808740057,
+      0.02810192067699113,
+      0.02562713623046875
+    ],
+    "Lower articulated cascade ribbon": [
+      0.024374008701108632,
+      0.028361797777701585,
+      0.025864601680291026
+    ],
+    "Lower articulated cascade ribbon.001": [
+      0.02426910400390625,
+      0.028239727467124894,
+      0.025753020957706062
+    ],
+    "Lower articulated cascade ribbon.002": [
+      0.024374961535869717,
+      0.028362751067204803,
+      0.02586507765154939
+    ],
+    "Lower articulated cascade ribbon.003": [
+      0.024166583784381926,
+      0.028120517953069253,
+      0.025644302864684713
+    ],
+    "Lower articulated cascade ribbon.004": [
+      0.024373054634999065,
+      0.02836036727025807,
+      0.025863170338058548
+    ],
+    "Lower articulated cascade ribbon.005": [
+      0.02417898128730773,
+      0.0281348227444393,
+      0.025657177392380125
+    ],
+    "Lower articulated cascade ribbon.006": [
+      0.024176597877355877,
+      0.02813196133352476,
+      0.025654792909723938
+    ],
+    "Lower articulated cascade ribbon.007": [
+      0.02437543913326473,
+      0.02836322821299705,
+      0.025865554739245535
+    ],
+    "Lower articulated cascade ribbon.008": [
+      0.02437448512314514,
+      0.028362273913385406,
+      0.025864601680291026
+    ],
+    "Lower articulated cascade ribbon.009": [
+      0.02437543913326473,
+      0.02836322821299705,
+      0.025865554739245535
+    ],
+    "Lower articulated cascade ribbon.010": [
+      0.024373054634999065,
+      0.02836036727025807,
+      0.025863170338058548
+    ],
+    "Lower articulated cascade ribbon.011": [
+      0.024179459144765006,
+      0.028135299617965685,
+      0.02565765380859375
+    ],
+    "Lower articulated cascade ribbon.012": [
+      0.024360180045797347,
+      0.02834558489745996,
+      0.025849819706708535
+    ],
+    "Lower articulated cascade ribbon.013": [
+      0.024363041255384167,
+      0.028348922665327864,
+      0.02585268041298074
+    ]
+  },
+  "camera_transform_changes": true,
+  "articulated_dove_bones": 31,
+  "sample_frames": [
+    1,
+    17,
+    33,
+    48
+  ]
+}

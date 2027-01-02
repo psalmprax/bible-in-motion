@@ -1,0 +1,13 @@
+{
+  "genuine_3d": true,
+  "environment_objects": 5539,
+  "skinned_meshes": 100,
+  "bones": 31,
+  "evaluated_vertices": 14660,
+  "world_space_vertex_change_max": 0.9852422704660851,
+  "camera_animated": true,
+  "root_animated": true,
+  "sequence_frames": 48,
+  "fps": 24,
+  "no_image_matte": true
+}

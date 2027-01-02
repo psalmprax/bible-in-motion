@@ -1,0 +1,15 @@
+{
+  "frames": 48,
+  "unique_decoded_frames": 48,
+  "resolution": [
+    360,
+    640
+  ],
+  "fps": 24,
+  "duration": 2,
+  "audio_streams": 0,
+  "raw_render_frames": 48,
+  "sha256": "8c6319b7c123698eaf83afaaf5f5bb5b3af12a83795a48b9a6003644e7e13e4a",
+  "postprocess": "modest hqdn3d temporal/spatial noise reduction, no frame interpolation",
+  "camera_cleared": true
+}
