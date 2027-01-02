@@ -124,6 +124,32 @@ const CinemaR16=(()=>{
  // Covenant rainbow is an authored story effect in the original director, not a generic sky filter.
  function rainbow(g,W,H,B,r,t){const h=clamp(H*.40,H*.60,B.Y(r.meta.horizon)+H*.075),cx=W*.50,R=Math.max(W*.66,H*.34),bands=['#c991ff','#7aa2ff','#64c7ef','#8ee3a0','#f2dc7b','#f2a565','#ed6c65'];g.save();g.globalCompositeOperation='screen';g.globalAlpha=.50+.035*Math.sin(t*.25);g.lineWidth=Math.max(2,H*.0041);for(let i=0;i<bands.length;i++){g.strokeStyle=bands[i];g.beginPath();g.arc(cx,h,R+i*H*.0038,Math.PI,2*Math.PI);g.stroke()}g.restore()}
  function finish(g,W,H,level=.18){const v=g.createRadialGradient(W*.5,H*.43,H*.27,W*.5,H*.43,Math.hypot(W,H)*.59);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,`rgba(0,0,0,${level})`);g.fillStyle=v;g.fillRect(0,0,W,H)}
+ // Semantic motion applies only to reviewed actor-atlas families and existing
+ // authored keyframes. Do not rewind a discrete event or put a speech gesture
+ // on a mechanical 2-second metronome. True loops and one-way authored clips
+ // keep their original clock; reduced motion uses the exact original first pose.
+ const heldActions=new Set(['abelgift','caingift','coatgift','cupraise','stript']);
+ const spokenGestures=new Set(['saymoses','sayisaiah','sayjeremiah','saywarn','sayezekiel','saywide','saykush','sayyoung','sayold','peterspeaks','jpilate','jnico','jyoung','jpeter','jcent','solomon','kingrage','kingold','dadboy','eliboy','askfather','elijahcall','letgo','pharno','ruthvow','josegypt','psalmist','caincry']);
+ function motionPolicy(actor,clip){const q=new URLSearchParams(location.search);if(clip.way!=='P'||clip.hard||['photoActor','photoBread','framing','grounding'].some(k=>q.get(k)==='1'))return 'authored';if(heldActions.has(actor))return 'one-way-hold';if(spokenGestures.has(actor))return 'speech-gesture-with-rest';return 'authored'}
+ function sceneMotion(actor,id,A,elapsed,sampleMotion,calm){
+  if(calm)return sampleMotion(A,0);
+  const policy=motionPolicy(actor,A),last=Math.max(0,A.N-1);
+  if(!last||policy==='authored')return sampleMotion(A,elapsed);
+  if(policy==='one-way-hold')return sampleMotion({N:A.N,fps:A.fps,smooth:A.smooth,hard:A.hard,way:'O'},elapsed);
+  // Deterministic scene-specific pauses; no random motion, no change to voice
+  // timing or mouth overlays. The peak stroke rate is no faster than the
+  // original authored frame rate, and each turnaround has zero velocity.
+  let seed=2166136261;for(const c of String(id||actor)){seed^=c.charCodeAt(0);seed=Math.imul(seed,16777619)>>>0}
+  const jitter=seed/4294967295,leg=last/(A.fps*(A.smooth?1:.8));
+  if(!Number.isFinite(leg)||leg<=0)return sampleMotion(A,elapsed);
+  const start=.35+.35*jitter,stroke=Math.max(1.65,1.5*leg)*(1+.12*jitter),apex=.9+.65*(1-jitter),back=1.18*stroke,rest=1.25+.75*jitter,period=start+stroke+apex+back+rest;
+  const phase=Math.max(0,elapsed)%period;let pos=0;
+  if(phase<start)pos=0;
+  else if(phase<start+stroke)pos=last*ease((phase-start)/stroke);
+  else if(phase<start+stroke+apex)pos=last;
+  else if(phase<start+stroke+apex+back)pos=last*(1-ease((phase-start-stroke-apex)/back));
+  const i=Math.min(last,Math.floor(pos));return[i,Math.min(last,i+1),pos-i]
+ }
  function drawComposite({g,W,H,c,t,bare,calm,sampleMotion,blendPose,mouthNow}){
   const r=c.r16,s=c.shot,A=c.A,p=profiles[r.profileId]||profiles.narrative,meta=r.meta,[l,b,rr,tt]=A.box,wd=rr-l,ht=tt-b,flip=!!s.f;
   const elapsed=calm?0:Math.max(0,t),e=ease(clamp(0,1,elapsed/p.duration)),zoom=1+p.zoom*(s.z?.5-e:e-.5),targetHeight=(A.close?p.close:p.body),baseK=Math.min(H*targetHeight/Math.max(.01,ht),W*p.width/Math.max(.01,wd));let K=baseK*zoom;
@@ -143,7 +169,7 @@ const CinemaR16=(()=>{
   }
   // Actor framing preserves the original atlas aspect and direction. Lead room
   // follows dialogue orientation; travel gets wider lateral movement.
-  const aDir=flip?-1:1,room=p.name==='dialogue'?.042:p.name==='travel'?.059:0,offset=clamp(-.10,.10,(s.o||0)*.021)+aDir*room,drift=calm?0:p.drift*(e-.5)*(flip?-1:1),cx=W*(.5+offset+drift),w=wd*K,h=ht*K,x=clamp(.015*W,W-w-.015*W,cx-w/2),floor=clamp(.75,.91,p.foot+(bare?.035:0)),[i0,i1,f]=sampleMotion(A,elapsed),im0=A.get(i0),im1=A.get(i1),im=blendPose(im0,im1,f,'actor',w,h);
+  const aDir=flip?-1:1,room=p.name==='dialogue'?.042:p.name==='travel'?.059:0,offset=clamp(-.10,.10,(s.o||0)*.021)+aDir*room,drift=calm?0:p.drift*(e-.5)*(flip?-1:1),cx=W*(.5+offset+drift),w=wd*K,h=ht*K,x=clamp(.015*W,W-w-.015*W,cx-w/2),floor=clamp(.75,.91,p.foot+(bare?.035:0)),[i0,i1,f]=sceneMotion(s.s,r.id,A,elapsed,sampleMotion,calm),im0=A.get(i0),im1=A.get(i1),im=blendPose(im0,im1,f,'actor',w,h);
   let foot=1,groups=[[.5,.18]];if(A.SH){const a=feet(A,i0),b1=feet(A,i1);if(a||b1){foot=lerp(a?.bottom??b1.bottom,b1?.bottom??a.bottom,f);groups=(f<.5?a||b1:b1||a).groups}}
   const precise=new URLSearchParams(location.search).get('grounding')==='1'&&s.s==='sayold'&&!A.close;let soles=null;if(precise){const a=preciseSoles(A,i0),b1=preciseSoles(A,i1);if(a&&b1&&a.groups.length===b1.groups.length&&a.groups.length===2){foot=lerp(a.bottom,b1.bottom,f);soles=a.groups.map((q,i)=>({u:lerp(q.u,b1.groups[i].u,f),width:lerp(q.width,b1.groups[i].width,f),bottom:lerp(q.bottom,b1.groups[i].bottom,f)}))}}
   const y=A.close?((cropFrame||A.photoBread||edgeClose)?frameBottom:legacyBottom)-h:floor*H-h*foot;
@@ -154,11 +180,11 @@ const CinemaR16=(()=>{
   if(lit){g.save();if(flip){g.translate(x+w,y);g.scale(-1,1);g.drawImage(lit,0,0,w,h)}else g.drawImage(lit,x,y,w,h);g.restore()}
   // Preserve the original language-independent mouth overlay at exactly the actor transform.
   if(A.M&&!calm){const open=mouthNow(),j=f>.5?i1:i0,P=A.M[j]||A.M[i0];for(const pp of P||[])for(let z=0;z<2;z++){const a=z?open:1;if(a<.03)continue;const q=pp[z],X=flip?x+w-(q.x+q.w)*w:x+q.x*w,Y=y+q.y*h;g.globalAlpha=a;g.save();if(flip){g.translate(X+q.w*w,Y);g.scale(-1,1);g.drawImage(q.c,0,0,q.w*w,q.h*h)}else g.drawImage(q.c,X,Y,q.w*w,q.h*h);g.restore()}g.globalAlpha=1}
-  foreground(g,r,B);finish(g,W,H,A.close?.16:.13);c.r16.lastFrame={actorRect:[Math.round(x),Math.round(y),Math.round(w),Math.round(h)],foot:Math.round(y+h*foot),ground:Math.round(floor*H),profile:p.name,cropFraming:cropFrame?'waist-exits-frame':null,edgeCloseFraming:edgeClose?'waist-exits-frame':null,grounding:soles?{mode:'exact-sole',groups:soles.map(q=>({x:x+(flip?1-q.u:q.u)*w,y:y+q.bottom*h,width:q.width*w}))}:null,semanticEffects:s.s==='noahrainbow'?['covenant-rainbow']:[]};
+  foreground(g,r,B);finish(g,W,H,A.close?.16:.13);c.r16.lastFrame={actorRect:[Math.round(x),Math.round(y),Math.round(w),Math.round(h)],foot:Math.round(y+h*foot),ground:Math.round(floor*H),profile:p.name,cropFraming:cropFrame?'waist-exits-frame':null,edgeCloseFraming:edgeClose?'waist-exits-frame':null,motionPolicy:motionPolicy(s.s,A),poseSample:[i0,i1,f],grounding:soles?{mode:'exact-sole',groups:soles.map(q=>({x:x+(flip?1-q.u:q.u)*w,y:y+q.bottom*h,width:q.width*w}))}:null,semanticEffects:s.s==='noahrainbow'?['covenant-rainbow']:[]};
  }
  function drawBespoke({g,W,H,c,t,calm}){const r=c.r16,p=r.profile,m=r.meta,elapsed=calm?0:Math.max(0,t),e=ease(clamp(0,1,elapsed/(p.duration||12))),im=r.im,q=Math.max(W/im.width,H/im.height)*(1.025+(p.zoom||.035)*e),w=im.width*q,h=im.height*q,x=clamp(W-w,0,(W-w)*.5+(p.drift||.02)*(e-.5)*W),y=(H-h)*.5,B={w,h,x,y,q,mirror:false,X:u=>x+u*w,Y:v=>y+v*h};g.globalAlpha=1;g.globalCompositeOperation='source-over';g.imageSmoothingQuality='high';g.fillStyle='#080b10';g.fillRect(0,0,W,H);drawPlate(g,r,B,false);
   // For full scene matte only reviewed water masks warp. Default protected masks keep all subjects intact.
   if(!calm){const calmPower=p.calm?1-.87*e:1;const ws=m.water.length?m.water:[];if(ws.length&&!(p.protect?.length&&!m.water.length))water(g,r,B,elapsed,ws,calmPower*1.3);if(p.rain)particles(g,W,H,elapsed,'rain',38,p.rain*calmPower);if(p.fire){const fp=m.fire.length?m.fire:[];if(fp.length)glow(g,W,H,elapsed,fp.map(([x,y,a])=>[B.X(x)/W,B.Y(y)/H,a]),'fire',.24);particles(g,W,H,elapsed,'embers',21,.30)}if(p.dust)particles(g,W,H,elapsed,'dust',30,p.dust);if(p.motes)particles(g,W,H,elapsed,'motes',17,p.motes);if(p.bubbles)particles(g,W,H,elapsed,'bubbles',20,p.bubbles);if(p.warm)glow(g,W,H,elapsed,m.fire.length?m.fire.map(([x,y,a])=>[B.X(x)/W,B.Y(y)/H,a]):[[.5,.27,.68]],m.fire.length?'fire':'warm',m.fire.length?.12:.065);if(p.mist){const z=g.createLinearGradient(0,H*.52,0,H*.85);z.addColorStop(0,'rgba(205,222,228,0)');z.addColorStop(.54,`rgba(205,222,228,${p.mist*.13*(.8+.2*Math.sin(elapsed*.31))})`);z.addColorStop(1,'rgba(205,222,228,0)');g.fillStyle=z;g.fillRect(0,H*.52,W,H*.33)}}finish(g,W,H,.14);r.lastFrame={profile:p.motion,zoom:q,asset:[im.width,im.height]}
  }
- return {enabled,root,IDS,profiles,bespokeProfiles,classify,environment,composite,bespoke,actorFlow,waterPlan,drawComposite,drawBespoke};
+ return {enabled,root,IDS,profiles,bespokeProfiles,classify,environment,composite,bespoke,actorFlow,waterPlan,motionPolicy,sceneMotion,drawComposite,drawBespoke};
 })();
