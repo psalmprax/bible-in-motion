@@ -1,0 +1,535 @@
+{
+  "actual_blender_camera": true,
+  "frames": [
+    {
+      "frame": 1,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.19546034932136536,
+        0.48844650387763977,
+        0.7052029371261597,
+        0.5954211354255676
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 2,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.22598932683467865,
+        0.48897069692611694,
+        0.7406708598136902,
+        0.6503164768218994
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 3,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.2519811987876892,
+        0.489237904548645,
+        0.771564245223999,
+        0.7046566605567932
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 4,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.27418971061706543,
+        0.4894253611564636,
+        0.7979573011398315,
+        0.7393900156021118
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 5,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.2932681143283844,
+        0.4896741509437561,
+        0.8200074434280396,
+        0.7542950510978699
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 6,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.3095497190952301,
+        0.49008074402809143,
+        0.8379175066947937,
+        0.7545047402381897
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 7,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.3229985237121582,
+        0.49069100618362427,
+        0.8518957495689392,
+        0.7429503202438354
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 8,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.3333479166030884,
+        0.49150365591049194,
+        0.8621229529380798,
+        0.7172861099243164
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 9,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.3403509557247162,
+        0.49246904253959656,
+        0.8687566518783569,
+        0.6742579936981201
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 10,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.3440028429031372,
+        0.4934987723827362,
+        0.8719647526741028,
+        0.6164498329162598
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 11,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.34462064504623413,
+        0.4523189961910248,
+        0.8719715476036072,
+        0.6027130484580994
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 12,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.34273049235343933,
+        0.3874362111091614,
+        0.8690779805183411,
+        0.6044742465019226
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 13,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.3388328552246094,
+        0.3521282970905304,
+        0.8636533617973328,
+        0.6057433485984802
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 14,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.33317387104034424,
+        0.3412487804889679,
+        0.8560827374458313,
+        0.6063409447669983
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 15,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.32566484808921814,
+        0.34846627712249756,
+        0.846705436706543,
+        0.6061666011810303
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 16,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.31599900126457214,
+        0.3747999370098114,
+        0.8357681632041931,
+        0.6052050590515137
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 17,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.30390089750289917,
+        0.42675814032554626,
+        0.8234162926673889,
+        0.6035256385803223
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 18,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.28937414288520813,
+        0.4923395812511444,
+        0.809723436832428,
+        0.6012752056121826
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 19,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.2728221118450165,
+        0.49080222845077515,
+        0.7947465777397156,
+        0.6562106609344482
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 20,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.25497663021087646,
+        0.48924121260643005,
+        0.7785783410072327,
+        0.7078500986099243
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 21,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.236662358045578,
+        0.4877817630767822,
+        0.7613759636878967,
+        0.7387885451316833
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 22,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.21851199865341187,
+        0.4865223169326782,
+        0.7433532476425171,
+        0.7493593096733093
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 23,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.20078103244304657,
+        0.48552975058555603,
+        0.7247474193572998,
+        0.7452523708343506
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 24,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.18335594236850739,
+        0.48483774065971375,
+        0.7057779431343079,
+        0.7296125888824463
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 25,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.16718348860740662,
+        0.48375970125198364,
+        0.6876338124275208,
+        0.6996778845787048
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 26,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.1508236527442932,
+        0.48294731974601746,
+        0.6694504022598267,
+        0.6535951495170593
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 27,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.13437005877494812,
+        0.4823336601257324,
+        0.6513924598693848,
+        0.5942866802215576
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 28,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.11824014037847519,
+        0.433209091424942,
+        0.6336826682090759,
+        0.5892056226730347
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 29,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.10301530361175537,
+        0.37392428517341614,
+        0.616621196269989,
+        0.5897459387779236
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 30,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.0891779214143753,
+        0.34341803193092346,
+        0.6005633473396301,
+        0.5900248885154724
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 31,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.0768996924161911,
+        0.33517584204673767,
+        0.5858686566352844,
+        0.5898714065551758
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 32,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.06600257009267807,
+        0.34314921498298645,
+        0.5728349089622498,
+        0.5891872048377991
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 33,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.05612099915742874,
+        0.36916130781173706,
+        0.5616618990898132,
+        0.5879572629928589
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 34,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.04697831720113754,
+        0.420548677444458,
+        0.5524451732635498,
+        0.5862458944320679
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 35,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.038624949753284454,
+        0.4720076322555542,
+        0.5452123880386353,
+        0.5841928720474243
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 36,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.03153510019183159,
+        0.4756046235561371,
+        0.5399790406227112,
+        0.6379000544548035
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 37,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.026497777551412582,
+        0.4748510718345642,
+        0.5368028879165649,
+        0.6835697293281555
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 38,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.024358011782169342,
+        0.47436216473579407,
+        0.5358097553253174,
+        0.7096385359764099
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 39,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.025729017332196236,
+        0.4742107093334198,
+        0.5371878743171692,
+        0.7212768197059631
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 40,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.030824102461338043,
+        0.4744466245174408,
+        0.5411460399627686,
+        0.7176548838615417
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 41,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.03949081152677536,
+        0.4750947058200836,
+        0.5478817820549011,
+        0.7013660669326782
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 42,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.05142151191830635,
+        0.47615671157836914,
+        0.5575624704360962,
+        0.6749148964881897
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 43,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.06642390042543411,
+        0.47760722041130066,
+        0.5703401565551758,
+        0.6329675912857056
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 44,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.08460253477096558,
+        0.4793992042541504,
+        0.5863881707191467,
+        0.5835447311401367
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 45,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.10634112358093262,
+        0.42855507135391235,
+        0.6059383749961853,
+        0.5866373777389526
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 46,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.1321721374988556,
+        0.37364041805267334,
+        0.629290759563446,
+        0.5898523926734924
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 47,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.16250064969062805,
+        0.3471437990665436,
+        0.6567881107330322,
+        0.5929765105247498
+      ],
+      "camera_to_body_clear": true
+    },
+    {
+      "frame": 48,
+      "sampled_projected_vertices": 9930,
+      "bounds": [
+        0.19741344451904297,
+        0.3429850935935974,
+        0.6887609362602234,
+        0.5958463549613953
+      ],
+      "camera_to_body_clear": true
+    }
+  ],
+  "all_body_rays_clear": true,
+  "all_projected_bounds_inside": true
+}

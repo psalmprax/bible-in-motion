@@ -1,0 +1,61 @@
+{
+  "static_pixels": 523462,
+  "total_pixels": 736560,
+  "max_static_error": 0,
+  "components": {
+    "water": {
+      "support_pixels": 108835,
+      "changed_pixels_at_samples": [
+        107672,
+        107432,
+        106327,
+        107264,
+        106896
+      ],
+      "outside_mask_changed": 0
+    },
+    "waterfall": {
+      "support_pixels": 2756,
+      "changed_pixels_at_samples": [
+        2622,
+        2495,
+        2633,
+        2476,
+        2561
+      ],
+      "outside_mask_changed": 0
+    },
+    "cloud": {
+      "support_pixels": 44931,
+      "changed_pixels_at_samples": [
+        23035,
+        29805,
+        34499,
+        37775,
+        40393
+      ],
+      "outside_mask_changed": 0
+    },
+    "foliage": {
+      "support_pixels": 60900,
+      "changed_pixels_at_samples": [
+        56101,
+        57169,
+        52599,
+        54109,
+        56700
+      ],
+      "outside_mask_changed": 0
+    },
+    "bird": {
+      "deformed_pixels": 39264,
+      "anchored_body_pixels": 4814,
+      "anchored_body_max_error": 0
+    },
+    "fish": {
+      "deformed_pixels": 18869,
+      "anchored_body_pixels": 20935,
+      "anchored_body_max_error": 0
+    }
+  }
+}

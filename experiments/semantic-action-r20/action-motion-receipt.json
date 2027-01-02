@@ -1,0 +1,8047 @@
+{
+  "clock": {
+    "counts": {
+      "authored": 228,
+      "one-way-hold": 11,
+      "speech-gesture-with-rest": 305
+    },
+    "records": [
+      {
+        "id": "gen-1-26",
+        "actor": "adam",
+        "policy": "authored",
+        "N": 37,
+        "fps": 16,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "gen-1-27",
+        "actor": "adameve",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "gen-2-7",
+        "actor": "adam",
+        "policy": "authored",
+        "N": 37,
+        "fps": 16,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "gen-2-17",
+        "actor": "adam",
+        "policy": "authored",
+        "N": 37,
+        "fps": 16,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "gen-2-22",
+        "actor": "adameve",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "gen-3-8",
+        "actor": "adameve",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "gen-3-11",
+        "actor": "adameve",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "gen-4-1",
+        "actor": "adameve",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "gen-4-3",
+        "actor": "caingift",
+        "policy": "one-way-hold",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 0
+      },
+      {
+        "id": "gen-4-4",
+        "actor": "abelgift",
+        "policy": "one-way-hold",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 0
+      },
+      {
+        "id": "gen-4-5",
+        "actor": "cainface",
+        "policy": "authored",
+        "N": 37,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "gen-4-8",
+        "actor": "cainabel",
+        "policy": "authored",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "gen-4-10",
+        "actor": "abeldown",
+        "policy": "authored",
+        "N": 45,
+        "fps": 28,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-4-12",
+        "actor": "caincry",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-5-1",
+        "actor": "adameve",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "gen-8-20",
+        "actor": "noahpray",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "gen-9-8",
+        "actor": "noahrainbow",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "gen-9-13",
+        "actor": "noahrainbow",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "gen-12-7",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-12-18",
+        "actor": "pharno",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-13-18",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-22-2",
+        "actor": "isaacask",
+        "policy": "authored",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "gen-22-3",
+        "actor": "abisaac",
+        "policy": "authored",
+        "N": 16,
+        "fps": 14,
+        "oldReversals": 26,
+        "newReversals": 26
+      },
+      {
+        "id": "gen-22-6",
+        "actor": "abisaac",
+        "policy": "authored",
+        "N": 16,
+        "fps": 14,
+        "oldReversals": 26,
+        "newReversals": 26
+      },
+      {
+        "id": "gen-22-9",
+        "actor": "abraise",
+        "policy": "authored",
+        "N": 45,
+        "fps": 16,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "gen-22-14",
+        "actor": "abembrace",
+        "policy": "authored",
+        "N": 23,
+        "fps": 12.8,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "gen-26-25",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-27-18",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-27-23",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-29-13",
+        "actor": "runembrace",
+        "policy": "authored",
+        "N": 45,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "gen-29-14",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-29-21",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-30-25",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-30-30",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-31-26",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-31-37",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-33-4",
+        "actor": "runembrace",
+        "policy": "authored",
+        "N": 45,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "gen-35-7",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-37-2",
+        "actor": "josdream",
+        "policy": "authored",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "gen-37-3",
+        "actor": "coatgift",
+        "policy": "one-way-hold",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 0
+      },
+      {
+        "id": "gen-37-4",
+        "actor": "brothers",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-37-20",
+        "actor": "brothers",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-37-23",
+        "actor": "stript",
+        "policy": "one-way-hold",
+        "N": 23,
+        "fps": 22,
+        "oldReversals": 12,
+        "newReversals": 0
+      },
+      {
+        "id": "gen-37-24",
+        "actor": "joscry",
+        "policy": "authored",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "gen-37-32",
+        "actor": "jacobmourn",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "gen-41-1",
+        "actor": "pharno",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-41-8",
+        "actor": "pharno",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-41-16",
+        "actor": "josegypt",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-41-36",
+        "actor": "josegypt",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-42-1",
+        "actor": "brothers",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-42-6",
+        "actor": "josegypt",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-42-11",
+        "actor": "brothers",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-42-16",
+        "actor": "josegypt",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-43-3",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-43-9",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-43-15",
+        "actor": "brothers",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-43-16",
+        "actor": "josegypt",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-43-21",
+        "actor": "brothers",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-44-4",
+        "actor": "josegypt",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-44-7",
+        "actor": "brothers",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-44-13",
+        "actor": "brothers",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-45-1",
+        "actor": "josegypt",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-45-3",
+        "actor": "brothers",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-45-7",
+        "actor": "josegypt",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "gen-45-12",
+        "actor": "joembrace",
+        "policy": "authored",
+        "N": 23,
+        "fps": 12.8,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "gen-48-10",
+        "actor": "abembrace",
+        "policy": "authored",
+        "N": 23,
+        "fps": 12.8,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "gen-50-15",
+        "actor": "brothers",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "gen-50-17",
+        "actor": "josegypt",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-1-8",
+        "actor": "pharno",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-1-15",
+        "actor": "pharno",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-4-31",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "exo-5-1",
+        "actor": "letgo",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "exo-5-2",
+        "actor": "pharno",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-7-10",
+        "actor": "letgo",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "exo-7-11",
+        "actor": "pharno",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-8-8",
+        "actor": "letgo",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-8-15",
+        "actor": "pharno",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-8-26",
+        "actor": "letgo",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-9-7",
+        "actor": "pharno",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-9-27",
+        "actor": "letgo",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-10-3",
+        "actor": "letgo",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-10-20",
+        "actor": "pharno",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-10-25",
+        "actor": "letgo",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-11-4",
+        "actor": "letgo",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "exo-12-8",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "exo-12-31",
+        "actor": "letgo",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "exo-13-8",
+        "actor": "dadboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "exo-17-15",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "exo-24-4",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "exo-32-6",
+        "actor": "baaldance",
+        "policy": "authored",
+        "N": 8,
+        "fps": 6.5,
+        "oldReversals": 24,
+        "newReversals": 24
+      },
+      {
+        "id": "lev-9-24",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "num-16-22",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "num-20-6",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "deu-4-1",
+        "actor": "saywide",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "deu-5-1",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "deu-6-4",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "deu-6-7",
+        "actor": "eliboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "deu-9-1",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "deu-11-19",
+        "actor": "dadboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "deu-11-26",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "deu-27-5",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "deu-27-9",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "deu-30-11",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "deu-31-1",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "deu-32-1",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "deu-32-4",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "deu-32-7",
+        "actor": "isaacask",
+        "policy": "authored",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "jos-4-6",
+        "actor": "dadboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jos-4-22",
+        "actor": "eliboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jos-8-30",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "jos-23-2",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jos-23-5",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jos-24-2",
+        "actor": "saywide",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jos-24-19",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jdg-6-24",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "jdg-21-4",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "rut-1-8",
+        "actor": "cling",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "rut-1-10",
+        "actor": "ruthvow",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "rut-1-15",
+        "actor": "ruthvow",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "rut-1-19",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "rut-2-2",
+        "actor": "ruthvow",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "rut-2-3",
+        "actor": "glean",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "rut-2-8",
+        "actor": "boazruth",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "rut-2-11",
+        "actor": "boazruth",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "rut-2-15",
+        "actor": "glean",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "rut-2-20",
+        "actor": "ruthvow",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "rut-3-1",
+        "actor": "ruthvow",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "rut-3-5",
+        "actor": "ruthvow",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "rut-3-9",
+        "actor": "boazruth",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "rut-4-13",
+        "actor": "boazruth",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "1sa-3-4",
+        "actor": "eliboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1sa-3-9",
+        "actor": "solomon",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1sa-7-3",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "1sa-8-10",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1sa-8-14",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1sa-10-24",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1sa-12-1",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1sa-12-14",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1sa-13-11",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1sa-14-35",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "1sa-15-14",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1sa-15-22",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "1sa-17-4",
+        "actor": "goliathcry",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "1sa-17-9",
+        "actor": "goliathcry",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "1sa-17-40",
+        "actor": "davidrun",
+        "policy": "authored",
+        "N": 8,
+        "fps": 5,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "1sa-17-44",
+        "actor": "davidrun",
+        "policy": "authored",
+        "N": 8,
+        "fps": 5,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "1sa-18-8",
+        "actor": "kingrage",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 20,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "1sa-20-30",
+        "actor": "kingrage",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 20,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "1sa-22-7",
+        "actor": "kingrage",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 20,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "2sa-24-25",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "1ki-13-4",
+        "actor": "kingold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "1ki-17-1",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1ki-18-15",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1ki-18-24",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "1ki-18-26",
+        "actor": "baaldance",
+        "policy": "authored",
+        "N": 8,
+        "fps": 6.5,
+        "oldReversals": 24,
+        "newReversals": 24
+      },
+      {
+        "id": "1ki-18-32",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "1ki-18-33",
+        "actor": "pourwater",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "1ki-18-39",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "1ki-19-10",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1ki-21-20",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "2ki-1-10",
+        "actor": "elijahcall",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "1ch-21-16",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "1ch-21-26",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "1ch-29-20",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "2ch-7-3",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "2ch-16-10",
+        "actor": "kingold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "2ch-20-18",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "2ch-26-19",
+        "actor": "kingold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "2ch-29-30",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "ezr-3-2",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "neh-8-6",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "neh-8-10",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "est-1-5",
+        "actor": "banquet",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "est-1-12",
+        "actor": "kingrage",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 20,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "est-2-17",
+        "actor": "estherking",
+        "policy": "authored",
+        "N": 37,
+        "fps": 16,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "est-2-18",
+        "actor": "banquet",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "est-4-4",
+        "actor": "estherface",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "est-4-10",
+        "actor": "estherface",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "est-5-1",
+        "actor": "estherface",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "est-5-2",
+        "actor": "estherking",
+        "policy": "authored",
+        "N": 37,
+        "fps": 16,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "est-5-5",
+        "actor": "banquet",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "est-6-1",
+        "actor": "kingrage",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 20,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "est-7-1",
+        "actor": "banquet",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "est-7-3",
+        "actor": "estherface",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "est-7-5",
+        "actor": "kingrage",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 20,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "est-7-6",
+        "actor": "haman",
+        "policy": "authored",
+        "N": 23,
+        "fps": 20,
+        "oldReversals": 11,
+        "newReversals": 11
+      },
+      {
+        "id": "est-8-3",
+        "actor": "estherface",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "est-8-4",
+        "actor": "estherking",
+        "policy": "authored",
+        "N": 37,
+        "fps": 16,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "est-8-7",
+        "actor": "kingrage",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 20,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "est-9-12",
+        "actor": "estherface",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "job-1-4",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "job-2-8",
+        "actor": "sonlow",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "job-3-1",
+        "actor": "sonlow",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "job-3-11",
+        "actor": "sonlow",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "job-7-3",
+        "actor": "psalmist",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "job-7-7",
+        "actor": "caincry",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "job-10-1",
+        "actor": "psalmist",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "job-19-6",
+        "actor": "caincry",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "job-30-16",
+        "actor": "sonlow",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "job-30-19",
+        "actor": "sonlow",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "job-42-3",
+        "actor": "sonsay",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "psa-13-1",
+        "actor": "psalmist",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "psa-22-1",
+        "actor": "caincry",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "psa-31-9",
+        "actor": "sonlow",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "psa-32-3",
+        "actor": "sonsay",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "psa-34-11",
+        "actor": "dadboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "psa-38-3",
+        "actor": "sonlow",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "psa-38-17",
+        "actor": "sonsay",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "psa-42-3",
+        "actor": "sonlow",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "psa-51-1",
+        "actor": "sonsay",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "psa-51-7",
+        "actor": "sonsay",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "psa-69-1",
+        "actor": "psalmist",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "psa-77-1",
+        "actor": "caincry",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "psa-78-3",
+        "actor": "isaacask",
+        "policy": "authored",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "psa-88-1",
+        "actor": "psalmist",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "psa-102-1",
+        "actor": "caincry",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "psa-102-3",
+        "actor": "sonlow",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "psa-105-17",
+        "actor": "stript",
+        "policy": "one-way-hold",
+        "N": 23,
+        "fps": 22,
+        "oldReversals": 12,
+        "newReversals": 0
+      },
+      {
+        "id": "psa-105-21",
+        "actor": "josegypt",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "psa-105-23",
+        "actor": "joembrace",
+        "policy": "authored",
+        "N": 23,
+        "fps": 12.8,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "psa-128-2",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "psa-130-1",
+        "actor": "psalmist",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "psa-142-1",
+        "actor": "caincry",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "psa-143-4",
+        "actor": "sonlow",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "pro-1-8",
+        "actor": "solomon",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "pro-2-1",
+        "actor": "eliboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "pro-3-1",
+        "actor": "dadboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "pro-4-1",
+        "actor": "solomon",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "pro-4-5",
+        "actor": "dadboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "pro-5-1",
+        "actor": "solomon",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "pro-6-1",
+        "actor": "eliboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "pro-7-1",
+        "actor": "dadboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "pro-10-1",
+        "actor": "eliboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "pro-13-1",
+        "actor": "solomon",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "pro-15-15",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "pro-19-20",
+        "actor": "dadboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "pro-22-6",
+        "actor": "eliboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "pro-23-15",
+        "actor": "dadboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "pro-24-13",
+        "actor": "solomon",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "pro-27-11",
+        "actor": "dadboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ecc-3-13",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "ecc-9-7",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "isa-1-2",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-2-1",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "isa-7-7",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-7-14",
+        "actor": "manger",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "isa-9-6",
+        "actor": "manger",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "isa-10-24",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-22-15",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-25-6",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "isa-28-14",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-29-22",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-30-15",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "isa-33-13",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-34-16",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-42-18",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-43-14",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-44-1",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-45-1",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "isa-47-8",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "isa-48-1",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-49-7",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-50-1",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-51-1",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "isa-52-3",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-54-9",
+        "actor": "noahrainbow",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "isa-55-6",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-56-1",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-58-1",
+        "actor": "saywide",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-59-1",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "isa-65-8",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "isa-66-5",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-2-4",
+        "actor": "sayjeremiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-3-14",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "jer-4-3",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-5-14",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-6-6",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-7-1",
+        "actor": "sayjeremiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-9-7",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-10-1",
+        "actor": "saywide",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "jer-11-1",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-12-14",
+        "actor": "sayjeremiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-13-9",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-14-1",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-15-19",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-16-3",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-17-5",
+        "actor": "sayjeremiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-18-13",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-19-1",
+        "actor": "sayjeremiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-20-4",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "jer-21-4",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "jer-22-1",
+        "actor": "saywide",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-23-2",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-24-5",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "jer-25-1",
+        "actor": "sayjeremiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-26-2",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-27-2",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "jer-28-14",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "jer-29-4",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-30-1",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-31-2",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-32-14",
+        "actor": "sayjeremiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-33-2",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-34-13",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-35-13",
+        "actor": "sayjeremiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-36-30",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-37-9",
+        "actor": "sayjeremiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-38-2",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-40-1",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-42-15",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-44-1",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "jer-45-1",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "jer-46-13",
+        "actor": "saywide",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-47-1",
+        "actor": "sayjeremiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-48-40",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-49-12",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "jer-50-1",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jer-51-1",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "ezk-5-5",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-6-11",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-7-5",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-11-7",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-13-2",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-14-21",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-15-6",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-16-36",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "ezk-17-19",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-21-24",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-22-19",
+        "actor": "saywide",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-23-28",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-24-6",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-25-6",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-26-3",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-28-6",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-29-8",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-30-6",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-31-10",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-32-3",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "ezk-34-10",
+        "actor": "saywide",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-35-14",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-36-2",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-37-5",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-38-10",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-39-25",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-44-9",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-45-9",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-46-1",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "ezk-47-13",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "dan-2-1",
+        "actor": "belfear",
+        "policy": "authored",
+        "N": 23,
+        "fps": 22,
+        "oldReversals": 12,
+        "newReversals": 12
+      },
+      {
+        "id": "dan-2-5",
+        "actor": "kingrage",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 20,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "dan-2-26",
+        "actor": "danread",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "dan-2-37",
+        "actor": "danread",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "dan-3-13",
+        "actor": "kingrage",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 20,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "dan-4-5",
+        "actor": "belfear",
+        "policy": "authored",
+        "N": 23,
+        "fps": 22,
+        "oldReversals": 12,
+        "newReversals": 12
+      },
+      {
+        "id": "dan-4-8",
+        "actor": "danread",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "dan-4-22",
+        "actor": "danread",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "dan-5-1",
+        "actor": "belfeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 15.2,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "dan-5-6",
+        "actor": "belfear",
+        "policy": "authored",
+        "N": 23,
+        "fps": 22,
+        "oldReversals": 12,
+        "newReversals": 12
+      },
+      {
+        "id": "dan-5-13",
+        "actor": "danread",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "dan-5-22",
+        "actor": "danread",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "dan-6-16",
+        "actor": "liondens",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "hos-1-1",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "hos-4-1",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "hos-5-1",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "jol-1-1",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "amo-1-3",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "amo-2-1",
+        "actor": "saywide",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "amo-3-1",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "amo-4-1",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "amo-5-1",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "amo-7-16",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "amo-8-4",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "jon-4-1",
+        "actor": "gourd",
+        "policy": "authored",
+        "N": 29,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "jon-4-6",
+        "actor": "gourd",
+        "policy": "authored",
+        "N": 29,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "mic-1-1",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mic-2-3",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "mic-3-5",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mic-6-1",
+        "actor": "saykush",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "nam-1-12",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "hab-1-2",
+        "actor": "psalmist",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "zep-2-3",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "hag-1-7",
+        "actor": "sayezekiel",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "hag-2-6",
+        "actor": "sayold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "zec-1-16",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "zec-2-8",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "zec-3-7",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "zec-8-2",
+        "actor": "saymoses",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "zec-9-12",
+        "actor": "sayisaiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "zec-11-4",
+        "actor": "sayyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mal-4-5",
+        "actor": "sayjeremiah",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "mat-1-5",
+        "actor": "boazruth",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mat-1-23",
+        "actor": "manger",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mat-2-3",
+        "actor": "belfear",
+        "policy": "authored",
+        "N": 23,
+        "fps": 22,
+        "oldReversals": 12,
+        "newReversals": 12
+      },
+      {
+        "id": "mat-2-16",
+        "actor": "kingold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mat-7-28",
+        "actor": "crowdawe",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mat-8-5",
+        "actor": "jcent",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mat-8-8",
+        "actor": "jcent",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mat-9-8",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mat-12-23",
+        "actor": "crowdawe",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mat-14-9",
+        "actor": "kingold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mat-14-19",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "mat-15-36",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "mat-16-15",
+        "actor": "jpeter",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "mat-17-6",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "mat-19-4",
+        "actor": "adameve",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mat-19-16",
+        "actor": "jyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mat-19-19",
+        "actor": "jyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mat-21-28",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "mat-22-7",
+        "actor": "kingold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mat-22-33",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mat-22-35",
+        "actor": "jnico",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mat-26-17",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "mat-26-20",
+        "actor": "supper",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "mat-26-23",
+        "actor": "isiti",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mat-26-26",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "mat-26-27",
+        "actor": "cupraise",
+        "policy": "one-way-hold",
+        "N": 23,
+        "fps": 15.2,
+        "oldReversals": 8,
+        "newReversals": 0
+      },
+      {
+        "id": "mat-27-11",
+        "actor": "jpilate",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mrk-1-22",
+        "actor": "crowdawe",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mrk-2-12",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mrk-5-20",
+        "actor": "crowdawe",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mrk-6-2",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mrk-6-41",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "mrk-8-6",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "mrk-9-15",
+        "actor": "crowdawe",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mrk-10-6",
+        "actor": "adameve",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mrk-10-17",
+        "actor": "jyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "mrk-11-18",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mrk-12-17",
+        "actor": "crowdawe",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mrk-12-28",
+        "actor": "jnico",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "mrk-14-17",
+        "actor": "supper",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "mrk-14-19",
+        "actor": "isiti",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "mrk-14-22",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "mrk-14-23",
+        "actor": "cupraise",
+        "policy": "one-way-hold",
+        "N": 23,
+        "fps": 15.2,
+        "oldReversals": 8,
+        "newReversals": 0
+      },
+      {
+        "id": "mrk-15-2",
+        "actor": "jpilate",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "luk-1-40",
+        "actor": "ruthvow",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "luk-1-43",
+        "actor": "ruthvow",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "luk-1-63",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-2-6",
+        "actor": "manger",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-2-47",
+        "actor": "crowdawe",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-4-32",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-5-26",
+        "actor": "crowdawe",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-5-29",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-7-40",
+        "actor": "jnico",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "luk-9-16",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "luk-9-43",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-9-57",
+        "actor": "jyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "luk-9-60",
+        "actor": "jyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "luk-10-25",
+        "actor": "jnico",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "luk-10-28",
+        "actor": "jnico",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "luk-10-30",
+        "actor": "samaritan",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-10-33",
+        "actor": "samaritan",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-12-13",
+        "actor": "jyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "luk-12-19",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-14-16",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-15-11",
+        "actor": "askfather",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "luk-15-14",
+        "actor": "sonlow",
+        "policy": "authored",
+        "N": 45,
+        "fps": 24,
+        "oldReversals": 6,
+        "newReversals": 6
+      },
+      {
+        "id": "luk-15-17",
+        "actor": "sonsay",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "luk-15-20",
+        "actor": "runembrace",
+        "policy": "authored",
+        "N": 45,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "luk-15-23",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-15-28",
+        "actor": "elderson",
+        "policy": "authored",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "luk-18-13",
+        "actor": "sonsay",
+        "policy": "authored",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 10
+      },
+      {
+        "id": "luk-18-18",
+        "actor": "jyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "luk-19-4",
+        "actor": "zacch",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-19-8",
+        "actor": "zacch",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-20-26",
+        "actor": "crowdawe",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-22-14",
+        "actor": "supper",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "luk-22-17",
+        "actor": "cupraise",
+        "policy": "one-way-hold",
+        "N": 23,
+        "fps": 15.2,
+        "oldReversals": 8,
+        "newReversals": 0
+      },
+      {
+        "id": "luk-22-19",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "luk-22-21",
+        "actor": "isiti",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-23-3",
+        "actor": "jpilate",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "luk-24-4",
+        "actor": "emptytomb",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "luk-24-30",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "jhn-1-47",
+        "actor": "jyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jhn-3-2",
+        "actor": "jnico",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jhn-3-10",
+        "actor": "jnico",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jhn-4-47",
+        "actor": "jnico",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jhn-6-11",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "jhn-13-21",
+        "actor": "supper",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "jhn-13-26",
+        "actor": "isiti",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "jhn-13-31",
+        "actor": "supper",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "jhn-14-1",
+        "actor": "supper",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "jhn-14-5",
+        "actor": "jpeter",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jhn-14-8",
+        "actor": "jyoung",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jhn-14-15",
+        "actor": "supper",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "jhn-15-1",
+        "actor": "supper",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "jhn-15-11",
+        "actor": "supper",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "jhn-16-1",
+        "actor": "supper",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "jhn-16-18",
+        "actor": "supper",
+        "policy": "authored",
+        "N": 23,
+        "fps": 13.6,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "jhn-18-33",
+        "actor": "jpilate",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jhn-20-11",
+        "actor": "emptytomb",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "jhn-20-15",
+        "actor": "emptytomb",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "jhn-20-27",
+        "actor": "jpeter",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jhn-21-15",
+        "actor": "jpeter",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "act-1-13",
+        "actor": "upperroom",
+        "policy": "authored",
+        "N": 45,
+        "fps": 28.8,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "act-1-15",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "act-2-1",
+        "actor": "upperroom",
+        "policy": "authored",
+        "N": 45,
+        "fps": 28.8,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "act-2-6",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "act-2-14",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "act-2-24",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "act-2-46",
+        "actor": "homefeast",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "act-3-10",
+        "actor": "crowdawe",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "act-3-12",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "act-3-16",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "act-4-8",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "act-4-13",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "act-4-24",
+        "actor": "upperroom",
+        "policy": "authored",
+        "N": 45,
+        "fps": 28.8,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "act-5-3",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "act-7-9",
+        "actor": "stript",
+        "policy": "one-way-hold",
+        "N": 23,
+        "fps": 22,
+        "oldReversals": 12,
+        "newReversals": 0
+      },
+      {
+        "id": "act-7-10",
+        "actor": "josegypt",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 3
+      },
+      {
+        "id": "act-7-12",
+        "actor": "brothers",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "act-7-13",
+        "actor": "joembrace",
+        "policy": "authored",
+        "N": 23,
+        "fps": 12.8,
+        "oldReversals": 7,
+        "newReversals": 7
+      },
+      {
+        "id": "act-8-20",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "act-9-21",
+        "actor": "crowdawe",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16.8,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "act-10-34",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "act-10-38",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "act-10-45",
+        "actor": "amazed",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "act-11-4",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "act-11-15",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "act-12-5",
+        "actor": "upperroom",
+        "policy": "authored",
+        "N": 45,
+        "fps": 28.8,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "act-12-19",
+        "actor": "kingold",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "act-15-7",
+        "actor": "peterspeaks",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 3
+      },
+      {
+        "id": "rom-5-12",
+        "actor": "adam",
+        "policy": "authored",
+        "N": 37,
+        "fps": 16,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "rom-11-2",
+        "actor": "saywarn",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 19.2,
+        "oldReversals": 11,
+        "newReversals": 4
+      },
+      {
+        "id": "1co-10-16",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "1co-11-23",
+        "actor": "breadbreak",
+        "policy": "authored",
+        "N": 45,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "1co-11-25",
+        "actor": "cupraise",
+        "policy": "one-way-hold",
+        "N": 23,
+        "fps": 15.2,
+        "oldReversals": 8,
+        "newReversals": 0
+      },
+      {
+        "id": "1co-15-22",
+        "actor": "adam",
+        "policy": "authored",
+        "N": 37,
+        "fps": 16,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "gal-4-4",
+        "actor": "manger",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "eph-5-31",
+        "actor": "adameve",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "eph-6-4",
+        "actor": "dadboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18.4,
+        "oldReversals": 10,
+        "newReversals": 4
+      },
+      {
+        "id": "1ti-2-13",
+        "actor": "adameve",
+        "policy": "authored",
+        "N": 23,
+        "fps": 16,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "heb-11-4",
+        "actor": "abelgift",
+        "policy": "one-way-hold",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 0
+      },
+      {
+        "id": "heb-11-17",
+        "actor": "abraise",
+        "policy": "authored",
+        "N": 45,
+        "fps": 16,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "heb-11-27",
+        "actor": "letgo",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 18,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "heb-11-33",
+        "actor": "liondens",
+        "policy": "authored",
+        "N": 45,
+        "fps": 32,
+        "oldReversals": 9,
+        "newReversals": 9
+      },
+      {
+        "id": "heb-12-5",
+        "actor": "eliboy",
+        "policy": "speech-gesture-with-rest",
+        "N": 23,
+        "fps": 17.6,
+        "oldReversals": 10,
+        "newReversals": 3
+      },
+      {
+        "id": "jas-2-21",
+        "actor": "abraise",
+        "policy": "authored",
+        "N": 45,
+        "fps": 16,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "jas-5-17",
+        "actor": "elijahpray",
+        "policy": "authored",
+        "N": 23,
+        "fps": 14.4,
+        "oldReversals": 8,
+        "newReversals": 8
+      },
+      {
+        "id": "1jn-3-12",
+        "actor": "cainstrike",
+        "policy": "authored",
+        "N": 8,
+        "fps": 5,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "jud-1-11",
+        "actor": "cainface",
+        "policy": "authored",
+        "N": 37,
+        "fps": 12.8,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "rev-5-8",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "rev-7-11",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "rev-11-16",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      },
+      {
+        "id": "rev-19-4",
+        "actor": "falldown",
+        "policy": "authored",
+        "N": 37,
+        "fps": 20,
+        "oldReversals": 0,
+        "newReversals": 0
+      }
+    ],
+    "poseSamples": 490144,
+    "reducedMotionSamples": 490144
+  },
+  "frames": [
+    {
+      "id": "gen-4-4",
+      "actor": "abelgift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "e0a26e2f3a385cd8fd26cb17a0e9cdc15415266ea979524c043a5045020a4369",
+      "newHash": "e0a26e2f3a385cd8fd26cb17a0e9cdc15415266ea979524c043a5045020a4369"
+    },
+    {
+      "id": "gen-4-4",
+      "actor": "abelgift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "newPose": [
+        31,
+        32,
+        0.8751735537190086
+      ],
+      "oldHash": "44f11d1b84fa923c924a89501284a9f087b0f17a0e513c11a2bded90bc6b9a97",
+      "newHash": "fcec20f3777addb1321dc856bec55de253206c323c17cd93e41d540b46081633"
+    },
+    {
+      "id": "gen-4-4",
+      "actor": "abelgift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "4ccb211be36049e83b92163ae7a199d291e8cd4de3340fd1e451195d19b15ab1",
+      "newHash": "bcc8121f63b605541a26897f6b4aea1ffd275173f6dd542c84e8046887ccf622"
+    },
+    {
+      "id": "gen-4-4",
+      "actor": "abelgift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "6d188924652da4ae60d3a16f74a0aff6816eaf39fb11bb002c4058edabf1de07",
+      "newHash": "ee1bf6597cb1aff6e0951d71ba5e575384b7452b86a3454de1b77755977fbac6"
+    },
+    {
+      "id": "gen-4-4",
+      "actor": "abelgift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "3812eb6d60b140546b9faa20de93414713047198d141ac37c1407d54bc81a158",
+      "newHash": "21e4030467c2f0699829b30fb97c8974de58a2372c6ce152b116137c34a40c56"
+    },
+    {
+      "id": "gen-4-4",
+      "actor": "abelgift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "0f7dcf52aa43d916df788173d9010377dcb41e80cd3f1a25f1761e5df850e5e0",
+      "newHash": "0f7dcf52aa43d916df788173d9010377dcb41e80cd3f1a25f1761e5df850e5e0"
+    },
+    {
+      "id": "gen-4-4",
+      "actor": "abelgift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "newPose": [
+        31,
+        32,
+        0.8751735537190086
+      ],
+      "oldHash": "11e43dc754c8922f02c4bc5ee4361e154197cda8e902b6948f98192d2d63fab4",
+      "newHash": "8d5738c23ef18c981e5262f62d8e405628fb72acca435c52ede307d05cd348d9"
+    },
+    {
+      "id": "gen-4-4",
+      "actor": "abelgift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "8125259504542850c70edaca8fd0121e7f6d7b2366c7db72b0b3a91c61ba64fd",
+      "newHash": "196dd0fdab4d0105397ac6f1cb3d22973f9a5e503c4f0e2d11755c90e982ae89"
+    },
+    {
+      "id": "gen-4-4",
+      "actor": "abelgift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "ec0d7bae798b912c6be1373e2f3ce90c9a10bda88a1b53899f8bee814797d4db",
+      "newHash": "71b9d1dad3047e338c187fbf4b7b8015553bde23d0942556a9f5e2d9a2804de6"
+    },
+    {
+      "id": "gen-4-4",
+      "actor": "abelgift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "61b4532181675204518dce92fa10ba73314969fed2dd226ac17368c07b34690f",
+      "newHash": "e8eb314f45e6dd7a190a5888d6effaf692b0b7f6d505e2007da1cba099d6e8ea"
+    },
+    {
+      "id": "gen-4-4",
+      "actor": "abelgift",
+      "policy": "one-way-hold",
+      "calmIdentical": true,
+      "mouthChecks": []
+    },
+    {
+      "id": "gen-4-3",
+      "actor": "caingift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "ea9e736e644a6cf7ce4f9661001d60fd2c743b213ab7d3b0f3a78ab823897a04",
+      "newHash": "ea9e736e644a6cf7ce4f9661001d60fd2c743b213ab7d3b0f3a78ab823897a04"
+    },
+    {
+      "id": "gen-4-3",
+      "actor": "caingift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        14,
+        15,
+        0.40000000000000036
+      ],
+      "newPose": [
+        15,
+        16,
+        0.9375867768595043
+      ],
+      "oldHash": "5e471836d49342ccefd82e9328b6c81a50e3b4bfa603b5e98ec21b56c64c553d",
+      "newHash": "a73d4e533a6ab2842d92f2831a2862728864841ce039c8721efcbfcdda5dfff6"
+    },
+    {
+      "id": "gen-4-3",
+      "actor": "caingift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        4,
+        5,
+        0.7599999999999989
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "2d1438f280086b362def506d6e2d7a9a41e0c74055e16fdc689a719c787a0c23",
+      "newHash": "3c3aaeb389b1e4a3bba0a377950142fc457a84fff6917ce6138c69c3516377f1"
+    },
+    {
+      "id": "gen-4-3",
+      "actor": "caingift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        16,
+        17,
+        0.8799999999999955
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "62cd8a84be3ce4ce9c17ae04301cb1d29782fed9d9e5bdd893e389442c8c97f7",
+      "newHash": "8823252473a39276458a35e8ab380e90bf9e01d9292f3c17ca0586d442a15f23"
+    },
+    {
+      "id": "gen-4-3",
+      "actor": "caingift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        0,
+        1,
+        0.47678577777777775
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "5aee0ea7c1a7f0dccd07d0d98c85967e57c81919ef54085bbcbe4cc4bf958e2c",
+      "newHash": "b1b7a048d87a9d453ae151a88a01eaf57b74991995b778e87485fa0f857e7184"
+    },
+    {
+      "id": "gen-4-3",
+      "actor": "caingift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "c2d1045e49a540547fb263f36e04ab947e24f324014bc3213e57b54cc2cc9a52",
+      "newHash": "c2d1045e49a540547fb263f36e04ab947e24f324014bc3213e57b54cc2cc9a52"
+    },
+    {
+      "id": "gen-4-3",
+      "actor": "caingift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        14,
+        15,
+        0.40000000000000036
+      ],
+      "newPose": [
+        15,
+        16,
+        0.9375867768595043
+      ],
+      "oldHash": "67ffd3b7052f63e9ae322ba223183c9c89798c9ce3ddffe45b80d7f6a92d1dd4",
+      "newHash": "49f98e935452b951dedf4107efb5a50393275009a4525d1be321c12b7b71f39e"
+    },
+    {
+      "id": "gen-4-3",
+      "actor": "caingift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        4,
+        5,
+        0.7599999999999989
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "2f7d11441f9cb5947417e9a7cf7ff0075489148f6d62bdd4dbe66654b07a8336",
+      "newHash": "0e4929c026c6cc40ff50c492e7d938c3089b63473983e4adb5ba77fe63f49da1"
+    },
+    {
+      "id": "gen-4-3",
+      "actor": "caingift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        16,
+        17,
+        0.8799999999999955
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "f3b8c6b5aba17b0ff657d69cf9c773bf4cf9833fd82eaa073fe61acf4755b314",
+      "newHash": "70e1876385be435e0648109fba4f66b478c85f3f1a8795381a4867b1f42b67af"
+    },
+    {
+      "id": "gen-4-3",
+      "actor": "caingift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        0,
+        1,
+        0.47678577777777775
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "6ce158ee9ebaa193ecb53e8e6779f23ba438b40ef36446e66bb9d77e78983aba",
+      "newHash": "ff58cbf25785021018168a88a934dc7e518cf66c735ad5df9deccd298f0f3f26"
+    },
+    {
+      "id": "gen-4-3",
+      "actor": "caingift",
+      "policy": "one-way-hold",
+      "calmIdentical": true,
+      "mouthChecks": []
+    },
+    {
+      "id": "gen-37-3",
+      "actor": "coatgift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "63feae9ad257ccc9f856fd7e5d8c5748e8eefa02dbdb5cb50940b39f6552e08d",
+      "newHash": "63feae9ad257ccc9f856fd7e5d8c5748e8eefa02dbdb5cb50940b39f6552e08d"
+    },
+    {
+      "id": "gen-37-3",
+      "actor": "coatgift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "newPose": [
+        31,
+        32,
+        0.8751735537190086
+      ],
+      "oldHash": "05e6e78b15e60d21fa7de83cd9e23b06179e6a369f089b602f305b952d865ce7",
+      "newHash": "1fbb9ef065397063b0b39de0cb7d5c773fb3990f51636e6c4b8c5c90a8d0a274"
+    },
+    {
+      "id": "gen-37-3",
+      "actor": "coatgift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "2d2f9fa0d4a5dc858871f535b410db6e95d4d77bcd26ecaba9312aa38af28c42",
+      "newHash": "7441d90d686a6db100e0c1a5d6a7226d1ed743882bb382319c7cbcb095360dd0"
+    },
+    {
+      "id": "gen-37-3",
+      "actor": "coatgift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "72981168c3d9238421bc94c96c22c28d096b498bd35375d86d26a9ec32798121",
+      "newHash": "1fe7ab47c35ddf54cf99abab52687eeb5c0044ef83dbe6f874074ab3cf021e5c"
+    },
+    {
+      "id": "gen-37-3",
+      "actor": "coatgift",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "567db70a99d9f248d826cacb8d616411e82dca100c0bcb909dc5286a42612302",
+      "newHash": "900069637931851c383bc5af737dae05805f52ffbebc1734e8ede2f4b98246f0"
+    },
+    {
+      "id": "gen-37-3",
+      "actor": "coatgift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "2fb83b0840ba431fd49ff80069fc691f9c73cc95f5bcde35432605891ab362c2",
+      "newHash": "2fb83b0840ba431fd49ff80069fc691f9c73cc95f5bcde35432605891ab362c2"
+    },
+    {
+      "id": "gen-37-3",
+      "actor": "coatgift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "newPose": [
+        31,
+        32,
+        0.8751735537190086
+      ],
+      "oldHash": "c1c6103c2e1e9f7417efdf213afdd17562e250fb4290a62d79aa683fec2943f9",
+      "newHash": "0b4bb254205a9a1a315bbf4f7ab123044d1b9ee3cce905025a11279ad5b01428"
+    },
+    {
+      "id": "gen-37-3",
+      "actor": "coatgift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "b6218ae30ba1fb3139ab32a9a34032afa5cd0bc2724fdf56247108bbcabe3914",
+      "newHash": "19b736981256693f043fdd2d07c0bc07594bd518dd94d09f65e87514ab547dfb"
+    },
+    {
+      "id": "gen-37-3",
+      "actor": "coatgift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "ed0ebd6b64663a74ae7ce262f3f6b2d3eaa2d115dab975de09c2d66963919458",
+      "newHash": "8836bd47387308a359cb661a91cf3ec7868d5f104e531f1eb143b00ce528e701"
+    },
+    {
+      "id": "gen-37-3",
+      "actor": "coatgift",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "newPose": [
+        44,
+        44,
+        0
+      ],
+      "oldHash": "da4c898bfe4c52f44369e0007d0dd56cb1f51c7cb3dc5a4a8e8ce75f7247a78f",
+      "newHash": "04476228109d66f88e9ad5b859929a826d084274746667919e32b62471e4720b"
+    },
+    {
+      "id": "gen-37-3",
+      "actor": "coatgift",
+      "policy": "one-way-hold",
+      "calmIdentical": true,
+      "mouthChecks": []
+    },
+    {
+      "id": "mat-26-27",
+      "actor": "cupraise",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "3da5b50698c48684b1a91cb694301d4ad7dc961b0fe4f433d797cb11bee993f5",
+      "newHash": "3da5b50698c48684b1a91cb694301d4ad7dc961b0fe4f433d797cb11bee993f5"
+    },
+    {
+      "id": "mat-26-27",
+      "actor": "cupraise",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        13,
+        14,
+        0.6799999999999997
+      ],
+      "newPose": [
+        14,
+        15,
+        0.9404593719008272
+      ],
+      "oldHash": "067f96e2b2d862aea209666d5525c29dcef236a36685b358378d9a813a9523ad",
+      "newHash": "f416287897b7c4658978336cc59a292e1e6a0772d9dde0cc10931e95769c93ea"
+    },
+    {
+      "id": "mat-26-27",
+      "actor": "cupraise",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        6,
+        7,
+        0.9199999999999982
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "a4160f4e0f8cd4abd6915629a664d79e46262416ae3bba4fd63223c08e933423",
+      "newHash": "2cc247eff5c27e9882169579d276bada452f936956607caf632c4b223f0358c1"
+    },
+    {
+      "id": "mat-26-27",
+      "actor": "cupraise",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        13,
+        14,
+        0.4399999999999942
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "ab5628b564aeaa3519de0c926dbcf50675ac5c578746240cccee37896e935596",
+      "newHash": "a8f2c722dc929bbb954b55ffa220340daf60c001a95932f292741aaef407073a"
+    },
+    {
+      "id": "mat-26-27",
+      "actor": "cupraise",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        5,
+        6,
+        0.6400000000000023
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "eeff423c586841f28f99bd25e8c77b863637ed5ce71fb873d5396ed5dd5c1a8b",
+      "newHash": "786475f89419feb19c00c360cd9dbc5e70fea9277ab94d3ad8167ec48583ae8a"
+    },
+    {
+      "id": "mat-26-27",
+      "actor": "cupraise",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "5835c49304ff70674a68e8d3937dbac6b7f5e8447629d1c69c75a2d1a53d0967",
+      "newHash": "5835c49304ff70674a68e8d3937dbac6b7f5e8447629d1c69c75a2d1a53d0967"
+    },
+    {
+      "id": "mat-26-27",
+      "actor": "cupraise",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        13,
+        14,
+        0.6799999999999997
+      ],
+      "newPose": [
+        14,
+        15,
+        0.9404593719008272
+      ],
+      "oldHash": "4454b953c628ee0525a078f4e4b7fd7a4a8acfdbaf3627c7b66437b8798412fb",
+      "newHash": "9cc5e1dd6330379fe339ee992af448b40f395183b7b316f606f10f74df4308ae"
+    },
+    {
+      "id": "mat-26-27",
+      "actor": "cupraise",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        6,
+        7,
+        0.9199999999999982
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "ae20fbe0f177d0e2d14417954858e9376713f978911d748ba1be424bc7e0044a",
+      "newHash": "110b95df7420ce0bb9ebf0106cb7c099d8428eac53d4c330f773796bffb7ca91"
+    },
+    {
+      "id": "mat-26-27",
+      "actor": "cupraise",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        13,
+        14,
+        0.4399999999999942
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "89e5edf1b416f1788bd056a832710f1b1c3a892084ecf952b15d3dff14c1288a",
+      "newHash": "168f25ddcff5ba7279286732759967bb93d3112e631832600869416e78c1e903"
+    },
+    {
+      "id": "mat-26-27",
+      "actor": "cupraise",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        5,
+        6,
+        0.6400000000000023
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "6f4dcbe85535d0758937788b1cde9fd7f2879175bf988f85f0b2bdcfcf8faf36",
+      "newHash": "16e00ed5640e30f5d10854d08e89bce48f953cd37dd5060d306e18cf77c5807c"
+    },
+    {
+      "id": "mat-26-27",
+      "actor": "cupraise",
+      "policy": "one-way-hold",
+      "calmIdentical": true,
+      "mouthChecks": []
+    },
+    {
+      "id": "gen-37-23",
+      "actor": "stript",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "84a3c3ac70e29bddaa823d7f5a6829ef4c208d4ac50b253ccb3b68df550d52e7",
+      "newHash": "84a3c3ac70e29bddaa823d7f5a6829ef4c208d4ac50b253ccb3b68df550d52e7"
+    },
+    {
+      "id": "gen-37-23",
+      "actor": "stript",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        19,
+        20,
+        0.8000000000000007
+      ],
+      "newPose": [
+        21,
+        22,
+        0.38400000000000034
+      ],
+      "oldHash": "05efa8e1a1433089905ef16426d9e97d6e553891ddd4f6d47f8f379c21ac550f",
+      "newHash": "29796f19c7c61eee011b3f6b416b76ff152b72a52f1282f3498c3cf81a614055"
+    },
+    {
+      "id": "gen-37-23",
+      "actor": "stript",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        7,
+        8,
+        0.48000000000000664
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "8a2217a11d520a900bfa90054729da1e0c29632f1686f261c7df2679479b181a",
+      "newHash": "25259b616941f57468f7bd8d0757b95a7580f26baa6009d8692d2e9788d9b42c"
+    },
+    {
+      "id": "gen-37-23",
+      "actor": "stript",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        5,
+        6,
+        0.27999999999999936
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "946d8e06afad6fa30235a4c391266c8860846163e2b66fb7c5620c7fda946df5",
+      "newHash": "f77542933f7d1e98753a31a2aff09052e14ab4f8a43ec8d2dd4cff3a3853867c"
+    },
+    {
+      "id": "gen-37-23",
+      "actor": "stript",
+      "policy": "one-way-hold",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        15,
+        16,
+        0.3999999999999897
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "09de601b52523d770e5699c209d078e055faa0e69b66a9e658da1be9c8cb575a",
+      "newHash": "73e66c10d3f1b7be3c8b36e929eff6d7288f0ee19a4bf09fd4a6e9bbcbd63e4a"
+    },
+    {
+      "id": "gen-37-23",
+      "actor": "stript",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "038968ab7a6586593f2161449da346d60930f8c8b79f591ec5d20bc858f07e47",
+      "newHash": "038968ab7a6586593f2161449da346d60930f8c8b79f591ec5d20bc858f07e47"
+    },
+    {
+      "id": "gen-37-23",
+      "actor": "stript",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        19,
+        20,
+        0.8000000000000007
+      ],
+      "newPose": [
+        21,
+        22,
+        0.38400000000000034
+      ],
+      "oldHash": "83b91598fea4bf2713ad7eadd7767c850938a1aa7be37cc6d2e405b62f092af2",
+      "newHash": "69b09282c5df85126df423514d3d753b08ef48d265fdfc3d860c05a858a77257"
+    },
+    {
+      "id": "gen-37-23",
+      "actor": "stript",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        7,
+        8,
+        0.48000000000000664
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "2e695df79fa21751b02ab60573558fce226fcffd3b9f6b5a48152046072eb1b4",
+      "newHash": "2a36e0c85957631cc9b754996790c4fa597d72a0801580800a795dc40691c44b"
+    },
+    {
+      "id": "gen-37-23",
+      "actor": "stript",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        5,
+        6,
+        0.27999999999999936
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "7ece85e109cdc923647d4cf5ca40be7985cd8046f0b630e2f5ad943bb92489cf",
+      "newHash": "e6bcc171b03027990c05899af2fc62653f7b2bf98de9e30d52e2f290291b8e27"
+    },
+    {
+      "id": "gen-37-23",
+      "actor": "stript",
+      "policy": "one-way-hold",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        15,
+        16,
+        0.3999999999999897
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "06c0cb11e1dc82d11b232b7cc8a1c8232102205a0dfe0653c1972293bb57d6b3",
+      "newHash": "e2624aeff3567558a31f88caabee8b402d3a6fc9db3ac360019431e88662ac5b"
+    },
+    {
+      "id": "gen-37-23",
+      "actor": "stript",
+      "policy": "one-way-hold",
+      "calmIdentical": true,
+      "mouthChecks": []
+    },
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "612c432e6dad1bd4b2a438845753b1d79a1e8a1eac28f93dc1a014c5e50675e2",
+      "newHash": "612c432e6dad1bd4b2a438845753b1d79a1e8a1eac28f93dc1a014c5e50675e2"
+    },
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        16,
+        17,
+        0.5599999999999952
+      ],
+      "newPose": [
+        4,
+        5,
+        0.62855856668223
+      ],
+      "oldHash": "8a9416b6b8c3613bca9f4aa6467b8fb082fdb2998b22bc0f6eb61458a56b1800",
+      "newHash": "e0757f3dee846f23253596e9affb576771253f64f768bf5c977c246a5fe97d67"
+    },
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "a1db2424b21501d987c88190820a296afe2200d0d33ba0f1eba794da37b5e3a5",
+      "newHash": "6d832225887802a6c6b900334f7e4ff269c40b6f8a3a97e6f975f190dba72260"
+    },
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        20,
+        21,
+        0.7972551111111308
+      ],
+      "newPose": [
+        17,
+        18,
+        0.6073920007729399
+      ],
+      "oldHash": "59596881da05d476871de4e991be0a24cbbe72b6837447bc51ef09f2b5a36304",
+      "newHash": "b9809a94ab047ebd488b8b9f9d57c18866ef9cc838a997cff8f68da1243fc84d"
+    },
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        10,
+        11,
+        0.23999999999998778
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "40dee655870d9503f3ecd62c9e2d62d06422f938e2097ae552c6cc40ac250dcd",
+      "newHash": "3f9c68aa966dda8f504108d0d711c6b6e0939697de14f0440acfec84d1eaef2b"
+    },
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "ebd742c5d9a79534cbe9635fe447fb75a3f1635564766ffa475b15cc08bd18cc",
+      "newHash": "ebd742c5d9a79534cbe9635fe447fb75a3f1635564766ffa475b15cc08bd18cc"
+    },
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        16,
+        17,
+        0.5599999999999952
+      ],
+      "newPose": [
+        4,
+        5,
+        0.62855856668223
+      ],
+      "oldHash": "5a14e5ba451d7d54c79ff059afd0affb561906e4dd30530719bd7d5963e21fb6",
+      "newHash": "611b184597e4c80ab17b548f95105b23be6be514432859c19ac184f2b52c32bf"
+    },
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "36684590b708622e34259d18f8a7e881e8213a945ef158d251cbb0e3ea67c6b2",
+      "newHash": "555b7f41eb49bd52e11004ea7619b20a00e9bc7c858ca60e05267d1348d5fcc2"
+    },
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        20,
+        21,
+        0.7972551111111308
+      ],
+      "newPose": [
+        17,
+        18,
+        0.6073920007729399
+      ],
+      "oldHash": "bb95f39f8e0d573217cd81b014c4b13e1d7ac6618c253db5d65998c747c0a0c3",
+      "newHash": "a19e642a95c5494e59420243b6cf284955097f4ee5c8a32e263e8a9d2781e456"
+    },
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        10,
+        11,
+        0.23999999999998778
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "a26ece7fca395d80f2d28b7793b9858eef8968468900a7a3c540ff10e6af41d4",
+      "newHash": "77e2fd60e1819a3a606eac762981efc2e9d2cc1e37c75305596b7ab57956a7d0"
+    },
+    {
+      "id": "isa-2-1",
+      "actor": "sayyoung",
+      "policy": "speech-gesture-with-rest",
+      "calmIdentical": true,
+      "mouthChecks": [
+        {
+          "mouthRestRetained": true,
+          "closed": "3c1dc4f4876812394d1d32844bfc082f4f44fcf4f1f5d0ccff822cde50bb9295",
+          "open": "c78e5a2eea7f22522d46324bb42b3ef40dfe1058bf6cfbf0bd137a0b0ff085f4"
+        }
+      ]
+    },
+    {
+      "id": "deu-5-1",
+      "actor": "saymoses",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "83266d74d4e66fcfa85245b8942652b74be75fbcc729057ca8ab118e19df5c76",
+      "newHash": "83266d74d4e66fcfa85245b8942652b74be75fbcc729057ca8ab118e19df5c76"
+    },
+    {
+      "id": "deu-5-1",
+      "actor": "saymoses",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        15,
+        16,
+        0.8399999999999999
+      ],
+      "newPose": [
+        4,
+        5,
+        0.11458910187906479
+      ],
+      "oldHash": "de05334815fac894e8bd27b756ddbed4c45c028b6a359b1ac532ea9b49aa168a",
+      "newHash": "d606595379116a1b29d5de6395e08c28a6641bb80c1674b828a9640f70d6f211"
+    },
+    {
+      "id": "deu-5-1",
+      "actor": "saymoses",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        0,
+        1,
+        0.22027377777777635
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "ae6acb2ab22341cf9a70e3700e3b4a7f92bc514ac1eafd1f5dc4f2bb42ac43d6",
+      "newHash": "1c7374a7cf2e8034c27dfc143de671037620c135ee799686dee9814c92f96d99"
+    },
+    {
+      "id": "deu-5-1",
+      "actor": "saymoses",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        22,
+        22,
+        0
+      ],
+      "newPose": [
+        18,
+        19,
+        0.8618338544307704
+      ],
+      "oldHash": "4f1a6fe42b3378cfa08ec25902e33d6c5f911aef77b54ea6b59be4dcd6fa4139",
+      "newHash": "b45165924d07ce7c7ffc85025f10015007618221c2d2340fe3c01401de119abb"
+    },
+    {
+      "id": "deu-5-1",
+      "actor": "saymoses",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        5,
+        6,
+        0.2799999999999967
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "c0857717bdca9bdc9c2e6f410e81d995000b09fb6536d898036cc274874c5b65",
+      "newHash": "d57c4b2e3cdcf8c0aae17084ca7a8643bd69883f3130222a3fb343f65dd66c20"
+    },
+    {
+      "id": "deu-5-1",
+      "actor": "saymoses",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "8f076d021d69a66b94e5bde36adffa2b7ab22fffcbb1adc0b080240e3ab5c87a",
+      "newHash": "8f076d021d69a66b94e5bde36adffa2b7ab22fffcbb1adc0b080240e3ab5c87a"
+    },
+    {
+      "id": "deu-5-1",
+      "actor": "saymoses",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        15,
+        16,
+        0.8399999999999999
+      ],
+      "newPose": [
+        4,
+        5,
+        0.11458910187906479
+      ],
+      "oldHash": "89c43fae53782a0f21f46b169266dc968ab543d248719e0ecb04f884620256b6",
+      "newHash": "ca02f0bfafdfe796a86f4740903048ffd03c575b0c6ae2f104dbec8e9515d0e6"
+    },
+    {
+      "id": "deu-5-1",
+      "actor": "saymoses",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        0,
+        1,
+        0.22027377777777635
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "5f7e5a270f29824369efcdf215d2a0ae91af0177946f3b016e2e25f5ed0ea9ec",
+      "newHash": "e044f52db8e7ac0b813f5d3e60e09bf20586274a1cbcc0f50e2f1fe3eef40900"
+    },
+    {
+      "id": "deu-5-1",
+      "actor": "saymoses",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        22,
+        22,
+        0
+      ],
+      "newPose": [
+        18,
+        19,
+        0.8618338544307704
+      ],
+      "oldHash": "bc2a456bf2ce7859263ade10c3c4495114d6f07014468c237013acaeaf8e9d9e",
+      "newHash": "24fdc95775ffe7cfb83d5a91fdebaa087a9829497ef597a2ec602d992e7f575e"
+    },
+    {
+      "id": "deu-5-1",
+      "actor": "saymoses",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        5,
+        6,
+        0.2799999999999967
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "29d197c6489cfc80ce84adc74b5041ed5150c86bb1617c16d85b0b3de465896e",
+      "newHash": "232b104e2a97aa9ad6e51ace98604c9f6a5deed18c31b69e1919bb12e29e120b"
+    },
+    {
+      "id": "deu-5-1",
+      "actor": "saymoses",
+      "policy": "speech-gesture-with-rest",
+      "calmIdentical": true,
+      "mouthChecks": [
+        {
+          "mouthRestRetained": true,
+          "closed": "efeffa7b5a325191a174c617a0dd290dedd22cfa520cd3935cf2481d79d49597",
+          "open": "35469ee8f3ef2d3489d4cffc4ccb9789252b43a0ccb82b22e36971e697bb5987"
+        }
+      ]
+    },
+    {
+      "id": "mat-26-17",
+      "actor": "peterspeaks",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "3cb78451bd3e91ee33cfd07b2c7171744a950debbd93a63d7f4c5ac107121389",
+      "newHash": "3cb78451bd3e91ee33cfd07b2c7171744a950debbd93a63d7f4c5ac107121389"
+    },
+    {
+      "id": "mat-26-17",
+      "actor": "peterspeaks",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        17,
+        18,
+        0.2799999999999976
+      ],
+      "newPose": [
+        4,
+        5,
+        0.12611317457165416
+      ],
+      "oldHash": "61d9d4e09f1f6c77f76a9f401719f70fd133914f57e0080c0267e52c07a128f8",
+      "newHash": "489c6b0c9fff633bb68e5b1350fba1b5c640a18779f94a745d47b5f24f50bf2a"
+    },
+    {
+      "id": "mat-26-17",
+      "actor": "peterspeaks",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "cf3935900abe93350480554fe371e6490ad47f1ee3230168efe42b83bbf194ff",
+      "newHash": "008ab11e4c04aac2fe2ebb8ed369cc5ac8d8139351bc439d78f6e74a8392f66e"
+    },
+    {
+      "id": "mat-26-17",
+      "actor": "peterspeaks",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        17,
+        18,
+        0.3200000000000145
+      ],
+      "newPose": [
+        16,
+        17,
+        0.18976909632449335
+      ],
+      "oldHash": "3b2c5d2060061ba763a9695766d80e97648759c1b1487ab4c03ef08d691337c0",
+      "newHash": "73306075f765e577e089a63ee170c67aebf6e9f519d13a681757fd9b12bfb27b"
+    },
+    {
+      "id": "mat-26-17",
+      "actor": "peterspeaks",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        15,
+        16,
+        0.19999999999998508
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "f32e5e7e16c7cedc9c3cd999e41ccc057a538dde9e9178969882f943b5e51d09",
+      "newHash": "db1e4b25a5caa8b56016b9c093bb69844e250395ba396bf986dc774d2dac2fee"
+    },
+    {
+      "id": "mat-26-17",
+      "actor": "peterspeaks",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "bb6f5428cd5291b1abb74f8fdd072b1ae164c4419d9a2d1298b52c11b416707d",
+      "newHash": "bb6f5428cd5291b1abb74f8fdd072b1ae164c4419d9a2d1298b52c11b416707d"
+    },
+    {
+      "id": "mat-26-17",
+      "actor": "peterspeaks",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        17,
+        18,
+        0.2799999999999976
+      ],
+      "newPose": [
+        4,
+        5,
+        0.12611317457165416
+      ],
+      "oldHash": "07528086e77c220797668528ae8adf9c477550539e043edfd26fbd94e62b70f4",
+      "newHash": "45aba17999bd6cd7fdaa9300d3ece7bb565852d0cd1149c47e44938ad8249498"
+    },
+    {
+      "id": "mat-26-17",
+      "actor": "peterspeaks",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "7bdee93d1660cfcc0fa4c5b0322e5e1a75185e87ef0f0fbeddb3284aaf712f7c",
+      "newHash": "620aedd17fd0350db45fda335a77a9651bafb8ccc45ea0240f7061cee9a283eb"
+    },
+    {
+      "id": "mat-26-17",
+      "actor": "peterspeaks",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        17,
+        18,
+        0.3200000000000145
+      ],
+      "newPose": [
+        16,
+        17,
+        0.18976909632449335
+      ],
+      "oldHash": "932da4c14b8abc7c401907316c4c807f2f91198cb4248812ede0bee624c87686",
+      "newHash": "b8ea9693b4232618c7c6649151a0530706ce9c235080bd361e45483b6ed283c0"
+    },
+    {
+      "id": "mat-26-17",
+      "actor": "peterspeaks",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        15,
+        16,
+        0.19999999999998508
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "23417a5674ed262de302a1643dfb38448e79a9a832328bc5c3186120106b19e2",
+      "newHash": "9a2a366cb502035c2e9e4e04a1661b384ad4968bcfe443a475fc50368e91d0a4"
+    },
+    {
+      "id": "mat-26-17",
+      "actor": "peterspeaks",
+      "policy": "speech-gesture-with-rest",
+      "calmIdentical": true,
+      "mouthChecks": [
+        {
+          "mouthRestRetained": true,
+          "closed": "d9bf513f3bd3e7c3372517455604305b83adf2ac5321e87d334d88e2d467b1b9",
+          "open": "106dab7d8ca6e89ee144a2f49128ee14731b132e25ed598c7e4493fc883ebf60"
+        }
+      ]
+    },
+    {
+      "id": "1sa-18-8",
+      "actor": "kingrage",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "81d9d6c3b06e4ee0c4c9c903ec782669d95118cb3d6d29ff8db76cea4ccf4d7a",
+      "newHash": "81d9d6c3b06e4ee0c4c9c903ec782669d95118cb3d6d29ff8db76cea4ccf4d7a"
+    },
+    {
+      "id": "1sa-18-8",
+      "actor": "kingrage",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        18,
+        19,
+        0
+      ],
+      "newPose": [
+        1,
+        2,
+        0.6282281182238358
+      ],
+      "oldHash": "b4a94fb7ac8ed1083dc3ecfc6483bb274710273b931b4efde4890cc5e545a023",
+      "newHash": "70b2a82dd4c9028baae8aab98d673ffd5093a259f9f0d924894fef937f707d20"
+    },
+    {
+      "id": "1sa-18-8",
+      "actor": "kingrage",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        2,
+        3,
+        0.08000000000000185
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "45d0e3586e3de2adf08e67ceeb2623cee6b7506ddc62756b4e15ac850deec04b",
+      "newHash": "52b8f3efa53cdd8e018e4af99f45305ae4c1b53891c2432fe58f3c7381f5a8ad"
+    },
+    {
+      "id": "1sa-18-8",
+      "actor": "kingrage",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        13,
+        14,
+        0.8800000000000061
+      ],
+      "newPose": [
+        14,
+        15,
+        0.593906763354239
+      ],
+      "oldHash": "b752fa0bdf366a5b8e955afdf6a8885fb4793eed92f168eb0376a6c4da8350f3",
+      "newHash": "606a1023631ec45ba68db7964c2fb355c387e2d66d0085242be887e6e14d2a5b"
+    },
+    {
+      "id": "1sa-18-8",
+      "actor": "kingrage",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        20,
+        21,
+        0.1599999999999966
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "f3e1a95252d9b354d8fa79f0fd4e5c4e962ace38e92235e3eeaa40eba9bc8858",
+      "newHash": "68167f35649972b6330b5c98751a2e11704af9ef6b70c2e6c6b36649c6fa9a79"
+    },
+    {
+      "id": "1sa-18-8",
+      "actor": "kingrage",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "749319b722183da9006129ff1c798ddec5c6504c039533027b6a028a5bb63924",
+      "newHash": "749319b722183da9006129ff1c798ddec5c6504c039533027b6a028a5bb63924"
+    },
+    {
+      "id": "1sa-18-8",
+      "actor": "kingrage",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        18,
+        19,
+        0
+      ],
+      "newPose": [
+        1,
+        2,
+        0.6282281182238358
+      ],
+      "oldHash": "e8d9dd77e8f909926f8b0f1001b1d009650215543e591446765d99388260e1d1",
+      "newHash": "87126a4dcfd690b0a873533874406b5bb06f6dd2379fcbad651986f80debcba2"
+    },
+    {
+      "id": "1sa-18-8",
+      "actor": "kingrage",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        2,
+        3,
+        0.08000000000000185
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "74227b48e097ad5307e5e2e7f9f110987bd84f2020a98e740b05730c3bf2f11e",
+      "newHash": "116e377b2276705222f43979eb21a6815caee4333a2ddc96ce2fac61f71d9a20"
+    },
+    {
+      "id": "1sa-18-8",
+      "actor": "kingrage",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        13,
+        14,
+        0.8800000000000061
+      ],
+      "newPose": [
+        14,
+        15,
+        0.593906763354239
+      ],
+      "oldHash": "90a1dd09f7ed4f0e8759f209ed977ade82eca0c458742494ff442f9b139b5ddc",
+      "newHash": "db43f693690600019a182670ae198cf348f8d1e11611fb19294a748edd33edf7"
+    },
+    {
+      "id": "1sa-18-8",
+      "actor": "kingrage",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        20,
+        21,
+        0.1599999999999966
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "488b230e1f9020c367c1a4306268ad660ddd4bda7929a148983818f413cd12a7",
+      "newHash": "ccebd956217981d15dd55fc03259166f4a66f484c2321a5c5c72d1e377cde16b"
+    },
+    {
+      "id": "1sa-18-8",
+      "actor": "kingrage",
+      "policy": "speech-gesture-with-rest",
+      "calmIdentical": true,
+      "mouthChecks": [
+        {
+          "mouthRestRetained": true,
+          "closed": "aa63922699b1b20e8b36b1eb21b04ee1498f30a80bc0dc50fa8cd7770b59a196",
+          "open": "e14dc20d0d9e1f4b087c76c6da1ae4a4564baaa67b926c9fef334cc6957bb945"
+        }
+      ]
+    },
+    {
+      "id": "rut-1-10",
+      "actor": "ruthvow",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "345ba79d9ca1e48bbe348aa5b01f5169e3cae6c2ff72f7fbf6f4adaa7ceefaf3",
+      "newHash": "345ba79d9ca1e48bbe348aa5b01f5169e3cae6c2ff72f7fbf6f4adaa7ceefaf3"
+    },
+    {
+      "id": "rut-1-10",
+      "actor": "ruthvow",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        15,
+        16,
+        0.11999999999999922
+      ],
+      "newPose": [
+        2,
+        3,
+        0.4853429723055309
+      ],
+      "oldHash": "9f321302d6d75792d76bab8de4d55e3f70c92fc0e11451e5ee8fdd9bab5c80a8",
+      "newHash": "047501778c2ca500d0189da11fbcb480c527204f042a243685f8f4e697277e2a"
+    },
+    {
+      "id": "rut-1-10",
+      "actor": "ruthvow",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        2,
+        3,
+        0.599999999999997
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "3de4e111c6a59cedc91750a2002941936e058710ca5c067b83aabf00c04c62d5",
+      "newHash": "8e3f6d7b9263d7c7733ea03a8cba74e9cd19edfd5e8c3711b7597b8b128b89f6"
+    },
+    {
+      "id": "rut-1-10",
+      "actor": "ruthvow",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        20,
+        21,
+        0.3199999999999932
+      ],
+      "newPose": [
+        19,
+        20,
+        0.9250312745514471
+      ],
+      "oldHash": "44cfb953a5296ad5f40099d4722a58780f24343a527cf161a8b7a12f65f8dddb",
+      "newHash": "902e2c8973a893cc0e34743d6990d6de102d148e3f4647f12fdcb0bbcc2137b6"
+    },
+    {
+      "id": "rut-1-10",
+      "actor": "ruthvow",
+      "policy": "speech-gesture-with-rest",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        0,
+        1,
+        0.12196977777777696
+      ],
+      "newPose": [
+        0,
+        1,
+        0.035742192265283856
+      ],
+      "oldHash": "91556252db7a92fd93b10072acc1fbca8cd306f8fcaef0cf423d826aa9400640",
+      "newHash": "3e00388dd310d6803d5bb8437404ffbeb7d83ffd96d9b064c7342eb6fc07218a"
+    },
+    {
+      "id": "rut-1-10",
+      "actor": "ruthvow",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "b1679ad70ffae336fd46b4c72b3556931f7ff1a041ffc7d9c521d575a9a85a00",
+      "newHash": "b1679ad70ffae336fd46b4c72b3556931f7ff1a041ffc7d9c521d575a9a85a00"
+    },
+    {
+      "id": "rut-1-10",
+      "actor": "ruthvow",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        15,
+        16,
+        0.11999999999999922
+      ],
+      "newPose": [
+        2,
+        3,
+        0.4853429723055309
+      ],
+      "oldHash": "9ececd3a6eb120752593c3132d16fcb319783782688933e2be256a9d23ea0456",
+      "newHash": "6667d7c9887e16c288d9bad2fa34116d77441d75511ce5c81bdeaea09036be70"
+    },
+    {
+      "id": "rut-1-10",
+      "actor": "ruthvow",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        2,
+        3,
+        0.599999999999997
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "b8bd79deae13462a3c190fb4773ce56f90a8a1eb9b94a6d373e38c0b9482105f",
+      "newHash": "220568a90e2263de88b40998d21a2f8674faf5a6c6ee653f96bc860360d2b9b9"
+    },
+    {
+      "id": "rut-1-10",
+      "actor": "ruthvow",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        20,
+        21,
+        0.3199999999999932
+      ],
+      "newPose": [
+        19,
+        20,
+        0.9250312745514471
+      ],
+      "oldHash": "04e62433765569cc72eb9117c3e7b37ea8a52feaf5d2f422012bf4beefa50442",
+      "newHash": "312756db8fc648a2ca3bbd19e02372986d3be53633c10fc592479ebe8256ec60"
+    },
+    {
+      "id": "rut-1-10",
+      "actor": "ruthvow",
+      "policy": "speech-gesture-with-rest",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        0,
+        1,
+        0.12196977777777696
+      ],
+      "newPose": [
+        0,
+        1,
+        0.035742192265283856
+      ],
+      "oldHash": "231ce9069a096793da36c44472d88fa20217c22005976c5d17aaa41f8984ac50",
+      "newHash": "39a3d3949af4be220e16cb03d5d50f0dd5fbf12cfae0467a2120a2a2a5dd2a8c"
+    },
+    {
+      "id": "rut-1-10",
+      "actor": "ruthvow",
+      "policy": "speech-gesture-with-rest",
+      "calmIdentical": true,
+      "mouthChecks": [
+        {
+          "mouthRestRetained": true,
+          "closed": "0646dc796a2e137348e29e8100162ebadcb4583f6623dab9da2c93f5a6cf2a4d",
+          "open": "9976576679ac2decca39cb8fefa387770bd759b72dc286fb80d35f027110c950"
+        }
+      ]
+    },
+    {
+      "id": "1sa-17-40",
+      "actor": "davidrun",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "d711087c83bd00c063b717ed2f719a3671e752dfc407c682487d0698cc1dbc2d",
+      "newHash": "d711087c83bd00c063b717ed2f719a3671e752dfc407c682487d0698cc1dbc2d"
+    },
+    {
+      "id": "1sa-17-40",
+      "actor": "davidrun",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        4,
+        5,
+        0
+      ],
+      "newPose": [
+        4,
+        5,
+        0
+      ],
+      "oldHash": "39506c158c4a61e36865ad81dfb422ff6255b1634b2bba402ccf2be39c2be434",
+      "newHash": "39506c158c4a61e36865ad81dfb422ff6255b1634b2bba402ccf2be39c2be434"
+    },
+    {
+      "id": "1sa-17-40",
+      "actor": "davidrun",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        7,
+        7,
+        0
+      ],
+      "newPose": [
+        7,
+        7,
+        0
+      ],
+      "oldHash": "90d87acfa3a155832e68d6d3eed7f1e3d412ebe027ce53cad11d3a614b29993a",
+      "newHash": "90d87acfa3a155832e68d6d3eed7f1e3d412ebe027ce53cad11d3a614b29993a"
+    },
+    {
+      "id": "1sa-17-40",
+      "actor": "davidrun",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        7,
+        7,
+        0
+      ],
+      "newPose": [
+        7,
+        7,
+        0
+      ],
+      "oldHash": "6976ad55bf1452d7259b0c5a1be897aed4a592f6607e8419385d67ce66b53a0e",
+      "newHash": "6976ad55bf1452d7259b0c5a1be897aed4a592f6607e8419385d67ce66b53a0e"
+    },
+    {
+      "id": "1sa-17-40",
+      "actor": "davidrun",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        7,
+        7,
+        0
+      ],
+      "newPose": [
+        7,
+        7,
+        0
+      ],
+      "oldHash": "bc9f7720a90d49f8f5eeb7306ab7ff1521c4f4332a38f94a7a726440170739c2",
+      "newHash": "bc9f7720a90d49f8f5eeb7306ab7ff1521c4f4332a38f94a7a726440170739c2"
+    },
+    {
+      "id": "1sa-17-40",
+      "actor": "davidrun",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "f9e5933afaae4bab306b9773ba22b4eb58755ca8237aaf6acc1ee7f933964ef1",
+      "newHash": "f9e5933afaae4bab306b9773ba22b4eb58755ca8237aaf6acc1ee7f933964ef1"
+    },
+    {
+      "id": "1sa-17-40",
+      "actor": "davidrun",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        4,
+        5,
+        0
+      ],
+      "newPose": [
+        4,
+        5,
+        0
+      ],
+      "oldHash": "ce4339a5452a9d3452a843afeb46df0d2744a56d8038bd249c9f9980b8c30f12",
+      "newHash": "ce4339a5452a9d3452a843afeb46df0d2744a56d8038bd249c9f9980b8c30f12"
+    },
+    {
+      "id": "1sa-17-40",
+      "actor": "davidrun",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        7,
+        7,
+        0
+      ],
+      "newPose": [
+        7,
+        7,
+        0
+      ],
+      "oldHash": "61f5f28679126eb55b2d3cfa48d06f97e50057e5c14c3aa912358e20d83bb088",
+      "newHash": "61f5f28679126eb55b2d3cfa48d06f97e50057e5c14c3aa912358e20d83bb088"
+    },
+    {
+      "id": "1sa-17-40",
+      "actor": "davidrun",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        7,
+        7,
+        0
+      ],
+      "newPose": [
+        7,
+        7,
+        0
+      ],
+      "oldHash": "0e7258fee976060e55c2af4092342c4684986914705aa3a0f7779a6f59d14051",
+      "newHash": "0e7258fee976060e55c2af4092342c4684986914705aa3a0f7779a6f59d14051"
+    },
+    {
+      "id": "1sa-17-40",
+      "actor": "davidrun",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        7,
+        7,
+        0
+      ],
+      "newPose": [
+        7,
+        7,
+        0
+      ],
+      "oldHash": "f63270d28645af3c66580248f9eb29101cd4a6a1748dbf2dcd5e1b6a65cc2d4a",
+      "newHash": "f63270d28645af3c66580248f9eb29101cd4a6a1748dbf2dcd5e1b6a65cc2d4a"
+    },
+    {
+      "id": "1sa-17-40",
+      "actor": "davidrun",
+      "policy": "authored",
+      "calmIdentical": true,
+      "mouthChecks": []
+    },
+    {
+      "id": "gen-22-3",
+      "actor": "abisaac",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "f4503a03317f8cdbd6bd304b8df22c3ae266df8896ca1d725a3049de181dfaf9",
+      "newHash": "f4503a03317f8cdbd6bd304b8df22c3ae266df8896ca1d725a3049de181dfaf9"
+    },
+    {
+      "id": "gen-22-3",
+      "actor": "abisaac",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        12,
+        13,
+        0.5999999999999996
+      ],
+      "newPose": [
+        12,
+        13,
+        0.5999999999999996
+      ],
+      "oldHash": "f035d5db5fcf2b5f7f93e1fcdd489b27781b23b9701c4783e7555b3aa36d0abc",
+      "newHash": "f035d5db5fcf2b5f7f93e1fcdd489b27781b23b9701c4783e7555b3aa36d0abc"
+    },
+    {
+      "id": "gen-22-3",
+      "actor": "abisaac",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        5,
+        6,
+        0.8000000000000043
+      ],
+      "newPose": [
+        5,
+        6,
+        0.8000000000000043
+      ],
+      "oldHash": "25b3611273e8ee8498eff9e991e65196935120a87d6a66c66b5d41d7ef3a17f6",
+      "newHash": "25b3611273e8ee8498eff9e991e65196935120a87d6a66c66b5d41d7ef3a17f6"
+    },
+    {
+      "id": "gen-22-3",
+      "actor": "abisaac",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        12,
+        13,
+        0.19999999999999574
+      ],
+      "newPose": [
+        12,
+        13,
+        0.19999999999999574
+      ],
+      "oldHash": "62690711073c8dacd74ec1fe865caa1a5d044c9438231c23ff5eeefc857ae176",
+      "newHash": "62690711073c8dacd74ec1fe865caa1a5d044c9438231c23ff5eeefc857ae176"
+    },
+    {
+      "id": "gen-22-3",
+      "actor": "abisaac",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        6,
+        7,
+        0.7999999999999972
+      ],
+      "newPose": [
+        6,
+        7,
+        0.7999999999999972
+      ],
+      "oldHash": "221087477190d558944ec1663edbea11412b8afdbedf4b49a644687188b15201",
+      "newHash": "221087477190d558944ec1663edbea11412b8afdbedf4b49a644687188b15201"
+    },
+    {
+      "id": "gen-22-3",
+      "actor": "abisaac",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "42842825650f852581ddc048e78e689f9c5ac1afe7e5ce3d8c53a2af4c8a5a38",
+      "newHash": "42842825650f852581ddc048e78e689f9c5ac1afe7e5ce3d8c53a2af4c8a5a38"
+    },
+    {
+      "id": "gen-22-3",
+      "actor": "abisaac",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        12,
+        13,
+        0.5999999999999996
+      ],
+      "newPose": [
+        12,
+        13,
+        0.5999999999999996
+      ],
+      "oldHash": "e7c1436e2bb6d26b50be62b1397e3d9d2025ef697db55af14de29c0ab64b64dc",
+      "newHash": "e7c1436e2bb6d26b50be62b1397e3d9d2025ef697db55af14de29c0ab64b64dc"
+    },
+    {
+      "id": "gen-22-3",
+      "actor": "abisaac",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        5,
+        6,
+        0.8000000000000043
+      ],
+      "newPose": [
+        5,
+        6,
+        0.8000000000000043
+      ],
+      "oldHash": "e80a75a9a84a3c58945c1638a3561e162670f83d7e51780e33f66dfb61999ddb",
+      "newHash": "e80a75a9a84a3c58945c1638a3561e162670f83d7e51780e33f66dfb61999ddb"
+    },
+    {
+      "id": "gen-22-3",
+      "actor": "abisaac",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        12,
+        13,
+        0.19999999999999574
+      ],
+      "newPose": [
+        12,
+        13,
+        0.19999999999999574
+      ],
+      "oldHash": "469c45ab82cb513e508597e8bdc40426632fd3c9fa43c05f2b8f60ea20ec5c67",
+      "newHash": "469c45ab82cb513e508597e8bdc40426632fd3c9fa43c05f2b8f60ea20ec5c67"
+    },
+    {
+      "id": "gen-22-3",
+      "actor": "abisaac",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        6,
+        7,
+        0.7999999999999972
+      ],
+      "newPose": [
+        6,
+        7,
+        0.7999999999999972
+      ],
+      "oldHash": "1eeeb6df3161c88bba3e128c42d7604e5523b61a225f6b341afc968ea766c3d8",
+      "newHash": "1eeeb6df3161c88bba3e128c42d7604e5523b61a225f6b341afc968ea766c3d8"
+    },
+    {
+      "id": "gen-22-3",
+      "actor": "abisaac",
+      "policy": "authored",
+      "calmIdentical": true,
+      "mouthChecks": []
+    },
+    {
+      "id": "1ki-18-33",
+      "actor": "pourwater",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "643a2dcf0d149de400c69fd43212e76934e977ef266a017f621588cb05c23821",
+      "newHash": "643a2dcf0d149de400c69fd43212e76934e977ef266a017f621588cb05c23821"
+    },
+    {
+      "id": "1ki-18-33",
+      "actor": "pourwater",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        15,
+        16,
+        0.8399999999999999
+      ],
+      "newPose": [
+        15,
+        16,
+        0.8399999999999999
+      ],
+      "oldHash": "27c3dce65e5e3c05dcfa90a877d7d9ed67feff4d8df2db099bcff8734d9c075c",
+      "newHash": "27c3dce65e5e3c05dcfa90a877d7d9ed67feff4d8df2db099bcff8734d9c075c"
+    },
+    {
+      "id": "1ki-18-33",
+      "actor": "pourwater",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        0,
+        1,
+        0.22027377777777635
+      ],
+      "newPose": [
+        0,
+        1,
+        0.22027377777777635
+      ],
+      "oldHash": "c7b0aad2bdba99a572b3d0c62031da4908e41119dc89c7c593a6618ec5fea235",
+      "newHash": "c7b0aad2bdba99a572b3d0c62031da4908e41119dc89c7c593a6618ec5fea235"
+    },
+    {
+      "id": "1ki-18-33",
+      "actor": "pourwater",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        22,
+        22,
+        0
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "13bb6c7707dfa03d7a77193b486bff5d24930766549e26c8c9d77fa623ebe9c4",
+      "newHash": "13bb6c7707dfa03d7a77193b486bff5d24930766549e26c8c9d77fa623ebe9c4"
+    },
+    {
+      "id": "1ki-18-33",
+      "actor": "pourwater",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        5,
+        6,
+        0.2799999999999967
+      ],
+      "newPose": [
+        5,
+        6,
+        0.2799999999999967
+      ],
+      "oldHash": "9dc7f2e29049a8bffd28e1eca7d7c732cbb9196130cec0673c5427e217280016",
+      "newHash": "9dc7f2e29049a8bffd28e1eca7d7c732cbb9196130cec0673c5427e217280016"
+    },
+    {
+      "id": "1ki-18-33",
+      "actor": "pourwater",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "b708f965d792c6b0983f8a005e34a3e237b444e4d7fd50b5b4977d8980247986",
+      "newHash": "b708f965d792c6b0983f8a005e34a3e237b444e4d7fd50b5b4977d8980247986"
+    },
+    {
+      "id": "1ki-18-33",
+      "actor": "pourwater",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        15,
+        16,
+        0.8399999999999999
+      ],
+      "newPose": [
+        15,
+        16,
+        0.8399999999999999
+      ],
+      "oldHash": "3d69dc7557ef601163e7aab81541d39c6f370a9e2adb1adb3cdc01b4ff443f94",
+      "newHash": "3d69dc7557ef601163e7aab81541d39c6f370a9e2adb1adb3cdc01b4ff443f94"
+    },
+    {
+      "id": "1ki-18-33",
+      "actor": "pourwater",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        0,
+        1,
+        0.22027377777777635
+      ],
+      "newPose": [
+        0,
+        1,
+        0.22027377777777635
+      ],
+      "oldHash": "0f86edad13fbaa850498f585a7f42389a60107d45dcbe71cdc3be873dcc7c6f2",
+      "newHash": "0f86edad13fbaa850498f585a7f42389a60107d45dcbe71cdc3be873dcc7c6f2"
+    },
+    {
+      "id": "1ki-18-33",
+      "actor": "pourwater",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        22,
+        22,
+        0
+      ],
+      "newPose": [
+        22,
+        22,
+        0
+      ],
+      "oldHash": "015253e060b52fa49f932ad73ecb1719fc5505066b37dec0521a301798af614e",
+      "newHash": "015253e060b52fa49f932ad73ecb1719fc5505066b37dec0521a301798af614e"
+    },
+    {
+      "id": "1ki-18-33",
+      "actor": "pourwater",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        5,
+        6,
+        0.2799999999999967
+      ],
+      "newPose": [
+        5,
+        6,
+        0.2799999999999967
+      ],
+      "oldHash": "5aeb61cd718e0453526dccc811bf55bac4c322aea6597d39af2ec2506e22f58a",
+      "newHash": "5aeb61cd718e0453526dccc811bf55bac4c322aea6597d39af2ec2506e22f58a"
+    },
+    {
+      "id": "1ki-18-33",
+      "actor": "pourwater",
+      "policy": "authored",
+      "calmIdentical": true,
+      "mouthChecks": []
+    },
+    {
+      "id": "isa-7-14",
+      "actor": "manger",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "133bdbb6fb89278b89f638449c6a63c851ec6d60f48f4dc1e3ccb0e8d07cbb91",
+      "newHash": "133bdbb6fb89278b89f638449c6a63c851ec6d60f48f4dc1e3ccb0e8d07cbb91"
+    },
+    {
+      "id": "isa-7-14",
+      "actor": "manger",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "newPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "oldHash": "eaa7adcf234874e5fef93db217be2ae9d58982ccda8d14b44de86fc3085ba795",
+      "newHash": "eaa7adcf234874e5fef93db217be2ae9d58982ccda8d14b44de86fc3085ba795"
+    },
+    {
+      "id": "isa-7-14",
+      "actor": "manger",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "newPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "oldHash": "c6c1deca03fc1e6332c4b17462769e9a57a1e0e106d9ef9d83a203ded1a9d4ef",
+      "newHash": "c6c1deca03fc1e6332c4b17462769e9a57a1e0e106d9ef9d83a203ded1a9d4ef"
+    },
+    {
+      "id": "isa-7-14",
+      "actor": "manger",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "newPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "oldHash": "e5057e75f7336e75d89ade5895f935d85eeb83adb25a40d7fb4c91e2cc9882a2",
+      "newHash": "e5057e75f7336e75d89ade5895f935d85eeb83adb25a40d7fb4c91e2cc9882a2"
+    },
+    {
+      "id": "isa-7-14",
+      "actor": "manger",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "newPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "oldHash": "92c73fec0fe0e68e5d58934c0a620642fb683358ee41b7977da378191cde2cfe",
+      "newHash": "92c73fec0fe0e68e5d58934c0a620642fb683358ee41b7977da378191cde2cfe"
+    },
+    {
+      "id": "isa-7-14",
+      "actor": "manger",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "405bda1e2aea9a4aeaeeff7f1c4bbbf0834dcd251cd9554e5ea815514eaabf5f",
+      "newHash": "405bda1e2aea9a4aeaeeff7f1c4bbbf0834dcd251cd9554e5ea815514eaabf5f"
+    },
+    {
+      "id": "isa-7-14",
+      "actor": "manger",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "newPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "oldHash": "1c2b0de6a6a1cad5c7acd8b3dfdbaa87f36dea8db7c1f2b7c6b8f2379722f754",
+      "newHash": "1c2b0de6a6a1cad5c7acd8b3dfdbaa87f36dea8db7c1f2b7c6b8f2379722f754"
+    },
+    {
+      "id": "isa-7-14",
+      "actor": "manger",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "newPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "oldHash": "a85159cd4e0ac7f6d7f04d792bca07fdf690ca21cb134f5f98c67aec400f4846",
+      "newHash": "a85159cd4e0ac7f6d7f04d792bca07fdf690ca21cb134f5f98c67aec400f4846"
+    },
+    {
+      "id": "isa-7-14",
+      "actor": "manger",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "newPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "oldHash": "fa36ea788a5aa8f37a1f8fb6453ee34d0c9f648da1a9fa0f32c47b45fb593a1b",
+      "newHash": "fa36ea788a5aa8f37a1f8fb6453ee34d0c9f648da1a9fa0f32c47b45fb593a1b"
+    },
+    {
+      "id": "isa-7-14",
+      "actor": "manger",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "newPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "oldHash": "93c12a95dd0a0f480001ef81d53aa4d013aa84f6af6b34490e3896eb5a732ea5",
+      "newHash": "93c12a95dd0a0f480001ef81d53aa4d013aa84f6af6b34490e3896eb5a732ea5"
+    },
+    {
+      "id": "isa-7-14",
+      "actor": "manger",
+      "policy": "authored",
+      "calmIdentical": true,
+      "mouthChecks": []
+    },
+    {
+      "id": "luk-10-30",
+      "actor": "samaritan",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "65ee70d54bf97f37e56604bdd14d1b8e6d774eb4990505690bfc789f80a37d52",
+      "newHash": "65ee70d54bf97f37e56604bdd14d1b8e6d774eb4990505690bfc789f80a37d52"
+    },
+    {
+      "id": "luk-10-30",
+      "actor": "samaritan",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 0.9,
+      "oldPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "newPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "oldHash": "c5b413b03ea4f437e63ff3cafdbce096a8c6a2480d5298e6d497dc31d0a3ef55",
+      "newHash": "c5b413b03ea4f437e63ff3cafdbce096a8c6a2480d5298e6d497dc31d0a3ef55"
+    },
+    {
+      "id": "luk-10-30",
+      "actor": "samaritan",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 2.7,
+      "oldPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "newPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "oldHash": "2b8391afcb893a58705e36549f1728117bb619e9a55a33a9c81bb031e1a24b05",
+      "newHash": "2b8391afcb893a58705e36549f1728117bb619e9a55a33a9c81bb031e1a24b05"
+    },
+    {
+      "id": "luk-10-30",
+      "actor": "samaritan",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 4.3,
+      "oldPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "newPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "oldHash": "25e8de472d28c0058f45ed3b2a7cad5e9f188a5abeb46ffcb45181efb9aa276f",
+      "newHash": "25e8de472d28c0058f45ed3b2a7cad5e9f188a5abeb46ffcb45181efb9aa276f"
+    },
+    {
+      "id": "luk-10-30",
+      "actor": "samaritan",
+      "policy": "authored",
+      "W": 390,
+      "H": 844,
+      "t": 6.2,
+      "oldPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "newPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "oldHash": "412d0cfe233fcf1fe0cda87beef13fc5510a92049a5f0d167e73b0a5efd97504",
+      "newHash": "412d0cfe233fcf1fe0cda87beef13fc5510a92049a5f0d167e73b0a5efd97504"
+    },
+    {
+      "id": "luk-10-30",
+      "actor": "samaritan",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 0,
+      "oldPose": [
+        0,
+        1,
+        0
+      ],
+      "newPose": [
+        0,
+        1,
+        0
+      ],
+      "oldHash": "87f4b3873a8a9f3e9571cb6f54b5d266f58a5e9e574e56953d502d4e8727187b",
+      "newHash": "87f4b3873a8a9f3e9571cb6f54b5d266f58a5e9e574e56953d502d4e8727187b"
+    },
+    {
+      "id": "luk-10-30",
+      "actor": "samaritan",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 0.9,
+      "oldPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "newPose": [
+        28,
+        29,
+        0.8000000000000007
+      ],
+      "oldHash": "0114f7bebfc6aa30aca264c2aaf16b6b806f06d3407716ea5c638e2018f53550",
+      "newHash": "0114f7bebfc6aa30aca264c2aaf16b6b806f06d3407716ea5c638e2018f53550"
+    },
+    {
+      "id": "luk-10-30",
+      "actor": "samaritan",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 2.7,
+      "oldPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "newPose": [
+        9,
+        10,
+        0.5199999999999978
+      ],
+      "oldHash": "f991fb830b344e6dfa6c338da6cac5e6b56c1752a21eb1342d49a62c8847ad3c",
+      "newHash": "f991fb830b344e6dfa6c338da6cac5e6b56c1752a21eb1342d49a62c8847ad3c"
+    },
+    {
+      "id": "luk-10-30",
+      "actor": "samaritan",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 4.3,
+      "oldPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "newPose": [
+        33,
+        34,
+        0.7599999999999909
+      ],
+      "oldHash": "5a3da440dfeccdfa9e356acc2922b8c347dddd16a3e38508a40852be83474523",
+      "newHash": "5a3da440dfeccdfa9e356acc2922b8c347dddd16a3e38508a40852be83474523"
+    },
+    {
+      "id": "luk-10-30",
+      "actor": "samaritan",
+      "policy": "authored",
+      "W": 430,
+      "H": 764,
+      "t": 6.2,
+      "oldPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "newPose": [
+        1,
+        2,
+        0.04029384756657528
+      ],
+      "oldHash": "a3050bd066527b01802071e2fdbd0838439721bb8f1a22237eb86d834330ed98",
+      "newHash": "a3050bd066527b01802071e2fdbd0838439721bb8f1a22237eb86d834330ed98"
+    },
+    {
+      "id": "luk-10-30",
+      "actor": "samaritan",
+      "policy": "authored",
+      "calmIdentical": true,
+      "mouthChecks": []
+    }
+  ],
+  "scope": "Native Skia raster; source loadShot, sampleMotion, blendPose, drawComposite using actual atlas assets; no browser/device performance claim."
+}

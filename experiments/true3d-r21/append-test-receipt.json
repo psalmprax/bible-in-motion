@@ -1,0 +1,19 @@
+{
+  "collection": "DOVE_NATIVE_RIG",
+  "meshes": 100,
+  "bones": 31,
+  "clip_range": [
+    1.0,
+    48.0
+  ],
+  "frames": [
+    1,
+    12,
+    24,
+    48
+  ],
+  "tested_world_vertices": 58640,
+  "max_placement_error": 3.5762786865234375e-07,
+  "max_observed_motion": 0.40347531829148736,
+  "no_camera_or_lights_imported": true
+}

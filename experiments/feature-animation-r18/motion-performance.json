@@ -1,0 +1,98 @@
+[
+  {
+    "id": "noah",
+    "label": "baseline",
+    "median_ms": 0.26624900000001617,
+    "p95_ms": 0.6652990000000045
+  },
+  {
+    "id": "noah",
+    "label": "candidate",
+    "median_ms": 1.2929299999999557,
+    "p95_ms": 1.5514399999999569
+  },
+  {
+    "id": "redsea",
+    "label": "baseline",
+    "median_ms": 0.2366260000000011,
+    "p95_ms": 0.3163650000000189
+  },
+  {
+    "id": "redsea",
+    "label": "candidate",
+    "median_ms": 1.056475999999975,
+    "p95_ms": 1.4913589999999886
+  },
+  {
+    "id": "jonah",
+    "label": "baseline",
+    "median_ms": 0.1372759999999289,
+    "p95_ms": 0.2174760000000333
+  },
+  {
+    "id": "jonah",
+    "label": "candidate",
+    "median_ms": 0.5174670000000106,
+    "p95_ms": 0.6839770000000271
+  },
+  {
+    "id": "calm",
+    "label": "baseline",
+    "median_ms": 0.1370559999999159,
+    "p95_ms": 0.1735200000000532
+  },
+  {
+    "id": "calm",
+    "label": "candidate",
+    "median_ms": 0.5267509999999902,
+    "p95_ms": 0.7439070000000356
+  },
+  {
+    "id": "walk",
+    "label": "baseline",
+    "median_ms": 0.13445200000001023,
+    "p95_ms": 0.2267900000000509
+  },
+  {
+    "id": "walk",
+    "label": "candidate",
+    "median_ms": 0.37047599999993963,
+    "p95_ms": 0.5772160000000213
+  },
+  {
+    "id": "river_day",
+    "label": "baseline",
+    "median_ms": 0.17891799999995328,
+    "p95_ms": 0.24902400000007674
+  },
+  {
+    "id": "river_day",
+    "label": "candidate",
+    "median_ms": 0.2077919999999267,
+    "p95_ms": 0.24959499999999935
+  },
+  {
+    "id": "shore_day",
+    "label": "baseline",
+    "median_ms": 0.13592399999993177,
+    "p95_ms": 0.17430100000001403
+  },
+  {
+    "id": "shore_day",
+    "label": "candidate",
+    "median_ms": 0.6031760000000759,
+    "p95_ms": 0.7993900000001304
+  },
+  {
+    "id": "shore_eve",
+    "label": "baseline",
+    "median_ms": 0.13552300000014839,
+    "p95_ms": 0.16941400000018803
+  },
+  {
+    "id": "shore_eve",
+    "label": "candidate",
+    "median_ms": 0.4087040000001707,
+    "p95_ms": 0.501463000000058
+  }
+]

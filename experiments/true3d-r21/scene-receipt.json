@@ -1,0 +1,15 @@
+{
+  "engine": "CYCLES",
+  "objects": 5534,
+  "mesh_objects": 5238,
+  "mesh_vertices": 129744,
+  "camera_keyframes": true,
+  "animated_water_shape_keys": 3,
+  "waterfall_shape_keys": [
+    2,
+    2
+  ],
+  "animated_rooted_fern_pivots": 180,
+  "raster_background": false,
+  "frames": 48
+}
