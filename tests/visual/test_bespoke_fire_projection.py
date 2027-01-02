@@ -12,7 +12,7 @@ import subprocess
 import threading
 
 ROOT = Path(__file__).resolve().parents[2] / "real-view"
-SIZES = ((390, 844), (430, 932), (1000, 700), (1920, 1080))
+SIZES = ((390, 844), (430, 932), (1000, 700), (1920, 1080), (844, 390), (768, 768), (320, 900))
 SCENES = ("noah", "bush", "redsea", "jericho", "david", "furnace", "den",
           "jonah", "birth", "calm", "walk", "cross", "tomb")
 FIRE = {"bush", "furnace", "birth"}
@@ -142,8 +142,8 @@ def run(root, out, chromium, check_source=False):
         assert len(result["pairs"])==result["expected_pairs"]
         result["corrected_fire_frames"]=sum(p["scene"] in FIRE for p in result["pairs"])
         result["pixel_identical_controls"]=len(result["pairs"])-result["corrected_fire_frames"]
-        assert result["corrected_fire_frames"]==12
-        assert result["pixel_identical_controls"]==40
+        assert result["corrected_fire_frames"]==len(FIRE)*len(SIZES)
+        assert result["pixel_identical_controls"]==(len(SCENES)-len(FIRE))*len(SIZES)
         result["status"]="passed"
         print(f"PASS: {len(result['pairs'])} real Chromium pairs, "
               f"{result['corrected_fire_frames']} aligned fire frames, "
